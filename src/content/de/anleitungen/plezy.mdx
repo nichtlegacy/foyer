@@ -1,0 +1,73 @@
+export const meta = { lead: "Plezy als Alternative zur Plex-App einrichten, zum Beispiel auf Android TV" };
+
+<Schritte>
+
+<Schritt titel="Plezy installieren" id="app">
+
+Plezy ist eine Open-Source-App, die sich mit deinem Plex-Konto verbindet und deinen Server wie die Plex-App abspielt. Sie stammt nicht von Plex. Es gibt sie für Android, Android TV, Fire TV, Apple TV, iPhone, iPad, Mac, Windows und Linux. Die Links zu allen Stores stehen auf [plezy.app](https://plezy.app).
+
+- **Android TV und Android:** [Google Play](https://play.google.com/store/apps/details?id=com.edde746.plezy). Öffne den Play Store auf dem Fernseher, suche nach **Plezy** und installiere die App.
+- **Fire TV:** Plezy gibt es im Amazon Appstore.
+- **Windows:** im Microsoft Store oder mit `winget install edde746.Plezy`.
+- **iOS, iPadOS, tvOS:** im App Store, Link auf plezy.app.
+
+<Bild src="/anleitungen/plezy/01-fernseher.webp" alt="Plezy auf dem Fernseher: Startseite mit Weiterschauen und Seitenleiste links" quelle="Plezy auf GitHub" quer />
+
+</Schritt>
+
+<Schritt titel="Mit Plex anmelden" id="anmelden">
+
+Tippe auf **Mit Plex anmelden** <Ui>Sign in with Plex</Ui>. Du kannst dich im Browser anmelden oder den **QR-Code anzeigen** <Ui>Show QR Code</Ui> und mit dem Handy scannen. Das ist auf dem Fernseher bequemer als eine Eingabe mit der Fernbedienung. Melde dich mit dem Plex-Konto an, mit dem du die Einladung angenommen hast.
+
+Zeigt Plezy danach keine Server an, hast du die Einladung noch nicht angenommen. Die Meldung heißt dann „Keine Server gefunden für …“ <Ui>No servers found for …</Ui>.
+
+</Schritt>
+
+<Schritt titel="Einstellungen öffnen" id="einstellungen">
+
+Öffne **Einstellungen** <Ui>Settings</Ui>: am Handy unten rechts das Zahnrad, am Fernseher und am Rechner das Zahnrad in der Seitenleiste links. Wähle dann **Videowiedergabe** <Ui>Video Playback</Ui>. Dort sind die Punkte nach Bereichen geordnet: **Wiedergabe** <Ui>Player</Ui>, **Video & Anzeige** <Ui>Video & Display</Ui>, **Audio**, **Qualität** <Ui>Quality</Ui> und **Untertitel** <Ui>Subtitles</Ui>.
+
+<Bild src="/anleitungen/plezy/03-handy.webp" alt="Plezy am Handy: Startseite, unten die Leiste mit Einstellungen ganz rechts" quelle="Plezy auf GitHub" />
+
+</Schritt>
+
+<Schritt titel="Empfohlene Einstellungen" id="empfohlen" wichtig>
+
+Im Bereich **Qualität** <Ui>Quality</Ui> steht die **Standardqualität** <Ui>Default Quality</Ui> ab Werk auf **Original**. Dabei soll es bleiben, dann läuft alles in Originalqualität.
+
+<Einstellungen>
+  <Einstellung name="Standardqualität" ui="Default Quality" wert="Original" />
+  <Einstellung name="Kleinere Videos in Originalqualität abspielen" ui="Play Smaller Videos at Original Quality" wert="An" />
+  <Einstellung name="Standardqualität im Mobilfunknetz" ui="Default Quality on Cellular" wert="Nach Datenvolumen" />
+</Einstellungen>
+
+Die Mobilfunk-Einstellung erscheint nur auf Handy und Tablet. **Wie Standardqualität** <Ui>Same as Default Quality</Ui> heißt, dass auch im Mobilfunknetz in Originalqualität gestreamt wird. Wähle dort eine niedrigere Stufe, wenn dein Datenvolumen knapp ist.
+
+</Schritt>
+
+<Schritt titel="Ton am Fernseher" id="ton">
+
+Im Bereich **Audio** gibt es die **Audio-Durchleitung** <Ui>Audio Passthrough</Ui>. Sie schickt Dolby- und DTS-Ton unverändert an den Fernseher oder Receiver. Auf Android TV und Apple TV ist sie ab Werk an. Hörst du keinen Ton, schalte sie aus.
+
+Bei **Audiokanäle** <Ui>Audio Channels</Ui> bleibt **Original** eingestellt. Nur wenn du Kopfhörer oder Stereo-Lautsprecher nutzt, wähle dort Stereo.
+
+</Schritt>
+
+<Schritt titel="Bild am Fernseher" id="bild">
+
+Zwei Einstellungen helfen, wenn Bild oder Bewegung nicht stimmen:
+
+- **Tunnelwiedergabe** <Ui>Tunneled Playback</Ui> ausschalten, wenn HDR-Filme ein schwarzes Bild zeigen oder Bewegungen ruckeln.
+- **Inhalts-Bildrate anpassen** <Ui>Match Content Frame Rate</Ui> einschalten, wenn dein Fernseher die Bildwiederholrate umschalten soll, damit sie zum Film passt. Die Einstellung gibt es auf Android.
+
+Auf Android wählst du unter **Wiedergabe** <Ui>Player</Ui> außerdem die **Wiedergabe-Engine** <Ui>Player Backend</Ui>. Ab Werk ist das ExoPlayer. Wenn ein Film mit ExoPlayer Probleme macht, probiere mpv.
+
+</Schritt>
+
+<Schritt titel="Privatsphäre einstellen" id="privatsphaere">
+
+Plezy verbindet sich mit deinem Plex-Konto, deshalb gelten auch hier die Plex-Einstellungen dafür, was deine Freunde sehen. Wie du das abstellst, steht unter [Privatsphäre in Plex](/geraete/privatsphaere).
+
+</Schritt>
+
+</Schritte>

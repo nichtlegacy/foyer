@@ -1,0 +1,25 @@
+{
+  "_quelle": "Erfundene Beispieldaten im Format von Tautulli get_libraries_table, get_library_media_info und get_activity; Zeiten relativ (vorTagen)",
+  "bibliotheken": {
+    "1": {"plays": 2648, "vorTagen": 0, "groesse": 4200000000000},
+    "5": {"plays": 57, "vorTagen": 38, "groesse": 1100000000000},
+    "11": {"plays": 231, "vorTagen": 14.2, "groesse": 8400000000000},
+    "2": {"plays": 11672, "vorTagen": 0.1, "groesse": null},
+    "12": {"plays": 1052, "vorTagen": 0.1, "groesse": null},
+    "16": {"plays": 3, "vorTagen": 1.7, "groesse": null},
+    "3": {"plays": 11, "vorTagen": 78.2, "groesse": 120000000000},
+    "14": {"plays": 8, "vorTagen": 45.9, "groesse": null},
+    "15": {"plays": 1, "vorTagen": 233, "groesse": null},
+    "7": {"plays": 3, "vorTagen": 282.9, "groesse": 60000000000},
+    "13": {"plays": 16, "vorTagen": 168, "groesse": 120000000000},
+    "4": {"plays": 17, "vorTagen": 231.8, "groesse": null}
+  },
+  "aktivitaet": {
+    "stream_count": "2",
+    "total_bandwidth": 11867,
+    "sessions": [
+      {"user_id": 2, "friendly_name": "kinofritz", "full_title": "Sintel", "section_id": "1", "library_name": "Filme", "platform": "Tizen", "player": "TV 2023", "transcode_decision": "direct play", "video_full_resolution": "1080p", "stream_video_full_resolution": "1080p", "bandwidth": "3667", "location": "wan", "state": "playing", "progress_percent": "18", "media_type": "movie", "title": "Sintel", "year": "2026", "rating_key": "fx0", "product": "Plex for Samsung", "video_decision": "direct play", "audio_decision": "direct play", "subtitle_decision": "", "video_codec": "hevc", "stream_video_codec": "hevc", "video_dynamic_range": "SDR", "stream_video_dynamic_range": "SDR", "audio_codec": "eac3", "stream_audio_codec": "eac3", "audio_channels": "6", "stream_audio_channels": "6", "transcode_hw_encoding": 0, "view_offset": "159840", "duration": "888000"},
+      {"user_id": 9, "friendly_name": "abspann_ada", "full_title": "Les Vampires - Folge 4", "section_id": "2", "library_name": "Serien", "platform": "iOS", "player": "iPhone", "transcode_decision": "transcode", "video_full_resolution": "1080p", "stream_video_full_resolution": "720p", "bandwidth": "8200", "location": "wan", "state": "paused", "progress_percent": "43", "media_type": "episode", "title": "Folge 4", "grandparent_title": "Les Vampires", "parent_media_index": "1", "media_index": "4", "rating_key": "fx1", "grandparent_rating_key": "fx1", "product": "Plex for iOS", "video_decision": "transcode", "audio_decision": "transcode", "subtitle_decision": "", "video_codec": "hevc", "stream_video_codec": "h264", "video_dynamic_range": "HDR", "stream_video_dynamic_range": "SDR", "audio_codec": "eac3", "stream_audio_codec": "aac", "audio_channels": "6", "stream_audio_channels": "2", "transcode_hw_encoding": 1, "view_offset": "516000", "duration": "1200000"}
+    ]
+  }
+}

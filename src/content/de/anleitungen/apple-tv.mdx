@@ -1,0 +1,80 @@
+export const meta = { lead: "Plex für Apple TV (tvOS) einrichten" };
+
+<Schritte>
+
+<Schritt titel="Plex-App installieren" id="app">
+
+Lade **Plex** aus dem App Store auf dem Apple TV. Beim ersten Start zeigt die App einen Code. Öffne auf dem Handy oder Rechner [plex.tv/link](https://plex.tv/link), melde dich mit dem Plex-Konto an, mit dem du die Einladung angenommen hast, und gib den Code ein.
+
+Der Server erscheint danach in der linken Seitenleiste mit seinen Bibliotheken.
+
+</Schritt>
+
+<Schritt titel="Einstellungen öffnen" id="einstellungen">
+
+Öffne oben in der Seitenleiste dein Profilbild und wähle **Einstellungen** <Ui>Settings</Ui>. Ältere App-Versionen haben den Punkt unten in der Seitenleiste.
+
+Scrolle zum Bereich **Videoqualität** <Ui>Video Quality</Ui>.
+
+</Schritt>
+
+<Schritt titel="Empfohlene Einstellungen" id="empfohlen" wichtig>
+
+Damit laufen Filme in Originalqualität und der Server muss nicht umwandeln.
+
+<Einstellungen>
+  <Einstellung name="Qualität automatisch anpassen" ui="Auto Adjust Quality" wert="Aus" />
+  <Einstellung name="Streaming im Heimnetz" ui="Home Streaming" wert="Maximum" />
+  <Einstellung name="Streaming bei Fernzugriff" ui="Internet Streaming" wert="Maximum" />
+</Einstellungen>
+
+<Bild src="/anleitungen/apple-tv/01-qualitaet.webp" alt="Plex-Einstellungen auf dem Apple TV im Bereich Videoqualität mit den Werten Aus und Maximum" quelle="mediaclients.wiki" quer />
+
+</Schritt>
+
+<Schritt titel="Bildrate und Bildbereich anpassen" id="bild">
+
+Den Bildschirm steuert tvOS, nicht Plex. Öffne die Apple-TV-Einstellungen: **Einstellungen** <Ui>Settings</Ui>, **Video und Ton** <Ui>Video and Audio</Ui>, **Inhalt anpassen** <Ui>Match Content</Ui>. Schalte **Dynamikbereich anpassen** <Ui>Match Dynamic Range</Ui> und **Bildrate anpassen** <Ui>Match Frame Rate</Ui> ein.
+
+Der Apple TV gibt HDR-Filme dann im HDR-Format und Kinofilme mit 24 Bildern pro Sekunde aus. Beim Umschalten kann der Bildschirm kurz schwarz werden oder flackern.
+
+</Schritt>
+
+<Schritt titel="Ton" id="ton">
+
+Auch den Ton regelt tvOS. Öffne **Einstellungen**, **Video und Ton** und dort **Audioformat** <Ui>Audio Format</Ui>. Die Stufe **Automatisch** <Ui>Auto</Ui> ist von Apple empfohlen, auch mit Dolby Atmos. **In Dolby Digital 5.1 konvertieren** <Ui>Convert to Dolby Digital 5.1</Ui> brauchst du nur, wenn dein Receiver weder Dolby Atmos noch Mehrkanal-PCM kann.
+
+</Schritt>
+
+<Schritt titel="Untertitel und nächste Folge" id="player">
+
+Bildbasierte Untertitel (PGS) brennt der Server ins Bild ein. Das heißt Umwandeln und kostet Qualität. Die Einstellung **Untertitel einbrennen** <Ui>Burn Subtitles</Ui> findest du im Bereich **Untertitel** <Ui>Subtitles</Ui>. Sie bleibt auf **Automatisch** <Ui>Automatic</Ui>.
+
+Im Bereich **Player-Erlebnis** <Ui>Player Experience</Ui> steuert **Automatisch abspielen** <Ui>Auto Play</Ui>, ob nach einer Folge die nächste von selbst startet.
+
+</Schritt>
+
+<Schritt titel="Bibliotheken anpinnen" id="anpinnen">
+
+1. Wähle in der Seitenleiste **Bearbeiten** <Ui>Edit</Ui>.
+2. Hebe eine Bibliothek hervor und wähle das Menü mit den drei Punkten.
+3. Wähle **Anpinnen** <Ui>Pin</Ui>.
+4. Wiederhole das für jede Bibliothek, die du auf der Startseite haben möchtest.
+
+Alle weiteren Bibliotheken findest du unter **Mehr** <Ui>More</Ui>.
+
+</Schritt>
+
+<Schritt titel="Privatsphäre einstellen" id="privatsphaere">
+
+Plex zeigt ab Werk deinen Freunden auf Plex, was du schaust. Wie du das abstellst, steht unter [Privatsphäre in Plex](/geraete/privatsphaere). Es gilt dann für alle Geräte.
+
+</Schritt>
+
+<Schritt titel="Alternative: Infuse" id="infuse">
+
+Magst du die Plex-App auf dem Apple TV nicht, gibt es mit [Infuse](/geraete/infuse) eine andere App für den Apple TV.
+
+</Schritt>
+
+</Schritte>

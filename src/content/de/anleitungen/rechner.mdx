@@ -1,0 +1,78 @@
+export const meta = { lead: "Plex am Windows-PC oder Mac, als App oder im Browser" };
+
+<Schritte>
+
+<Schritt titel="App oder Browser?" id="waehlen">
+
+Du kannst am Rechner auf zwei Wegen schauen: mit der Plex-App für Windows und Mac oder im Browser mit <PlexWeb>Plex Web</PlexWeb>. Der größte Unterschied liegt beim Ton.
+
+<Einstellungen>
+  <Einstellung name="Plex-App für Windows und Mac" wert="Bild und Ton im Original" />
+  <Einstellung name="Browser (Chrome, Edge, Firefox)" wert="Dolby und DTS als Stereo" />
+</Einstellungen>
+
+Browser spielen Dolby Digital, Dolby Digital Plus und DTS nicht ab. Der Server wandelt den Ton deshalb in AAC Stereo um. Die App spielt diese Formate im Original. Wenn du Surround-Ton über einen Receiver brauchst, nimm die App. Für Kopfhörer und Laptop-Lautsprecher reicht Stereo, dann kannst du im Browser bleiben.
+
+</Schritt>
+
+<Schritt titel="Plex-App installieren" id="app">
+
+Lade die Plex-App für deinen Rechner von der [Plex-Downloadseite](https://www.plex.tv/media-server-downloads/#plex-app) und installiere sie.
+
+- **Windows:** Starte die heruntergeladene Datei und folge dem Installationsassistenten.
+- **Mac:** Öffne die heruntergeladene Datei <Ui>.dmg</Ui> und ziehe Plex in den Ordner **Programme**.
+
+Beim ersten Start klickst du auf **Anmelden** <Ui>Sign In</Ui>. Die App öffnet den Browser. Melde dich dort mit dem Plex-Konto an, mit dem du die Einladung angenommen hast. Danach zeigt die App den Server.
+
+</Schritt>
+
+<Schritt titel="Einstellungen öffnen" id="einstellungen">
+
+Klicke oben rechts auf den Schraubenschlüssel <Ui>Settings</Ui>.
+
+<Bild src="/anleitungen/rechner/02-einstellungen.webp" alt="Plex-App am Rechner mit dem Einstellungssymbol oben rechts" quelle="mediaclients.wiki" quer />
+
+</Schritt>
+
+<Schritt titel="Empfohlene Einstellungen" id="empfohlen" wichtig>
+
+Wähle links **Qualität** <Ui>Quality</Ui>. Stelle unter **Internet-Streaming** <Ui>Internet Streaming</Ui> die **Videoqualität** <Ui>Video quality</Ui> auf **Maximum**. Damit läuft alles in Originalqualität und der Server muss nicht umwandeln.
+
+<Einstellungen>
+  <Einstellung name="Videoqualität (Internet-Streaming)" ui="Video quality" wert="Maximum" />
+  <Einstellung name="Qualität automatisch anpassen" ui="Automatically adjust quality" wert="Aus, falls vorhanden" />
+  <Einstellung name="Kleinere Videos in Originalqualität abspielen" ui="Play smaller videos at original quality" wert="An" />
+</Einstellungen>
+
+Bei **Streaming im Heimnetz** <Ui>Home Streaming</Ui> bleibt die Einstellung **Empfohlene Einstellungen verwenden** <Ui>Use recommended settings</Ui> an: Der Server spielt dann passende Filme im Original und wandelt nur um, wenn es sein muss, und zwar in höchster Qualität.
+
+<Bild src="/anleitungen/rechner/03-app-qualitaet.webp" alt="Plex-Einstellungen Qualität mit Videoqualität Maximum im Auswahlmenü" quelle="mediaclients.wiki" quer />
+
+</Schritt>
+
+<Schritt titel="Lieber im Browser bleiben" id="browser">
+
+Im Browser musst du nichts installieren. Öffne <PlexWeb>Plex Web</PlexWeb> und melde dich an. Auch hier lohnt sich ein Blick in die Qualität:
+
+1. Klicke oben rechts auf den Schraubenschlüssel <Ui>Settings</Ui>.
+2. Wähle links im Bereich **Plex Web** den Punkt **Qualität** <Ui>Quality</Ui>.
+3. Stelle die **Videoqualität** <Ui>Video quality</Ui> unter **Internet-Streaming** auf **Maximum**.
+4. Lass **Qualität automatisch anpassen** <Ui>Automatically adjust quality</Ui> ausgeschaltet.
+
+<Bild src="/anleitungen/rechner/04-browser-qualitaet.webp" alt="Plex Web Einstellungen Qualität mit Videoqualität Maximum" quelle="mediaclients.wiki" quer />
+
+Direct Play und Direct Stream sind im Browser ab Werk an, so soll es bleiben. Der Browser spielt dann Bild und Ton ab, wo er kann, und der Server wandelt nur um, was der Browser nicht versteht. Beim Bild wandelt der Server nur um, wenn der Browser das Videoformat nicht kann. Beim Ton ist es die Stereo-Umwandlung aus dem ersten Schritt.
+
+<Hinweis>
+Plex ändert die Oberfläche von Zeit zu Zeit. Die Bilder stammen von mediaclients.wiki und sind älter. Sieht dein Menü anders aus, suche nach den englischen Namen.
+</Hinweis>
+
+</Schritt>
+
+<Schritt titel="Privatsphäre einstellen" id="privatsphaere">
+
+Plex zeigt ab Werk deinen Freunden auf Plex, was du schaust. Wie du das abstellst, steht unter [Privatsphäre in Plex](/geraete/privatsphaere). Es gilt dann für alle Geräte.
+
+</Schritt>
+
+</Schritte>

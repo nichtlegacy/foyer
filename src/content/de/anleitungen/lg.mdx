@@ -1,0 +1,76 @@
+export const meta = { lead: "Plex für LG-Fernseher (webOS) einrichten" };
+
+<Schritte>
+
+<Schritt titel="Plex-App installieren" id="app">
+
+Die Plex-App gibt es für LG-Fernseher mit 4K-Display und webOS 3.0 oder neuer. Öffne am Fernseher den **LG Content Store**, suche nach **Plex** und installiere die App.
+
+Beim ersten Start zeigt die App einen Code. Öffne auf dem Handy oder Rechner [plex.tv/link](https://plex.tv/link), melde dich mit dem Plex-Konto an, mit dem du die Einladung angenommen hast, und gib den Code ein.
+
+</Schritt>
+
+<Schritt titel="Server finden" id="server">
+
+Die App kennt den Server, sobald du angemeldet bist. Der Server erscheint dann in der linken Seitenleiste mit seinen Bibliotheken.
+
+</Schritt>
+
+<Schritt titel="Einstellungen öffnen" id="einstellungen">
+
+Wähle in der linken Seitenleiste ganz oben deinen Benutzernamen. Im Menü <Ui>User</Ui> wähle **Einstellungen** <Ui>Settings</Ui>.
+
+<Bild src="/anleitungen/lg/01-einstellungen.webp" alt="Plex auf einem LG-Fernseher: Benutzermenü mit hervorgehobenem Punkt Settings" quelle="mediaclients.wiki" quer />
+
+</Schritt>
+
+<Schritt titel="Empfohlene Einstellungen" id="empfohlen" wichtig>
+
+Wähle links **Video** <Ui>Video</Ui>. Damit laufen Filme in Originalqualität und der Server muss möglichst nicht umwandeln.
+
+<Einstellungen>
+  <Einstellung name="Qualität im Heimnetz" ui="Local Quality" wert="Original" />
+  <Einstellung name="Qualität bei Fernzugriff" ui="Remote Quality" wert="Original" />
+  <Einstellung name="Online-Qualität" ui="Online Quality" wert="Original" />
+  <Einstellung name="Direktes Abspielen erlauben" ui="Allow Direct Play" wert="An" />
+  <Einstellung name="Direct Stream erlauben" ui="Allow Direct Stream" wert="An" />
+</Einstellungen>
+
+<Bild src="/anleitungen/lg/02-video.webp" alt="Plex-Einstellungen für Video auf einem LG-Fernseher mit Qualität auf Original" quelle="mediaclients.wiki" quer />
+
+Zeigt deine App stattdessen **Qualitätsvorschläge** <Ui>Quality Suggestions</Ui>, fehlen **Qualität bei Fernzugriff** und **Qualität automatisch anpassen**. Dort gilt **Maximale Qualität bei Fernzugriff** <Ui>Maximum Remote Quality</Ui> auf **Unbegrenzt** <Ui>Unlimited</Ui>.
+
+</Schritt>
+
+<Schritt titel="Untertitel" id="untertitel">
+
+Bildbasierte Untertitel (PGS) spielt der Fernseher nur auf UHD-Modellen ab webOS 4 selbst ab. Sonst brennt der Server sie ins Bild, und der Film wird umgewandelt. Das kostet Qualität und kann den Start verzögern. Textuntertitel (SRT) sind davon nicht betroffen. Die Einstellung **Untertitel einbrennen** <Ui>Burn Subtitles</Ui> bleibt auf **Automatisch** <Ui>Automatic</Ui>.
+
+</Schritt>
+
+<Schritt titel="Ton" id="ton">
+
+Die Plex-App benutzt den Player des Fernsehers. Welche Tonformate er abspielt, hängt vom Modell ab. Kann er ein Format nicht, wandelt der Server den Ton um, meist in Dolby Digital oder AAC.
+
+Hängt ein Receiver oder eine Soundbar am Fernseher und der Ton fehlt oder klingt falsch, stelle am Fernseher die digitale Ausgabe (Bitstream) für ARC ein.
+
+</Schritt>
+
+<Schritt titel="Bibliotheken anpinnen" id="anpinnen">
+
+1. Wähle in der Seitenleiste **Bearbeiten** <Ui>Edit</Ui>.
+2. Hebe eine Bibliothek hervor und wähle das Menü mit den drei Punkten.
+3. Wähle **Anpinnen** <Ui>Pin</Ui>.
+4. Wiederhole das für jede Bibliothek, die du auf der Startseite haben möchtest.
+
+Alle weiteren Bibliotheken findest du unter **Mehr** <Ui>More</Ui>.
+
+</Schritt>
+
+<Schritt titel="Privatsphäre einstellen" id="privatsphaere">
+
+Plex zeigt ab Werk deinen Freunden auf Plex, was du schaust. Wie du das abstellst, steht unter [Privatsphäre in Plex](/geraete/privatsphaere). Es gilt dann für alle Geräte.
+
+</Schritt>
+
+</Schritte>

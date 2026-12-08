@@ -1,0 +1,80 @@
+export const meta = { lead: "Plex für Samsung-Fernseher (Tizen) einrichten" };
+
+<Schritte>
+
+<Schritt titel="Plex-App installieren" id="app">
+
+Die Plex-App gibt es für Samsung-Fernseher ab Baujahr 2016 mit Tizen. Öffne am Fernseher **Apps** im Smart Hub, suche nach **Plex** und installiere die App.
+
+Beim ersten Start zeigt die App einen Code. Öffne auf dem Handy oder Rechner [plex.tv/link](https://plex.tv/link), melde dich mit dem Plex-Konto an, mit dem du die Einladung angenommen hast, und gib den Code ein.
+
+</Schritt>
+
+<Schritt titel="Server finden" id="server">
+
+Die App kennt den Server, sobald du angemeldet bist. Der Server erscheint dann in der linken Seitenleiste mit seinen Bibliotheken.
+
+<Hinweis>
+Erscheint der Server nicht, öffne **Einstellungen** <Ui>Settings</Ui> und dann den Bereich **Erweitert** <Ui>Advanced</Ui>. Stelle **Unsichere Verbindungen erlauben** <Ui>Allow Insecure Connections</Ui> auf **Immer** <Ui>Always</Ui>. Die meisten Samsung-Modelle bauen zu einem privaten Plex-Server keine gesicherte Verbindung auf.
+</Hinweis>
+
+</Schritt>
+
+<Schritt titel="Einstellungen öffnen" id="einstellungen">
+
+Öffne die linke Seitenleiste und wähle ganz oben deinen Benutzernamen. Dann wähle **Einstellungen** <Ui>Settings</Ui>. Fehlt der Name, such unten links nach **Einstellungen**.
+
+Wähle danach **Video** <Ui>Video</Ui>. Je nach Modell und App-Version heißt der Bereich auch **Qualität** <Ui>Quality</Ui>.
+
+</Schritt>
+
+<Schritt titel="Empfohlene Einstellungen" id="empfohlen" wichtig>
+
+Damit laufen Filme in Originalqualität und der Server muss möglichst nicht umwandeln.
+
+<Einstellungen>
+  <Einstellung name="Qualität im Heimnetz" ui="Local Quality" wert="Original" />
+  <Einstellung name="Qualität bei Fernzugriff" ui="Remote Quality" wert="Original" />
+  <Einstellung name="Online-Qualität" ui="Online Quality" wert="Original" />
+  <Einstellung name="Direktes Abspielen erlauben" ui="Allow Direct Play" wert="An" />
+  <Einstellung name="Direct Stream erlauben" ui="Allow Direct Stream" wert="An" />
+</Einstellungen>
+
+Zeigt deine App stattdessen **Qualitätsvorschläge** <Ui>Quality Suggestions</Ui>, fehlen **Qualität bei Fernzugriff** und **Qualität automatisch anpassen**. Dort gilt **Maximale Qualität bei Fernzugriff** <Ui>Maximum Remote Quality</Ui> auf **Unbegrenzt** <Ui>Unlimited</Ui>.
+
+</Schritt>
+
+<Schritt titel="Untertitel" id="untertitel">
+
+Bildbasierte Untertitel (PGS) spielt der Fernseher nur auf UHD-Modellen ab Tizen 3 selbst ab. Sonst brennt der Server sie ins Bild, und der Film wird umgewandelt. Das kostet Qualität und kann den Start verzögern. Textuntertitel (SRT) sind davon nicht betroffen.
+
+</Schritt>
+
+<Schritt titel="Ton" id="ton">
+
+Die Plex-App benutzt den Player des Fernsehers. Welche Tonformate er abspielt, hängt vom Modell ab. Kann er ein Format nicht, wandelt der Server den Ton um, meist in Dolby Digital oder AAC.
+
+Hängt ein Receiver oder eine Soundbar am Fernseher und der Ton fehlt oder klingt falsch, stelle am Fernseher die digitale Ausgabe (Bitstream) für ARC ein.
+
+Wechselst du die Tonspur, etwa von Deutsch auf Englisch, spielt der Fernseher nur die Standardspur direkt ab. Der Server stellt die andere Spur dann um.
+
+</Schritt>
+
+<Schritt titel="Bibliotheken anpinnen" id="anpinnen">
+
+1. Wähle in der Seitenleiste **Bearbeiten** <Ui>Edit</Ui>.
+2. Hebe eine Bibliothek hervor und wähle das Menü mit den drei Punkten.
+3. Wähle **Anpinnen** <Ui>Pin</Ui>.
+4. Wiederhole das für jede Bibliothek, die du auf der Startseite haben möchtest.
+
+Alle weiteren Bibliotheken findest du unter **Mehr** <Ui>More</Ui>.
+
+</Schritt>
+
+<Schritt titel="Privatsphäre einstellen" id="privatsphaere">
+
+Plex zeigt ab Werk deinen Freunden auf Plex, was du schaust. Wie du das abstellst, steht unter [Privatsphäre in Plex](/geraete/privatsphaere). Es gilt dann für alle Geräte.
+
+</Schritt>
+
+</Schritte>

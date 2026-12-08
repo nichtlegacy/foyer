@@ -1,0 +1,219 @@
+/* Fußzeile (DESIGN.md → Building blocks): Marke und Zustand links, Dienste rechts. Grundregeln für `footer` kommen aus globals.css. */
+.fuss {
+  padding: 40px 0 48px;
+}
+.raster {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 48px;
+  align-items: start;
+}
+.marke p {
+  margin: 12px 0 16px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.rechts h2 {
+  margin: 0 0 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--sub);
+}
+
+/* Dienste: Karten mit Markenzeichen, Punkt am Zeichen zeigt den Zustand */
+.dienste {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.dienste a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px 8px 8px;
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--text);
+  transition: background-color 0.15s, scale 0.15s ease-out;
+}
+.zeichen {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--raise);
+  transition: background-color 0.15s;
+}
+.zeichen img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+.zeichen .neutral {
+  position: static;
+  width: 24px;
+  height: 24px;
+  color: var(--sub);
+  opacity: 1;
+}
+.name {
+  display: grid;
+  min-width: 0;
+  line-height: 1.3;
+}
+.name b {
+  font-weight: 600;
+  color: var(--hi);
+}
+.name small {
+  font-size: 13px;
+  color: var(--sub);
+}
+.name small[data-lage="down"] {
+  color: var(--neg);
+  font-weight: 600;
+}
+.dienste svg {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 16px;
+  height: 16px;
+  color: var(--sub);
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+/* Punkt: läuft, gestört, unklar, lädt. Am Zeichen mit Ring in Kartenfarbe. */
+.punkt {
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--sub);
+  flex: none;
+}
+.punkt[data-lage="up"] {
+  background: var(--pos);
+}
+.punkt[data-lage="down"] {
+  background: var(--neg);
+}
+.punkt[data-lage="laedt"] {
+  background: var(--raise-2);
+}
+.zeichen .punkt {
+  position: absolute;
+  right: -4px;
+  bottom: -4px;
+  box-sizing: content-box;
+  border: 3px solid var(--surface);
+  transition: border-color 0.15s;
+}
+.zeile .punkt {
+  border-radius: 50%;
+}
+.gross {
+  width: 10px;
+  height: 10px;
+}
+
+/* Zustand in einem Satz, Link zur Statusseite. Höhe fest, der Platzhalter springt nicht. */
+.zeile {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 32px;
+  border-radius: 8px;
+  font-size: 15px;
+  color: var(--sub);
+  transition: color 0.15s;
+}
+.zeile b {
+  font-weight: 600;
+  color: var(--hi);
+}
+.zeile svg {
+  width: 16px;
+  height: 16px;
+  margin-left: -4px;
+}
+.balken {
+  width: 200px;
+  height: 14px;
+}
+
+
+@media (hover: hover) and (pointer: fine) {
+  .dienste a:hover {
+    background: var(--raise);
+  }
+  .dienste a:hover .zeichen {
+    background: var(--raise-2);
+  }
+  .dienste a:hover .punkt {
+    border-color: var(--raise);
+  }
+  .dienste a:hover svg {
+    opacity: 1;
+  }
+  .zeile:hover {
+    color: var(--hi);
+  }
+}
+.dienste a:focus-visible svg {
+  opacity: 1;
+}
+.dienste a:active {
+  scale: 0.98;
+}
+
+@media (max-width: 1180px) {
+  .raster {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+}
+
+/* Handy: Die Tab-Leiste führt schon durch den Guide, darum hier nur Marke, Zustand und Dienste. Platz für die Leiste unten. */
+@media (max-width: 820px) {
+  .fuss {
+    padding: 32px 0 calc(88px + env(safe-area-inset-bottom));
+  }
+  .raster {
+    gap: 24px;
+  }
+  .dienste {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .dienste a {
+    flex-direction: column;
+    gap: 8px;
+    padding: 14px 4px 12px;
+    text-align: center;
+  }
+  .dienste svg,
+  .name small:not([data-lage="down"]) {
+    display: none;
+  }
+  .name b {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+  }
+  .zeichen {
+    width: 36px;
+    height: 36px;
+  }
+  .zeichen img,
+  .zeichen .neutral {
+    width: 20px;
+    height: 20px;
+  }
+}

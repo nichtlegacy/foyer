@@ -1,0 +1,76 @@
+export const meta = { lead: "Plex für Android-Handys und -Tablets einrichten" };
+
+<Schritte>
+
+<Schritt titel="Plex-App installieren" id="app">
+
+Lade **Plex** aus dem [Google Play Store](https://play.google.com/store/apps/details?id=com.plexapp.android) und melde dich mit dem Plex-Konto an, mit dem du die Einladung angenommen hast. Der Server erscheint danach von selbst.
+
+</Schritt>
+
+<Schritt titel="Einstellungen öffnen" id="einstellungen">
+
+Tippe oben rechts auf dein Profilbild und dann auf **Einstellungen** <Ui>Settings</Ui>. Die Qualität findest du unter **Video und Ton** <Ui>Video & Audio</Ui>.
+
+<Hinweis>
+Das gilt für die Plex-App ab Version 2025.10. Hast du oben links ein Menü mit drei Strichen und im Menü ein Zahnrad, läuft bei dir noch die ältere Oberfläche. Dann geh zum Schritt „Ältere App-Version: Menü“.
+</Hinweis>
+
+</Schritt>
+
+<Schritt titel="Empfohlene Einstellungen" id="empfohlen" wichtig>
+
+Damit laufen Filme in Originalqualität und der Server muss nicht umwandeln. Stelle unter **Video und Ton** <Ui>Video & Audio</Ui> diese Werte ein:
+
+<Einstellungen>
+  <Einstellung name="Lokale Qualität" ui="Local Quality" wert="Maximum" />
+  <Einstellung name="WLAN-Qualität" ui="Wifi Quality" wert="Maximum" />
+  <Einstellung name="Direct Play erlauben" ui="Allow Direct Play" wert="An" />
+  <Einstellung name="Direct Stream erlauben" ui="Allow Direct Stream" wert="An" />
+  <Einstellung name="Mobilfunk-Qualität" ui="Cellular Quality" wert="Nach Datenvolumen" />
+</Einstellungen>
+
+**Lokale Qualität** gilt, wenn du im selben Netzwerk wie der Server bist. **WLAN-Qualität** gilt in jedem anderen WLAN, etwa bei Freunden oder im Hotel. **Mobilfunk-Qualität** begrenzt das Bild im Mobilfunknetz und schont dein Datenvolumen. Die Einstellung erscheint nur auf Geräten mit Mobilfunk.
+
+Direct Play und Direct Stream sorgen dafür, dass die App Bild und Ton so abspielt, wie sie sind, ohne dass der Server umrechnet. Spielt ein Film trotzdem nicht ab oder hat keinen Ton, schalte **Direct Play erlauben** testweise aus.
+
+</Schritt>
+
+<Schritt titel="Untertitel" id="untertitel">
+
+Unter **Untertitel** <Ui>Subtitles</Ui> legst du Farbe, Größe und Hintergrund fest. Bei **Untertitel einbrennen** <Ui>Burn Subtitles</Ui> bleibt **Automatisch** <Ui>Automatic</Ui> eingestellt. Der Server brennt dann nur Untertitel ins Bild, die als Bild vorliegen, zum Beispiel von Blu-rays. Dafür muss er das Video umwandeln.
+
+</Schritt>
+
+<Schritt titel="Ältere App-Version: Menü" id="alt-menue">
+
+Hast du die ältere Oberfläche, sind die Namen anders. Tippe oben links auf das Menü, dann auf das Zahnrad <Ui>Settings</Ui> und wähle **Qualität** <Ui>Quality</Ui>.
+
+<Bild src="/anleitungen/android/01-menue-alt.webp" alt="Plex auf Android mit geöffnetem Menü und Zahnrad oben" quelle="mediaclients.wiki" />
+
+</Schritt>
+
+<Schritt titel="Ältere App-Version: Maximum freischalten" id="alt-maximum">
+
+Bei **Streaming bei Fernzugriff** <Ui>Remote streaming</Ui> fehlt ab Werk die Stufe Maximum. Tippe darauf, wähle ganz unten **Alle anzeigen** <Ui>Show all</Ui> und dann **Maximum**.
+
+<Bild src="/anleitungen/android/02-maximum-alt.webp" alt="Liste der Qualitätsstufen bei Remote streaming mit Maximum oben und Alle anzeigen" quelle="mediaclients.wiki" />
+
+Diese Werte gelten in der älteren Oberfläche:
+
+<Einstellungen>
+  <Einstellung name="Qualität automatisch anpassen" ui="Automatically adjust quality" wert="Aus" />
+  <Einstellung name="Streaming bei Fernzugriff" ui="Remote streaming" wert="Maximum" />
+  <Einstellung name="Streaming im Heimnetz" ui="Home streaming" wert="Maximum" />
+  <Einstellung name="Mobile Daten begrenzen" ui="Limit cellular data" wert="0,7 Mbit/s" />
+</Einstellungen>
+
+</Schritt>
+
+<Schritt titel="Privatsphäre einstellen" id="privatsphaere">
+
+Plex zeigt ab Werk deinen Freunden auf Plex, was du schaust. Wie du das abstellst, steht unter [Privatsphäre in Plex](/geraete/privatsphaere). Es gilt dann für alle Geräte.
+
+</Schritt>
+
+</Schritte>

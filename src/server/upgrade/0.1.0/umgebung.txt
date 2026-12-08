@@ -1,0 +1,7 @@
+# Foyer 0.1.0: names of the required environment variables (no values)
+FOYER_PUBLIC_URL
+FOYER_SESSION_SECRET
+PLEX_TOKEN
+PLEX_URL
+TAUTULLI_KEY
+TAUTULLI_URL

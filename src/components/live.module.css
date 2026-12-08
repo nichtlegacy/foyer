@@ -1,0 +1,249 @@
+/* „Gerade auf <Name>“: laufende Streams als kleine Bildschirme. Tokens aus globals.css. */
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  color: var(--sub);
+}
+.status i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--sub);
+}
+.status[data-an] i {
+  background: var(--pos);
+  box-shadow: 0 0 0 3px color-mix(in oklab, var(--pos) 22%, transparent);
+}
+
+.reihe {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Platzhalter eines Bildschirms (skelette.tsx): Höhe eines Streams (alle gleich hoch, gemessen 08.11.2026 mit Poster 88 × 132 bzw. 72 × 108) */
+.reihe > .leer {
+  min-height: 235px;
+  border-radius: 16px;
+}
+
+/* Ein Bildschirm: Hintergrundbild des Titels, nach links abgedunkelt, damit die Schrift steht */
+.schirm {
+  position: relative;
+  display: grid;
+  /* Festes Raster für jeden Stream: Poster mit Titel, Gerät und Technik, Zeit. Was fehlt, bleibt leer, nichts verschiebt sich */
+  grid-template-rows: auto auto auto;
+  align-content: end;
+  gap: 12px;
+  padding: 20px 20px 16px;
+  border-radius: 16px;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.schirm[data-du] {
+  box-shadow: inset 0 0 0 1.5px var(--accent);
+}
+.hinter {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+  opacity: 0.55;
+}
+.schirm::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, var(--surface) 20%, color-mix(in oklab, var(--surface) 70%, transparent) 60%, color-mix(in oklab, var(--surface) 35%, transparent)),
+    linear-gradient(0deg, var(--surface) 0, transparent 55%);
+}
+.schirm[data-pause] .hinter {
+  opacity: 0.3;
+  filter: grayscale(1);
+}
+
+.inhalt {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: end;
+  gap: 18px;
+}
+.poster {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 88px;
+  height: 132px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--raise);
+  color: var(--sub);
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.35);
+}
+.poster svg {
+  width: 18px;
+  height: 18px;
+}
+.posterBild {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.poster::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.1);
+}
+.was {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+.was b {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 600;
+  color: var(--hi);
+}
+.was small {
+  font-size: 14px;
+  color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.du {
+  flex: none;
+  padding: 0 7px;
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 20px;
+  font-weight: 600;
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.fuss {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: 13px;
+  color: var(--text);
+}
+.geraet {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.plate {
+  width: 28px;
+  height: 28px;
+  flex: none;
+  border-radius: 7px;
+  padding: 0 4px;
+}
+.technik {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-variant-numeric: tabular-nums;
+  color: var(--sub);
+}
+.art {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text);
+}
+.art::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--pos);
+}
+.art[data-um]::before {
+  background: var(--warn);
+}
+
+.warum {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--accent-text);
+}
+.warum svg {
+  width: 14px;
+  height: 14px;
+}
+
+.zeit {
+  display: flex;
+  justify-content: space-between;
+  margin-top: -4px;
+  font-size: 12px;
+  color: var(--sub);
+  font-variant-numeric: tabular-nums;
+}
+/* Fortschritt als Kante unten am Bildschirm */
+.leiste {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: color-mix(in oklab, var(--hi) 10%, transparent);
+}
+.leiste i {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+}
+.schirm[data-pause] .leiste i {
+  background: var(--sub);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .warum:hover {
+    text-decoration: underline;
+  }
+}
+@media (max-width: 820px) {
+  .reihe {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .schirm {
+    padding: 16px 16px 14px;
+  }
+  .poster {
+    width: 72px;
+    height: 108px;
+  }
+  .reihe > .leer {
+    min-height: 205px;
+  }
+}

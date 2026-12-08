@@ -1,0 +1,41 @@
+# Foyer with Docker Compose. Settings go in .env (template: .env.example).
+# Put a reverse proxy with HTTPS in front of Foyer. It must append the client IP to
+# X-Forwarded-For (rate limits) and should send HSTS; see docs/reverse-proxy.md.
+services:
+  foyer:
+    image: ghcr.io/nichtlegacy/foyer:latest
+    container_name: foyer
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      TZ: Europe/Berlin
+    # Hardening: read-only root filesystem (writable only: data, cache, .next/cache, /tmp),
+    # no capabilities, limits for memory and processes.
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m
+      - /app/.next/cache:size=256m,uid=1000,gid=1000
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 1g
+    pids_limit: 256
+    ports:
+      # Local only by default, so just the reverse proxy on the same host can reach Foyer.
+      - "127.0.0.1:3310:3000"
+    volumes:
+      # SQLite (onboarding progress, sessions) and image cache. Named volumes: Docker
+      # copies the owner of the image directories (user "node") on first use, so Foyer
+      # can write. A bind mount (./data) would be created as root and not be writable.
+      - foyer-data:/app/data
+      - foyer-cache:/app/cache
+      # foyer.yaml (template: foyer.example.yaml) lives in ./config; without it the defaults apply.
+      - ./config:/app/config:ro
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "5"
+
+volumes:
+  foyer-data:
+  foyer-cache:

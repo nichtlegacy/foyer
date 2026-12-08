@@ -1,0 +1,69 @@
+export const meta = { lead: "Infuse auf Apple TV, iPhone, iPad und Mac mit deinem Plex-Server als Quelle einrichten" };
+
+<Schritte>
+
+<Schritt titel="Infuse installieren" id="app">
+
+Lade **Infuse** aus dem [App Store](https://apps.apple.com/app/infuse-video-player/id1136220934). Die App gibt es für Apple TV, iPhone, iPad und Mac. Sie ist kostenlos, dazu gibt es Infuse Pro als Abo oder Einmalkauf.
+
+Die Anbindung an Plex ist laut Firecore in der kostenlosen Fassung dabei. Dolby Vision und Dolby Atmos gehören zu Infuse Pro.
+
+</Schritt>
+
+<Schritt titel="Server als Quelle hinzufügen" id="quelle">
+
+Du fügst den Server als Medienserver hinzu und meldest dich dabei mit deinem Plex-Konto an.
+
+**iPhone, iPad und Mac**
+
+1. Tippe oder klicke unten rechts auf das Zahnrad <Ui>Settings</Ui> und wähle **Dateien hinzufügen** <Ui>Add Files</Ui>.
+2. Wähle im Abschnitt **Medienserver** <Ui>Media Servers</Ui> **Medienserver hinzufügen** <Ui>Add Media Server</Ui>.
+3. Wähle **Plex** und folge den Schritten zur Anmeldung. Danach erscheint der Server in der Liste.
+
+**Apple TV**
+
+1. Öffne **Einstellungen** <Ui>Settings</Ui> und dann **Freigaben** <Ui>Shares</Ui>.
+2. Wähle **Medienserver hinzufügen** <Ui>Add Media Server</Ui> und melde dich mit deinem Plex-Konto an.
+
+Infuse lädt danach Infos und Titelbilder aus den Bibliotheken.
+
+</Schritt>
+
+<Schritt titel="Empfohlene Einstellungen" id="empfohlen" wichtig>
+
+Infuse hat keine Qualitätsstufen wie die Plex-App. Es versucht, jede Datei im Original abzuspielen, ohne dass der Server umwandelt. Wichtig sind die Verbindungsart und die Auswahl der Bibliotheken.
+
+<Einstellungen>
+  <Einstellung name="Verbindungsart" ui="Advanced" wert="Direct Mode" />
+  <Einstellung name="Bibliotheken, die Infuse einliest" ui="Settings > Library" wert="Nur die, die du brauchst" />
+</Einstellungen>
+
+Die Verbindungsart wählst du auf dem Reiter **Erweitert** <Ui>Advanced</Ui>, wenn du den Server hinzufügst oder bearbeitest. Im **Direct Mode** holt Infuse die Daten erst, wenn du sie brauchst. Firecore empfiehlt das für große Bibliotheken. Im **Library Mode** liest Infuse dagegen alles ein und legt es auf dem Gerät ab. Das passt zu kleinen und mittleren Bibliotheken.
+
+Unter **Einstellungen** <Ui>Settings</Ui> und **Bibliothek** <Ui>Library</Ui> hakst du Bibliotheken ab, die Infuse nicht einlesen soll. Markierst du eine Bibliothek als **Favorit** <Ui>Favorite</Ui>, bekommt sie einen direkten Link in der App.
+
+</Schritt>
+
+<Schritt titel="Ton" id="ton">
+
+Auf dem Apple TV hat Infuse keinen Schalter für die Audio-Durchleitung. Den meisten Ton gibt die App als mehrkanaliges PCM an den Fernseher oder Receiver weiter. Dolby Atmos in E-AC3 reicht Infuse Pro an einen passenden Receiver durch. Bei TrueHD Atmos, wie es auf vielen Blu-ray-Kopien vorkommt, geht das nicht, hier wird der Ton in PCM umgewandelt.
+
+Brauchst du den vollständigen Ton ohne Umwandlung, nimm ein Gerät, das Dolby und DTS durchleiten kann, zum Beispiel ein Android-TV-Gerät mit [Plezy](/geraete/plezy).
+
+</Schritt>
+
+<Schritt titel="Mehrere Versionen und Probleme unterwegs" id="stolperstellen">
+
+Gibt es einen Film in mehreren Versionen, fragt Infuse beim ersten Abspielen, welche du willst, und merkt sich die Wahl auf diesem Gerät. Ändern kannst du sie, indem du die Wiedergabetaste oder den Titel in der Listenansicht lange drückst.
+
+Läuft ein Film zu Hause, aber nicht unterwegs, liegt das meist an Grenzen oder am Fernzugriff auf dem Server. Das kannst du in Infuse nicht ändern.
+
+</Schritt>
+
+<Schritt titel="Privatsphäre einstellen" id="privatsphaere">
+
+Infuse gleicht gesehene Titel mit Plex ab, deshalb gelten auch hier die Plex-Einstellungen dafür, was deine Freunde sehen. Wie du das abstellst, steht unter [Privatsphäre in Plex](/geraete/privatsphaere).
+
+</Schritt>
+
+</Schritte>

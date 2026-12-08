@@ -1,0 +1,2063 @@
+{
+ "neu": [
+  {
+   "ratingKey": "fx0",
+   "href": "https://plex.example.com/web/index.html#!/server/f0e1d2c3b4a5968778695a4b3c2d1e0f12345678/details?key=%2Flibrary%2Fmetadata%2F71028",
+   "titel": "Sintel",
+   "meta": "2010 · 15 Min.",
+   "summary": "Eine junge Frau sucht den kleinen Drachen, der ihr Freund geworden war, und zieht dafür durch Gebirge, Wüsten und Städte. Ein Kurzfilm der Blender Foundation über Verlust und Entschlossenheit.",
+   "art": "/fixtures/a/sintel.webp",
+   "poster": "/fixtures/p/sintel.webp",
+   "typ": "movie",
+   "bewertungen": [
+    {
+     "quelle": "rt",
+     "wert": 88,
+     "positiv": true
+    },
+    {
+     "quelle": "rt-publikum",
+     "wert": 81,
+     "positiv": true
+    }
+   ]
+  },
+  {
+   "ratingKey": "fx1",
+   "href": "https://plex.example.com/web/index.html#!/server/f0e1d2c3b4a5968778695a4b3c2d1e0f12345678/details?key=%2Flibrary%2Fmetadata%2F71027",
+   "titel": "Big Buck Bunny",
+   "meta": "2008 · 10 Min.",
+   "summary": "Ein riesiger, gutmütiger Hase genießt den Morgen im Wald, bis ihn drei Nagetiere zu sehr ärgern. Dann sinnt er auf Rache, mit erfinderischen Fallen. Ein Open-Movie-Kurzfilm der Blender Foundation.",
+   "art": "/fixtures/a/big-buck-bunny.webp",
+   "poster": "/fixtures/p/big-buck-bunny.webp",
+   "typ": "movie",
+   "bewertungen": [
+    {
+     "quelle": "rt",
+     "wert": 47,
+     "positiv": false
+    },
+    {
+     "quelle": "rt-publikum",
+     "wert": 71,
+     "positiv": true
+    }
+   ]
+  },
+  {
+   "ratingKey": "fx2",
+   "href": "https://plex.example.com/web/index.html#!/server/f0e1d2c3b4a5968778695a4b3c2d1e0f12345678/details?key=%2Flibrary%2Fmetadata%2F71029",
+   "titel": "Tears of Steel",
+   "meta": "2012 · 12 Min.",
+   "summary": "Im Amsterdam der nahen Zukunft kämpfen Wissenschaftler und Soldaten gegen Kampfroboter und gegen die Schatten einer gescheiterten Liebe. Realfilm mit Effekten aus Blender.",
+   "art": "/fixtures/a/tears-of-steel.webp",
+   "poster": "/fixtures/p/tears-of-steel.webp",
+   "typ": "movie",
+   "bewertungen": [
+    {
+     "quelle": "rt",
+     "wert": 72,
+     "positiv": true
+    },
+    {
+     "quelle": "rt-publikum",
+     "wert": 64,
+     "positiv": true
+    }
+   ]
+  },
+  {
+   "ratingKey": "fx3",
+   "href": "https://plex.example.com/web/index.html#!/server/f0e1d2c3b4a5968778695a4b3c2d1e0f12345678/details?key=%2Flibrary%2Fmetadata%2F71003",
+   "titel": "Elephants Dream",
+   "meta": "2006 · 11 Min.",
+   "summary": "Der erfahrene Proog und der unsichere Emo erkunden eine riesige, rätselhafte Maschine. Surreal und komplett mit Blender gebaut: der erste Open-Movie der Blender Foundation.",
+   "art": "/fixtures/a/elephants-dream.webp",
+   "poster": "/fixtures/p/elephants-dream.webp",
+   "typ": "movie",
+   "bewertungen": [
+    {
+     "quelle": "rt",
+     "wert": 93,
+     "positiv": true
+    },
+    {
+     "quelle": "rt-publikum",
+     "wert": 90,
+     "positiv": true
+    }
+   ]
+  },
+  {
+   "ratingKey": "fx4",
+   "href": "https://plex.example.com/web/index.html#!/server/f0e1d2c3b4a5968778695a4b3c2d1e0f12345678/details?key=%2Flibrary%2Fmetadata%2F71001",
+   "titel": "Cosmos Laundromat",
+   "meta": "2015 · 12 Min.",
+   "summary": "Auf einer kargen Insel trifft das lebensmüde Schaf Franck einen Vertreter, der ihm eine ganze Reihe neuer Leben verspricht. Ein surreales Kurzfilm-Märchen.",
+   "art": "/fixtures/a/cosmos-laundromat.webp",
+   "poster": "/fixtures/p/cosmos-laundromat.webp",
+   "typ": "movie",
+   "bewertungen": [
+    {
+     "quelle": "rt",
+     "wert": 55,
+     "positiv": false
+    },
+    {
+     "quelle": "rt-publikum",
+     "wert": 60,
+     "positiv": true
+    }
+   ]
+  },
+  {
+   "ratingKey": "fx5",
+   "href": "https://plex.example.com/web/index.html#!/server/f0e1d2c3b4a5968778695a4b3c2d1e0f12345678/details?key=%2Flibrary%2Fmetadata%2F71012",
+   "titel": "Coffee Run",
+   "meta": "2020 · 3 Min.",
+   "summary": "Ein Becher Kaffee, ein Wettlauf durch die Stationen eines Lebens: von der Geburt über Hochzeit und Familie bis zum Abschied. Sehr kurz, sehr bunt, aus dem Blender Studio.",
+   "art": "/fixtures/a/coffee-run.webp",
+   "poster": "/fixtures/p/coffee-run.webp",
+   "typ": "movie",
+   "bewertungen": [
+    {
+     "quelle": "tmdb",
+     "wert": 69
+    }
+   ]
+  },
+  {
+   "ratingKey": "fx6",
+   "href": "https://plex.example.com/web/index.html#!/server/f0e1d2c3b4a5968778695a4b3c2d1e0f12345678/details?key=%2Flibrary%2Fmetadata%2F71021",
+   "titel": "Sprite Fright",
+   "meta": "2021 · 11 Min.",
+   "summary": "Eine Horror-Komödie im Wald: Ein Ausflug mit Freunden weckt uralte Waldgeister, die davon gar nicht begeistert sind. Aufwendig gezeichneter Kurzfilm aus dem Blender Studio.",
+   "art": "/fixtures/a/sprite-fright.webp",
+   "poster": "/fixtures/p/sprite-fright.webp",
+   "typ": "movie",
+   "bewertungen": [
+    {
+     "quelle": "rt",
+     "wert": 64,
+     "positiv": true
+    },
+    {
+     "quelle": "rt-publikum",
+     "wert": 52,
+     "positiv": false
+    }
+   ]
+  },
+  {
+   "ratingKey": "fx7",
+   "href": "https://plex.example.com/web/index.html#!/server/f0e1d2c3b4a5968778695a4b3c2d1e0f12345678/details?key=%2Flibrary%2Fmetadata%2F71024",
+   "titel": "Metropolis",
+   "meta": "1927 · 2 Std. 28 Min.",
+   "summary": "In der Stadt der Zukunft schuften die einen unter der Erde an den Maschinen, die anderen leben oben im Luxus. Der Sohn des Herrschers verliebt sich in eine Frau aus der Unterstadt und gerät mitten in einen Aufstand. Stummfilm von Fritz Lang.",
+   "art": "/fixtures/a/metropolis.webp",
+   "poster": "/fixtures/p/metropolis.webp",
+   "typ": "movie",
+   "bewertungen": [
+    {
+     "quelle": "rt",
+     "wert": 81,
+     "positiv": true
+    },
+    {
+     "quelle": "rt-publikum",
+     "wert": 58,
+     "positiv": false
+    }
+   ]
+  }
+ ],
+ "zuletzt": {
+  "1": [
+   {
+    "ratingKey": "71028",
+    "guid": "plex://movie/fx-71028",
+    "titel": "Sintel",
+    "zeile": "2010",
+    "poster": "/fixtures/p/sintel.webp",
+    "tage": 0
+   },
+   {
+    "ratingKey": "71027",
+    "guid": "plex://movie/fx-71027",
+    "titel": "Big Buck Bunny",
+    "zeile": "2008",
+    "poster": "/fixtures/p/big-buck-bunny.webp",
+    "tage": 1
+   },
+   {
+    "ratingKey": "71124",
+    "guid": "plex://movie/fx-71024",
+    "titel": "Metropolis",
+    "zeile": "1927",
+    "poster": "/fixtures/p/metropolis.webp",
+    "tage": 3
+   },
+   {
+    "ratingKey": "71029",
+    "guid": "plex://movie/fx-71029",
+    "titel": "Tears of Steel",
+    "zeile": "2012",
+    "poster": "/fixtures/p/tears-of-steel.webp",
+    "tage": 4
+   },
+   {
+    "ratingKey": "71003",
+    "guid": "plex://movie/fx-71003",
+    "titel": "Elephants Dream",
+    "zeile": "2006",
+    "poster": "/fixtures/p/elephants-dream.webp",
+    "tage": 6
+   },
+   {
+    "ratingKey": "71001",
+    "guid": "plex://movie/fx-71001",
+    "titel": "Cosmos Laundromat",
+    "zeile": "2015",
+    "poster": "/fixtures/p/cosmos-laundromat.webp",
+    "tage": 9
+   }
+  ],
+  "2": [
+   {
+    "ratingKey": "70101",
+    "guid": "plex://show/fx-70101",
+    "titel": "Les Vampires",
+    "zeile": "Staffel 3 · 4 neue Folgen",
+    "poster": "/fixtures/p/les-vampires.webp",
+    "tage": 0
+   },
+   {
+    "ratingKey": "70102",
+    "guid": "plex://show/fx-70102",
+    "titel": "Fantômas",
+    "zeile": "Staffel 2",
+    "poster": "/fixtures/p/fantomas.webp",
+    "tage": 1
+   },
+   {
+    "ratingKey": "70103",
+    "guid": "plex://show/fx-70103",
+    "titel": "Judex",
+    "zeile": "Staffel 1 · 6 neue Folgen",
+    "poster": "/fixtures/p/judex.webp",
+    "tage": 2
+   },
+   {
+    "ratingKey": "70104",
+    "guid": "plex://show/fx-70104",
+    "titel": "The Perils of Pauline",
+    "zeile": "Staffel 5",
+    "poster": "/fixtures/p/perils-of-pauline.webp",
+    "tage": 4
+   },
+   {
+    "ratingKey": "70111",
+    "guid": "plex://show/fx-70111",
+    "titel": "Flash Gordon",
+    "zeile": "Staffel 2 · 2 neue Folgen",
+    "poster": "/fixtures/p/flash-gordon.webp",
+    "tage": 7
+   },
+   {
+    "ratingKey": "70114",
+    "guid": "plex://show/fx-70114",
+    "titel": "The Phantom Empire",
+    "zeile": "Staffel 1",
+    "poster": "/fixtures/p/phantom-empire.webp",
+    "tage": 12
+   }
+  ],
+  "3": [
+   {
+    "ratingKey": "73001",
+    "guid": "plex://movie/fx-73001",
+    "titel": "Nanook of the North",
+    "zeile": "1922",
+    "poster": "/fixtures/p/nanook.webp",
+    "tage": 3
+   },
+   {
+    "ratingKey": "73002",
+    "guid": "plex://movie/fx-73002",
+    "titel": "The River",
+    "zeile": "1938",
+    "poster": "/fixtures/p/the-river.webp",
+    "tage": 6
+   },
+   {
+    "ratingKey": "73003",
+    "guid": "plex://movie/fx-73003",
+    "titel": "Grass",
+    "zeile": "1927",
+    "poster": "/fixtures/p/grass.webp",
+    "tage": 13
+   },
+   {
+    "ratingKey": "73004",
+    "guid": "plex://movie/fx-73004",
+    "titel": "Der Mann mit der Kamera",
+    "zeile": "1929",
+    "poster": "/fixtures/p/mann-mit-der-kamera.webp",
+    "tage": 20
+   }
+  ],
+  "5": [
+   {
+    "ratingKey": "71024",
+    "guid": "plex://movie/fx-71024",
+    "titel": "Metropolis",
+    "zeile": "1927",
+    "poster": "/fixtures/p/metropolis.webp",
+    "tage": 2
+   },
+   {
+    "ratingKey": "71022",
+    "guid": "plex://movie/fx-71022",
+    "titel": "Nosferatu – Eine Symphonie des Grauens",
+    "zeile": "1922",
+    "poster": "/fixtures/p/nosferatu.webp",
+    "tage": 5
+   },
+   {
+    "ratingKey": "71023",
+    "guid": "plex://movie/fx-71023",
+    "titel": "Das Cabinet des Dr. Caligari",
+    "zeile": "1920",
+    "poster": "/fixtures/p/caligari.webp",
+    "tage": 7
+   },
+   {
+    "ratingKey": "71025",
+    "guid": "plex://movie/fx-71025",
+    "titel": "Der General",
+    "zeile": "1926",
+    "poster": "/fixtures/p/der-general.webp",
+    "tage": 10
+   },
+   {
+    "ratingKey": "76001",
+    "guid": "plex://movie/fx-76001",
+    "titel": "Sherlock Jr.",
+    "zeile": "1924",
+    "poster": "/fixtures/p/sherlock-jr.webp",
+    "tage": 14
+   },
+   {
+    "ratingKey": "76002",
+    "guid": "plex://movie/fx-76002",
+    "titel": "The Kid",
+    "zeile": "1921",
+    "poster": "/fixtures/p/the-kid.webp",
+    "tage": 19
+   }
+  ],
+  "11": [
+   {
+    "ratingKey": "71004",
+    "guid": "plex://movie/fx-71004",
+    "titel": "Die Nacht der lebenden Toten",
+    "zeile": "1968",
+    "poster": "/fixtures/p/nacht-der-lebenden-toten.webp",
+    "tage": 1
+   },
+   {
+    "ratingKey": "71005",
+    "guid": "plex://movie/fx-71005",
+    "titel": "His Girl Friday",
+    "zeile": "1940",
+    "poster": "/fixtures/p/his-girl-friday.webp",
+    "tage": 2
+   },
+   {
+    "ratingKey": "71006",
+    "guid": "plex://movie/fx-71006",
+    "titel": "Plan 9 from Outer Space",
+    "zeile": "1957",
+    "poster": "/fixtures/p/plan-9.webp",
+    "tage": 4
+   },
+   {
+    "ratingKey": "71007",
+    "guid": "plex://movie/fx-71007",
+    "titel": "Charade",
+    "zeile": "1963",
+    "poster": "/fixtures/p/charade.webp",
+    "tage": 8
+   },
+   {
+    "ratingKey": "71008",
+    "guid": "plex://movie/fx-71008",
+    "titel": "Goldrausch",
+    "zeile": "1925",
+    "poster": "/fixtures/p/goldrausch.webp",
+    "tage": 11
+   },
+   {
+    "ratingKey": "71009",
+    "guid": "plex://movie/fx-71009",
+    "titel": "Detour",
+    "zeile": "1945",
+    "poster": "/fixtures/p/detour.webp",
+    "tage": 15
+   }
+  ],
+  "12": [
+   {
+    "ratingKey": "70199",
+    "guid": "plex://show/fx-70101",
+    "titel": "Les Vampires",
+    "zeile": "Staffel 3 · 4 neue Folgen",
+    "poster": "/fixtures/p/les-vampires.webp",
+    "tage": 1
+   },
+   {
+    "ratingKey": "70105",
+    "guid": "plex://show/fx-70105",
+    "titel": "Radar Men from the Moon",
+    "zeile": "Staffel 8",
+    "poster": "/fixtures/p/radar-men.webp",
+    "tage": 3
+   },
+   {
+    "ratingKey": "70106",
+    "guid": "plex://show/fx-70106",
+    "titel": "Undersea Kingdom",
+    "zeile": "Staffel 1 · 8 neue Folgen",
+    "poster": "/fixtures/p/undersea-kingdom.webp",
+    "tage": 5
+   },
+   {
+    "ratingKey": "70107",
+    "guid": "plex://show/fx-70107",
+    "titel": "Zorro Rides Again",
+    "zeile": "Staffel 4",
+    "poster": "/fixtures/p/zorro-rides-again.webp",
+    "tage": 8
+   },
+   {
+    "ratingKey": "70108",
+    "guid": "plex://show/fx-70108",
+    "titel": "The Lost City",
+    "zeile": "Staffel 2",
+    "poster": "/fixtures/p/the-lost-city.webp",
+    "tage": 10
+   },
+   {
+    "ratingKey": "70109",
+    "guid": "plex://show/fx-70109",
+    "titel": "The Exploits of Elaine",
+    "zeile": "Staffel 6",
+    "poster": "/fixtures/p/exploits-of-elaine.webp",
+    "tage": 16
+   }
+  ],
+  "14": [
+   {
+    "ratingKey": "75001",
+    "guid": "plex://show/fx-75001",
+    "titel": "Apollo – Die Mondmissionen",
+    "zeile": "Staffel 1 · 3 neue Folgen",
+    "poster": "/fixtures/p/apollo.webp",
+    "tage": 2
+   },
+   {
+    "ratingKey": "75002",
+    "guid": "plex://show/fx-75002",
+    "titel": "Hubble – Blick ins All",
+    "zeile": "Staffel 2",
+    "poster": "/fixtures/p/hubble.webp",
+    "tage": 5
+   },
+   {
+    "ratingKey": "75003",
+    "guid": "plex://show/fx-75003",
+    "titel": "Curiosity – Roboter auf dem Mars",
+    "zeile": "Staffel 1",
+    "poster": "/fixtures/p/curiosity.webp",
+    "tage": 9
+   },
+   {
+    "ratingKey": "75004",
+    "guid": "plex://show/fx-75004",
+    "titel": "Voyager – Die große Reise",
+    "zeile": "Staffel 4",
+    "poster": "/fixtures/p/voyager.webp",
+    "tage": 17
+   }
+  ],
+  "16": [
+   {
+    "ratingKey": "70201",
+    "guid": "plex://show/fx-70201",
+    "titel": "Caminandes",
+    "zeile": "Staffel 2 · 3 neue Folgen",
+    "poster": "/fixtures/p/caminandes.webp",
+    "tage": 1
+   },
+   {
+    "ratingKey": "70202",
+    "guid": "plex://show/fx-70202",
+    "titel": "Felix the Cat",
+    "zeile": "Staffel 1",
+    "poster": "/fixtures/p/felix.webp",
+    "tage": 4
+   },
+   {
+    "ratingKey": "70203",
+    "guid": "plex://show/fx-70203",
+    "titel": "Momotarō – Umi no Shinpei",
+    "zeile": "Staffel 1 · 12 neue Folgen",
+    "poster": "/fixtures/p/momotaro-shinpei.webp",
+    "tage": 6
+   },
+   {
+    "ratingKey": "70204",
+    "guid": "plex://show/fx-70204",
+    "titel": "Princess Iron Fan",
+    "zeile": "Staffel 3",
+    "poster": "/fixtures/p/princess-iron-fan.webp",
+    "tage": 9
+   },
+   {
+    "ratingKey": "77001",
+    "guid": "plex://show/fx-77001",
+    "titel": "Gertie the Dinosaur",
+    "zeile": "Staffel 1",
+    "poster": "/fixtures/p/gertie.webp",
+    "tage": 13
+   },
+   {
+    "ratingKey": "77002",
+    "guid": "plex://show/fx-77002",
+    "titel": "Spring",
+    "zeile": "Staffel 2",
+    "poster": "/fixtures/p/spring.webp",
+    "tage": 18
+   }
+  ]
+ },
+ "beliebt": [
+  {
+   "titel": "Radar Men from the Moon",
+   "ratingKey": "70105",
+   "poster": "/fixtures/p/radar-men.webp",
+   "personen": 5,
+   "plays": 57,
+   "sekunden": 59247
+  },
+  {
+   "titel": "Les Vampires",
+   "ratingKey": "70101",
+   "poster": "/fixtures/p/les-vampires.webp",
+   "personen": 4,
+   "plays": 32,
+   "sekunden": 37987
+  },
+  {
+   "titel": "Metropolis",
+   "ratingKey": "71024",
+   "poster": "/fixtures/p/metropolis.webp",
+   "personen": 3,
+   "plays": 20,
+   "sekunden": 150960
+  },
+  {
+   "titel": "Elephants Dream",
+   "ratingKey": "71003",
+   "poster": "/fixtures/p/elephants-dream.webp",
+   "personen": 3,
+   "plays": 3,
+   "sekunden": 1668
+  },
+  {
+   "titel": "Fantômas",
+   "ratingKey": "70102",
+   "poster": "/fixtures/p/fantomas.webp",
+   "personen": 2,
+   "plays": 43,
+   "sekunden": 51796
+  },
+  {
+   "titel": "Caminandes",
+   "ratingKey": "70201",
+   "poster": "/fixtures/p/caminandes.webp",
+   "personen": 2,
+   "plays": 15,
+   "sekunden": 17224
+  },
+  {
+   "titel": "Judex",
+   "ratingKey": "70103",
+   "poster": "/fixtures/p/judex.webp",
+   "personen": 1,
+   "plays": 75,
+   "sekunden": 168015
+  },
+  {
+   "titel": "The Perils of Pauline",
+   "ratingKey": "70104",
+   "poster": "/fixtures/p/perils-of-pauline.webp",
+   "personen": 1,
+   "plays": 54,
+   "sekunden": 65557
+  },
+  {
+   "titel": "The Phantom Empire",
+   "ratingKey": "70114",
+   "poster": "/fixtures/p/phantom-empire.webp",
+   "personen": 1,
+   "plays": 37,
+   "sekunden": 45518
+  },
+  {
+   "titel": "Flash Gordon",
+   "ratingKey": "70111",
+   "poster": "/fixtures/p/flash-gordon.webp",
+   "personen": 1,
+   "plays": 36,
+   "sekunden": 41341
+  },
+  {
+   "titel": "Undersea Kingdom",
+   "ratingKey": "70106",
+   "poster": "/fixtures/p/undersea-kingdom.webp",
+   "personen": 1,
+   "plays": 16,
+   "sekunden": 68211
+  },
+  {
+   "titel": "Zorro Rides Again",
+   "ratingKey": "70107",
+   "poster": "/fixtures/p/zorro-rides-again.webp",
+   "personen": 1,
+   "plays": 16,
+   "sekunden": 52035
+  }
+ ],
+ "bibliotheken": [
+  {
+   "id": 1,
+   "name": "Filme",
+   "typ": "movie",
+   "anzahl": 1840,
+   "folgen": null,
+   "neu7": 6
+  },
+  {
+   "id": 2,
+   "name": "Serien",
+   "typ": "show",
+   "anzahl": 235,
+   "folgen": 9800,
+   "neu7": 13
+  },
+  {
+   "id": 3,
+   "name": "Dokumentationen",
+   "typ": "movie",
+   "anzahl": 41,
+   "folgen": null,
+   "neu7": 0
+  },
+  {
+   "id": 14,
+   "name": "Dokumentationen - Serien",
+   "typ": "show",
+   "anzahl": 28,
+   "folgen": 190,
+   "neu7": 0
+  },
+  {
+   "id": 5,
+   "name": "Filme - 4K",
+   "typ": "movie",
+   "anzahl": 64,
+   "folgen": null,
+   "neu7": 0
+  },
+  {
+   "id": 11,
+   "name": "Filme - Archiv",
+   "typ": "movie",
+   "anzahl": 2750,
+   "folgen": null,
+   "neu7": 120
+  },
+  {
+   "id": 12,
+   "name": "Serien - Archiv",
+   "typ": "show",
+   "anzahl": 130,
+   "folgen": 6100,
+   "neu7": 21
+  },
+  {
+   "id": 16,
+   "name": "Anime - Archiv",
+   "typ": "show",
+   "anzahl": 110,
+   "folgen": 3200,
+   "neu7": 40
+  },
+  {
+   "id": 15,
+   "name": "Kurzclips",
+   "typ": "show",
+   "anzahl": 3,
+   "folgen": 150,
+   "neu7": 0
+  },
+  {
+   "id": 7,
+   "name": "Konzerte",
+   "typ": "movie",
+   "anzahl": 14,
+   "folgen": null,
+   "neu7": 0
+  },
+  {
+   "id": 13,
+   "name": "Heimvideos",
+   "typ": "movie",
+   "anzahl": 78,
+   "folgen": null,
+   "neu7": 0
+  },
+  {
+   "id": 4,
+   "name": "Musik",
+   "typ": "artist",
+   "anzahl": 1,
+   "folgen": 91,
+   "neu7": 0
+  }
+ ],
+ "bibliothekenYaml": [
+  {
+   "name": "Filme",
+   "kurz": "Alles, was du dir in Seerr wünschst",
+   "text": "Alles, was du dir in Seerr wünschst, sobald es digital oder auf Blu-ray erschienen ist.",
+   "standard": true,
+   "bis": 1080
+  },
+  {
+   "name": "Filme - 4K",
+   "kurz": "Ausgewählte Filme in 4K",
+   "text": "Ausgewählte Filme in 4K, für große Fernseher und schnelle Leitungen.",
+   "bis": 2160,
+   "qualitaet": "2160p, teils Remux",
+   "merkmale": [
+    "4k"
+   ]
+  },
+  {
+   "name": "Filme - Archiv",
+   "zuletzt": false,
+   "kurz": "Experimentell, sehr viele Filme",
+   "text": "Eine experimentelle Bibliothek mit sehr vielen Filmen. Nicht jeder hat Zugriff darauf.",
+   "bis": 2160,
+   "merkmale": [
+    "experimentell"
+   ]
+  },
+  {
+   "name": "Serien",
+   "kurz": "Neue Folgen kommen von selbst",
+   "text": "Alles, was du dir in Seerr wünschst. Neue Folgen kommen von selbst dazu.",
+   "standard": true,
+   "bis": 1080
+  },
+  {
+   "name": "Serien - Archiv",
+   "zuletzt": false,
+   "kurz": "Experimentell, sehr viele Serien",
+   "text": "Eine experimentelle Bibliothek mit sehr vielen Serien. Nicht jeder hat Zugriff darauf.",
+   "bis": 2160,
+   "merkmale": [
+    "experimentell"
+   ]
+  },
+  {
+   "name": "Anime - Archiv",
+   "zuletzt": false,
+   "kurz": "Von Klassikern bis zu aktuellen Staffeln",
+   "text": "Alles rund um Anime und Zeichentrick, von frühen Klassikern bis zu aktuellen Staffeln.",
+   "merkmale": [
+    "anime",
+    "experimentell"
+   ]
+  },
+  {
+   "name": "Dokumentationen",
+   "kurz": "Dokumentarfilme",
+   "text": "Dokumentarfilme.",
+   "standard": true,
+   "bis": 1080
+  },
+  {
+   "name": "Dokumentationen - Serien",
+   "kurz": "Dokuserien",
+   "text": "Dokuserien.",
+   "standard": true,
+   "bis": 1080
+  },
+  {
+   "name": "Kurzclips",
+   "ausblenden": true
+  },
+  {
+   "name": "Konzerte",
+   "ausblenden": true
+  },
+  {
+   "name": "Heimvideos",
+   "ausblenden": true
+  },
+  {
+   "name": "Musik",
+   "ausblenden": true
+  }
+ ],
+ "wiedergaben": {
+  "tage": [
+   "2026-10-10",
+   "2026-10-11",
+   "2026-10-12",
+   "2026-10-13",
+   "2026-10-14",
+   "2026-10-15",
+   "2026-10-16",
+   "2026-10-17",
+   "2026-10-18",
+   "2026-10-19",
+   "2026-10-20",
+   "2026-10-21",
+   "2026-10-22",
+   "2026-10-23",
+   "2026-10-24",
+   "2026-10-25",
+   "2026-10-26",
+   "2026-10-27",
+   "2026-10-28",
+   "2026-10-29",
+   "2026-10-30",
+   "2026-10-31",
+   "2026-11-01",
+   "2026-11-02",
+   "2026-11-03",
+   "2026-11-04",
+   "2026-11-05",
+   "2026-11-06",
+   "2026-11-07",
+   "2026-11-08"
+  ],
+  "gesamt": [
+   15,
+   36,
+   40,
+   24,
+   33,
+   36,
+   15,
+   33,
+   20,
+   19,
+   18,
+   25,
+   23,
+   10,
+   21,
+   38,
+   29,
+   17,
+   24,
+   24,
+   35,
+   17,
+   25,
+   31,
+   32,
+   21,
+   23,
+   13,
+   15,
+   26
+  ],
+  "serien": [
+   10,
+   27,
+   37,
+   21,
+   29,
+   32,
+   11,
+   29,
+   15,
+   16,
+   14,
+   24,
+   23,
+   8,
+   17,
+   34,
+   28,
+   15,
+   20,
+   19,
+   29,
+   11,
+   19,
+   25,
+   28,
+   17,
+   20,
+   10,
+   10,
+   24
+  ],
+  "filme": [
+   5,
+   9,
+   3,
+   3,
+   4,
+   4,
+   4,
+   4,
+   5,
+   3,
+   4,
+   1,
+   0,
+   2,
+   4,
+   4,
+   1,
+   2,
+   4,
+   5,
+   6,
+   6,
+   6,
+   6,
+   4,
+   4,
+   3,
+   3,
+   5,
+   2
+  ],
+  "du": [
+   1,
+   2,
+   5,
+   2,
+   3,
+   3,
+   1,
+   5,
+   5,
+   3,
+   2,
+   4,
+   2,
+   1,
+   2,
+   4,
+   2,
+   4,
+   4,
+   1,
+   0,
+   1,
+   3,
+   2,
+   1,
+   2,
+   1,
+   0,
+   4,
+   6
+  ]
+ },
+ "geraete": [
+  {
+   "id": "chrome",
+   "name": "Chrome",
+   "app": "Plex Web",
+   "marke": "chrome",
+   "plays": 11,
+   "seq": [
+    "a",
+    "a",
+    "a",
+    "o",
+    "a",
+    "a",
+    "o",
+    "a",
+    "a",
+    "a",
+    "a"
+   ],
+   "bildOriginal": 11,
+   "tonOriginal": 2,
+   "beispiel": {
+    "titel": "Radar Men from the Moon - Folge 6",
+    "bild": [
+     "H.264 1080p",
+     "H.264 1080p",
+     true
+    ],
+    "ton": [
+     "Dolby Digital Plus 5.1",
+     "AAC Stereo",
+     false
+    ]
+   },
+   "bildUmgewandeltBei": []
+  },
+  {
+   "id": "atv",
+   "name": "Apple TV",
+   "app": "Plex für Apple TV",
+   "marke": "appletv",
+   "plays": 147,
+   "seq": [
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o"
+   ],
+   "bildOriginal": 139,
+   "tonOriginal": 147,
+   "beispiel": {
+    "titel": "Les Vampires - Folge 4",
+    "bild": [
+     "H.264 1080p",
+     "H.264 1080p",
+     true
+    ],
+    "ton": [
+     "Dolby Digital Plus 5.1",
+     "Dolby Digital Plus 5.1",
+     true
+    ]
+   },
+   "bildUmgewandeltBei": [
+    "Radar Men from the Moon"
+   ]
+  },
+  {
+   "id": "infuse",
+   "name": "Infuse",
+   "app": "auf Apple TV",
+   "marke": "infuse",
+   "plays": 6,
+   "seq": [
+    "o",
+    "o",
+    "o",
+    "o",
+    "o",
+    "o"
+   ],
+   "bildOriginal": 6,
+   "tonOriginal": 6,
+   "beispiel": {
+    "titel": "Die Reise zum Mond",
+    "bild": [
+     "H.264 1080p",
+     "H.264 1080p",
+     true
+    ],
+    "ton": [
+     "Dolby Digital 5.1",
+     "Dolby Digital 5.1",
+     true
+    ]
+   },
+   "bildUmgewandeltBei": []
+  },
+  {
+   "id": "plezy",
+   "name": "Fernseher im Wohnzimmer",
+   "app": "Plezy auf Android TV",
+   "marke": "plezy",
+   "plays": 3,
+   "seq": [
+    "o",
+    "o",
+    "o"
+   ],
+   "bildOriginal": 3,
+   "tonOriginal": 3,
+   "beispiel": {
+    "titel": "Undersea Kingdom - Folge 3",
+    "bild": [
+     "HEVC 4K",
+     "HEVC 4K",
+     true
+    ],
+    "ton": [
+     "Dolby Digital Plus 5.1",
+     "Dolby Digital Plus 5.1",
+     true
+    ]
+   },
+   "bildUmgewandeltBei": []
+  },
+  {
+   "id": "mac",
+   "name": "Mac",
+   "app": "Plex für Mac",
+   "marke": "mac",
+   "plays": 2,
+   "seq": [
+    "o",
+    "o"
+   ],
+   "bildOriginal": 2,
+   "tonOriginal": 2,
+   "beispiel": {
+    "titel": "Fantômas - Folge 5",
+    "bild": [
+     "HEVC 4K",
+     "HEVC 4K",
+     true
+    ],
+    "ton": [
+     "Dolby Digital Plus 5.1",
+     "Dolby Digital Plus 5.1",
+     true
+    ]
+   },
+   "bildUmgewandeltBei": []
+  }
+ ],
+ "status": {
+  "dienste": [
+   {
+    "id": "1",
+    "name": "Plex",
+    "beschreibung": "Filme und Serien",
+    "url": "https://plex.example.com/web/index.html",
+    "zeichen": "plex",
+    "aktuell": "up",
+    "fenster": {
+     "24h": {
+      "pct": 99.93,
+      "bars": [
+       99.93,
+       100,
+       99.92,
+       100,
+       99.91,
+       100,
+       99.9,
+       100,
+       100,
+       100,
+       100,
+       99.98,
+       99.96,
+       100,
+       100,
+       98.2,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100
+      ]
+     },
+     "7d": {
+      "pct": 96.8,
+      "bars": [
+       99.92,
+       99.83,
+       100,
+       100,
+       100,
+       77.77,
+       99.93
+      ]
+     },
+     "30d": {
+      "pct": 99.11,
+      "bars": [
+       99.98,
+       99.64,
+       99.87,
+       99.81,
+       99.75,
+       99.93,
+       98.7,
+       99.82,
+       99.95,
+       100,
+       99.74,
+       100,
+       100,
+       99.87,
+       99.86,
+       99.96,
+       100,
+       99.98,
+       99.9,
+       99.46,
+       99.95,
+       99.61,
+       99.84,
+       99.92,
+       99.83,
+       100,
+       100,
+       100,
+       77.77,
+       99.93
+      ]
+     }
+    }
+   },
+   {
+    "id": "2",
+    "name": "Seerr",
+    "beschreibung": "Wünsche",
+    "url": "https://seerr.example.com",
+    "zeichen": "seerr",
+    "aktuell": "up",
+    "fenster": {
+     "24h": {
+      "pct": 100.0,
+      "bars": [
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100
+      ]
+     },
+     "7d": {
+      "pct": 96.79,
+      "bars": [
+       100,
+       99.95,
+       100,
+       100,
+       100,
+       77.34,
+       100
+      ]
+     },
+     "30d": {
+      "pct": 99.17,
+      "bars": [
+       100,
+       99.98,
+       99.92,
+       99.86,
+       100,
+       99.97,
+       99.2,
+       100,
+       99.96,
+       100,
+       99.94,
+       100,
+       100,
+       100,
+       100,
+       99.94,
+       99.98,
+       100,
+       99.98,
+       98.82,
+       99.97,
+       99.71,
+       99.99,
+       100,
+       99.95,
+       100,
+       100,
+       100,
+       77.34,
+       100
+      ]
+     }
+    }
+   },
+   {
+    "id": "3",
+    "name": "Tautulli",
+    "beschreibung": "Statistiken",
+    "url": "https://tautulli.example.com",
+    "zeichen": "tautulli",
+    "aktuell": "up",
+    "fenster": {
+     "24h": {
+      "pct": 100.0,
+      "bars": [
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100,
+       100
+      ]
+     },
+     "7d": {
+      "pct": 96.81,
+      "bars": [
+       99.99,
+       99.93,
+       100,
+       99.98,
+       100,
+       77.62,
+       100
+      ]
+     },
+     "30d": {
+      "pct": 99.16,
+      "bars": [
+       100,
+       99.97,
+       99.91,
+       99.85,
+       100,
+       99.96,
+       99.19,
+       100,
+       99.95,
+       100,
+       99.93,
+       99.99,
+       100,
+       100,
+       99.99,
+       100,
+       99.96,
+       99.94,
+       100,
+       98.7,
+       100,
+       99.37,
+       100,
+       99.99,
+       99.93,
+       100,
+       99.98,
+       100,
+       77.62,
+       100
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "sammlungenRoh": {
+  "1": [
+   {
+    "ratingKey": "9100",
+    "titel": "Neu diese Woche",
+    "sortTitel": "!010_Neu diese Woche",
+    "anzahl": 12,
+    "typ": "movie",
+    "bibliothek": "Filme"
+   },
+   {
+    "ratingKey": "9101",
+    "titel": "Leise Komödien",
+    "sortTitel": "!020_Leise Komödien",
+    "anzahl": 24,
+    "typ": "movie",
+    "bibliothek": "Filme"
+   },
+   {
+    "ratingKey": "9102",
+    "titel": "Nachtfahrten",
+    "sortTitel": "!020_Nachtfahrten",
+    "anzahl": 18,
+    "typ": "movie",
+    "bibliothek": "Filme"
+   },
+   {
+    "ratingKey": "9103",
+    "titel": "Wetter und Wellen",
+    "sortTitel": "!020_Wetter und Wellen",
+    "anzahl": 15,
+    "typ": "movie",
+    "bibliothek": "Filme"
+   },
+   {
+    "ratingKey": "9104",
+    "titel": "Kleine Helden",
+    "sortTitel": "!020_Kleine Helden",
+    "anzahl": 21,
+    "typ": "movie",
+    "bibliothek": "Filme"
+   },
+   {
+    "ratingKey": "9105",
+    "titel": "Familienabend",
+    "sortTitel": "!020_Familienabend",
+    "anzahl": 30,
+    "typ": "movie",
+    "bibliothek": "Filme"
+   },
+   {
+    "ratingKey": "9106",
+    "titel": "Schauplatz Küste",
+    "sortTitel": "!030_Schauplatz Küste",
+    "anzahl": 9,
+    "typ": "movie",
+    "bibliothek": "Filme"
+   },
+   {
+    "ratingKey": "9107",
+    "titel": "Schauplatz Gebirge",
+    "sortTitel": "!030_Schauplatz Gebirge",
+    "anzahl": 11,
+    "typ": "movie",
+    "bibliothek": "Filme"
+   },
+   {
+    "ratingKey": "9108",
+    "titel": "Regie: Fritz Lang",
+    "sortTitel": "!040_Regie: Fritz Lang",
+    "anzahl": 7,
+    "typ": "movie",
+    "bibliothek": "Filme"
+   },
+   {
+    "ratingKey": "9109",
+    "titel": "Regie: Buster Keaton",
+    "sortTitel": "!040_Regie: Buster Keaton",
+    "anzahl": 5,
+    "typ": "movie",
+    "bibliothek": "Filme"
+   },
+   {
+    "ratingKey": "9110",
+    "titel": "Open Movies",
+    "sortTitel": "!040_Open Movies",
+    "anzahl": 4,
+    "typ": "movie",
+    "bibliothek": "Filme"
+   },
+   {
+    "ratingKey": "9111",
+    "titel": "Charlie Chaplin",
+    "sortTitel": "!040_Charlie Chaplin",
+    "anzahl": 3,
+    "typ": "movie",
+    "bibliothek": "Filme"
+   },
+   {
+    "ratingKey": "9112",
+    "titel": "Gelb und Grün",
+    "sortTitel": "!050_Gelb und Grün",
+    "anzahl": 14,
+    "typ": "movie",
+    "bibliothek": "Filme"
+   },
+   {
+    "ratingKey": "9113",
+    "titel": "Stummfilm-Klassiker",
+    "sortTitel": "!050_Stummfilm-Klassiker",
+    "anzahl": 16,
+    "typ": "movie",
+    "bibliothek": "Filme"
+   },
+   {
+    "ratingKey": "9114",
+    "titel": "Märchen für Erwachsene",
+    "sortTitel": "!050_Märchen für Erwachsene",
+    "anzahl": 13,
+    "typ": "movie",
+    "bibliothek": "Filme"
+   },
+   {
+    "ratingKey": "9115",
+    "titel": "Spiel mit der Zeit",
+    "sortTitel": "!050_Spiel mit der Zeit",
+    "anzahl": 19,
+    "typ": "movie",
+    "bibliothek": "Filme"
+   }
+  ],
+  "2": [
+   {
+    "ratingKey": "9200",
+    "titel": "Neue Folgen diese Woche",
+    "sortTitel": "!010_Neue Folgen diese Woche",
+    "anzahl": 6,
+    "typ": "show",
+    "bibliothek": "Serien"
+   },
+   {
+    "ratingKey": "9201",
+    "titel": "Familie und Nachbarn",
+    "sortTitel": "!020_Familie und Nachbarn",
+    "anzahl": 12,
+    "typ": "show",
+    "bibliothek": "Serien"
+   },
+   {
+    "ratingKey": "9202",
+    "titel": "Krimi am Meer",
+    "sortTitel": "!020_Krimi am Meer",
+    "anzahl": 9,
+    "typ": "show",
+    "bibliothek": "Serien"
+   },
+   {
+    "ratingKey": "9203",
+    "titel": "Kurze Staffeln",
+    "sortTitel": "!020_Kurze Staffeln",
+    "anzahl": 17,
+    "typ": "show",
+    "bibliothek": "Serien"
+   },
+   {
+    "ratingKey": "9204",
+    "titel": "Workplace-Comedy",
+    "sortTitel": "!020_Workplace-Comedy",
+    "anzahl": 8,
+    "typ": "show",
+    "bibliothek": "Serien"
+   },
+   {
+    "ratingKey": "9205",
+    "titel": "Nordlicht-Serien",
+    "sortTitel": "!030_Nordlicht-Serien",
+    "anzahl": 5,
+    "typ": "show",
+    "bibliothek": "Serien"
+   },
+   {
+    "ratingKey": "9206",
+    "titel": "Serien mit Wiedersehen",
+    "sortTitel": "!030_Serien mit Wiedersehen",
+    "anzahl": 7,
+    "typ": "show",
+    "bibliothek": "Serien"
+   },
+   {
+    "ratingKey": "9207",
+    "titel": "Abgeschlossen",
+    "sortTitel": "!040_Abgeschlossen",
+    "anzahl": 23,
+    "typ": "show",
+    "bibliothek": "Serien"
+   }
+  ],
+  "16": [
+   {
+    "ratingKey": "9300",
+    "titel": "Aktuelle Staffel",
+    "sortTitel": "!010_Aktuelle Staffel",
+    "anzahl": 7,
+    "typ": "show",
+    "bibliothek": "Anime - Archiv"
+   },
+   {
+    "ratingKey": "9301",
+    "titel": "Neue Folgen diese Woche",
+    "sortTitel": "!010_Neue Folgen diese Woche",
+    "anzahl": 6,
+    "typ": "show",
+    "bibliothek": "Anime - Archiv"
+   },
+   {
+    "ratingKey": "9302",
+    "titel": "Klassiker",
+    "sortTitel": "!010_Klassiker",
+    "anzahl": 34,
+    "typ": "show",
+    "bibliothek": "Anime - Archiv"
+   },
+   {
+    "ratingKey": "9303",
+    "titel": "Abenteuer in der Luft",
+    "sortTitel": "!020_Abenteuer in der Luft",
+    "anzahl": 9,
+    "typ": "show",
+    "bibliothek": "Anime - Archiv"
+   },
+   {
+    "ratingKey": "9304",
+    "titel": "Kochen und Teehäuser",
+    "sortTitel": "!020_Kochen und Teehäuser",
+    "anzahl": 5,
+    "typ": "show",
+    "bibliothek": "Anime - Archiv"
+   },
+   {
+    "ratingKey": "9305",
+    "titel": "Für Einsteiger",
+    "sortTitel": "!020_Für Einsteiger",
+    "anzahl": 12,
+    "typ": "show",
+    "bibliothek": "Anime - Archiv"
+   }
+  ]
+ },
+ "regale": {
+  "1": [
+   {
+    "ratingKey": "71028",
+    "titel": "Sintel",
+    "poster": "/fixtures/p/sintel.webp"
+   },
+   {
+    "ratingKey": "71027",
+    "titel": "Big Buck Bunny",
+    "poster": "/fixtures/p/big-buck-bunny.webp"
+   },
+   {
+    "ratingKey": "71029",
+    "titel": "Tears of Steel",
+    "poster": "/fixtures/p/tears-of-steel.webp"
+   },
+   {
+    "ratingKey": "71003",
+    "titel": "Elephants Dream",
+    "poster": "/fixtures/p/elephants-dream.webp"
+   },
+   {
+    "ratingKey": "71001",
+    "titel": "Cosmos Laundromat",
+    "poster": "/fixtures/p/cosmos-laundromat.webp"
+   },
+   {
+    "ratingKey": "71012",
+    "titel": "Coffee Run",
+    "poster": "/fixtures/p/coffee-run.webp"
+   }
+  ],
+  "2": [
+   {
+    "ratingKey": "70101",
+    "titel": "Les Vampires",
+    "poster": "/fixtures/p/les-vampires.webp"
+   },
+   {
+    "ratingKey": "70102",
+    "titel": "Fantômas",
+    "poster": "/fixtures/p/fantomas.webp"
+   },
+   {
+    "ratingKey": "70103",
+    "titel": "Judex",
+    "poster": "/fixtures/p/judex.webp"
+   },
+   {
+    "ratingKey": "70104",
+    "titel": "The Perils of Pauline",
+    "poster": "/fixtures/p/perils-of-pauline.webp"
+   },
+   {
+    "ratingKey": "70111",
+    "titel": "Flash Gordon",
+    "poster": "/fixtures/p/flash-gordon.webp"
+   },
+   {
+    "ratingKey": "70114",
+    "titel": "The Phantom Empire",
+    "poster": "/fixtures/p/phantom-empire.webp"
+   }
+  ],
+  "3": [
+   {
+    "ratingKey": "73001",
+    "titel": "Nanook of the North",
+    "poster": "/fixtures/p/nanook.webp"
+   },
+   {
+    "ratingKey": "73002",
+    "titel": "The River",
+    "poster": "/fixtures/p/the-river.webp"
+   },
+   {
+    "ratingKey": "73003",
+    "titel": "Grass",
+    "poster": "/fixtures/p/grass.webp"
+   },
+   {
+    "ratingKey": "73004",
+    "titel": "Der Mann mit der Kamera",
+    "poster": "/fixtures/p/mann-mit-der-kamera.webp"
+   },
+   {
+    "ratingKey": "73005",
+    "titel": "With Byrd at the South Pole",
+    "poster": "/fixtures/p/byrd-suedpol.webp"
+   },
+   {
+    "ratingKey": "73006",
+    "titel": "The Silent Enemy",
+    "poster": "/fixtures/p/silent-enemy.webp"
+   }
+  ],
+  "14": [
+   {
+    "ratingKey": "75001",
+    "titel": "Apollo – Die Mondmissionen",
+    "poster": "/fixtures/p/apollo.webp"
+   },
+   {
+    "ratingKey": "75002",
+    "titel": "Hubble – Blick ins All",
+    "poster": "/fixtures/p/hubble.webp"
+   },
+   {
+    "ratingKey": "75003",
+    "titel": "Curiosity – Roboter auf dem Mars",
+    "poster": "/fixtures/p/curiosity.webp"
+   },
+   {
+    "ratingKey": "75004",
+    "titel": "Voyager – Die große Reise",
+    "poster": "/fixtures/p/voyager.webp"
+   },
+   {
+    "ratingKey": "75005",
+    "titel": "Space Shuttle – Die Raumfähren",
+    "poster": "/fixtures/p/space-shuttle.webp"
+   },
+   {
+    "ratingKey": "75006",
+    "titel": "Blue Marble – Die Erde von oben",
+    "poster": "/fixtures/p/blue-marble.webp"
+   }
+  ],
+  "5": [
+   {
+    "ratingKey": "71022",
+    "titel": "Nosferatu – Eine Symphonie des Grauens",
+    "poster": "/fixtures/p/nosferatu.webp"
+   },
+   {
+    "ratingKey": "71023",
+    "titel": "Das Cabinet des Dr. Caligari",
+    "poster": "/fixtures/p/caligari.webp"
+   },
+   {
+    "ratingKey": "71024",
+    "titel": "Metropolis",
+    "poster": "/fixtures/p/metropolis.webp"
+   },
+   {
+    "ratingKey": "71025",
+    "titel": "Der General",
+    "poster": "/fixtures/p/der-general.webp"
+   },
+   {
+    "ratingKey": "76001",
+    "titel": "Sherlock Jr.",
+    "poster": "/fixtures/p/sherlock-jr.webp"
+   },
+   {
+    "ratingKey": "76002",
+    "titel": "The Kid",
+    "poster": "/fixtures/p/the-kid.webp"
+   }
+  ],
+  "11": [
+   {
+    "ratingKey": "71004",
+    "titel": "Die Nacht der lebenden Toten",
+    "poster": "/fixtures/p/nacht-der-lebenden-toten.webp"
+   },
+   {
+    "ratingKey": "71005",
+    "titel": "His Girl Friday",
+    "poster": "/fixtures/p/his-girl-friday.webp"
+   },
+   {
+    "ratingKey": "71006",
+    "titel": "Plan 9 from Outer Space",
+    "poster": "/fixtures/p/plan-9.webp"
+   },
+   {
+    "ratingKey": "71007",
+    "titel": "Charade",
+    "poster": "/fixtures/p/charade.webp"
+   },
+   {
+    "ratingKey": "71008",
+    "titel": "Goldrausch",
+    "poster": "/fixtures/p/goldrausch.webp"
+   },
+   {
+    "ratingKey": "71009",
+    "titel": "Detour",
+    "poster": "/fixtures/p/detour.webp"
+   }
+  ],
+  "12": [
+   {
+    "ratingKey": "70105",
+    "titel": "Radar Men from the Moon",
+    "poster": "/fixtures/p/radar-men.webp"
+   },
+   {
+    "ratingKey": "70106",
+    "titel": "Undersea Kingdom",
+    "poster": "/fixtures/p/undersea-kingdom.webp"
+   },
+   {
+    "ratingKey": "70107",
+    "titel": "Zorro Rides Again",
+    "poster": "/fixtures/p/zorro-rides-again.webp"
+   },
+   {
+    "ratingKey": "70108",
+    "titel": "The Lost City",
+    "poster": "/fixtures/p/the-lost-city.webp"
+   },
+   {
+    "ratingKey": "70109",
+    "titel": "The Exploits of Elaine",
+    "poster": "/fixtures/p/exploits-of-elaine.webp"
+   },
+   {
+    "ratingKey": "70110",
+    "titel": "The Adventures of Kathlyn",
+    "poster": "/fixtures/p/kathlyn.webp"
+   }
+  ],
+  "16": [
+   {
+    "ratingKey": "70201",
+    "titel": "Caminandes",
+    "poster": "/fixtures/p/caminandes.webp"
+   },
+   {
+    "ratingKey": "70202",
+    "titel": "Felix the Cat",
+    "poster": "/fixtures/p/felix.webp"
+   },
+   {
+    "ratingKey": "70203",
+    "titel": "Momotarō – Umi no Shinpei",
+    "poster": "/fixtures/p/momotaro-shinpei.webp"
+   },
+   {
+    "ratingKey": "70204",
+    "titel": "Princess Iron Fan",
+    "poster": "/fixtures/p/princess-iron-fan.webp"
+   },
+   {
+    "ratingKey": "77001",
+    "titel": "Gertie the Dinosaur",
+    "poster": "/fixtures/p/gertie.webp"
+   },
+   {
+    "ratingKey": "77002",
+    "titel": "Spring",
+    "poster": "/fixtures/p/spring.webp"
+   }
+  ],
+  "15": [
+   {
+    "ratingKey": "74001",
+    "titel": "Werkstatt-Notizen, Folge 1",
+    "poster": "/fixtures/regal-15-0.webp"
+   },
+   {
+    "ratingKey": "74002",
+    "titel": "Werkstatt-Notizen, Folge 2",
+    "poster": "/fixtures/regal-15-1.webp"
+   },
+   {
+    "ratingKey": "74003",
+    "titel": "Stadtspaziergang Nord",
+    "poster": "/fixtures/regal-15-2.webp"
+   }
+  ],
+  "7": [
+   {
+    "ratingKey": "78001",
+    "titel": "Sommernachtskonzert am Kanal",
+    "poster": "/fixtures/regal-7-0.webp"
+   },
+   {
+    "ratingKey": "78002",
+    "titel": "Orgel und Eisenbahn",
+    "poster": "/fixtures/regal-7-1.webp"
+   },
+   {
+    "ratingKey": "78003",
+    "titel": "Die Blechbläser von Tessin",
+    "poster": "/fixtures/regal-7-2.webp"
+   },
+   {
+    "ratingKey": "78004",
+    "titel": "Winterlieder am Kamin",
+    "poster": "/fixtures/regal-7-3.webp"
+   },
+   {
+    "ratingKey": "78005",
+    "titel": "Jubiläumskonzert der Stadtkapelle",
+    "poster": "/fixtures/regal-7-4.webp"
+   },
+   {
+    "ratingKey": "78006",
+    "titel": "Quartett im Schuppen",
+    "poster": "/fixtures/regal-7-5.webp"
+   }
+  ],
+  "13": [
+   {
+    "ratingKey": "72001",
+    "titel": "Grillfest am See",
+    "poster": "/fixtures/regal-13-0.webp"
+   },
+   {
+    "ratingKey": "72002",
+    "titel": "Umzug in die Oststadt",
+    "poster": "/fixtures/regal-13-1.webp"
+   },
+   {
+    "ratingKey": "72003",
+    "titel": "Silvester auf dem Balkon",
+    "poster": "/fixtures/regal-13-2.webp"
+   },
+   {
+    "ratingKey": "72004",
+    "titel": "Radtour im Herbst",
+    "poster": "/fixtures/regal-13-3.webp"
+   },
+   {
+    "ratingKey": "72005",
+    "titel": "Geburtstag im Garten",
+    "poster": "/fixtures/regal-13-4.webp"
+   },
+   {
+    "ratingKey": "72006",
+    "titel": "Der erste Schnee",
+    "poster": "/fixtures/regal-13-5.webp"
+   }
+  ],
+  "4": [
+   {
+    "ratingKey": "79001",
+    "titel": "Beispielband - Erstes Album",
+    "poster": "/fixtures/regal-4-0.webp"
+   },
+   {
+    "ratingKey": "79002",
+    "titel": "Beispielband - Live im Keller",
+    "poster": "/fixtures/regal-4-1.webp"
+   },
+   {
+    "ratingKey": "79003",
+    "titel": "Sammlung: Ruhige Stücke",
+    "poster": "/fixtures/regal-4-2.webp"
+   }
+  ]
+ },
+ "bestand": {
+  "filme": 4650,
+  "serien": 410,
+  "anime": 110
+ },
+ "kennzahlen": {
+  "alle": {
+   "stunden": 411.9,
+   "original": 0.844,
+   "zeit": {
+    "tag": 6,
+    "stunde": 20
+   }
+  },
+  "du": {
+   "stunden": 31.4,
+   "original": 0.953,
+   "zeit": {
+    "tag": 5,
+    "stunde": 1
+   }
+  },
+  "spitze": {
+   "anzahl": 5,
+   "start": 1793747994
+  },
+  "jetzt": 2
+ }
+}

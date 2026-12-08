@@ -1,0 +1,202 @@
+/* Seite „Bibliothek“. Nutzt die Tokens aus globals.css, nichts darüber hinaus. */
+
+.seite { padding-top: 8px; }
+
+/* ---------- Kopf ---------- */
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  min-height: 400px;
+  border-radius: 20px;
+  background: var(--surface);
+  overflow: hidden;
+  isolation: isolate;
+}
+.herotext {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48px;
+}
+.herotext h1 {
+  margin: 0;
+  font-size: 56px;
+  line-height: 1.04;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--hi);
+}
+.herotext > p {
+  margin: 16px 0 0;
+  max-width: 34ch;
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--sub);
+}
+
+.zahlen { display: flex; flex-wrap: wrap; gap: 16px 40px; margin: 40px 0 0; }
+.zahlen > div { min-width: 0; }
+.zahlen dt { font-size: 14px; color: var(--sub); }
+.zahlen dd { margin: 2px 0 0; font-size: 36px; line-height: 40px; font-weight: 700; letter-spacing: -0.02em; color: var(--hi); }
+
+/* Platzhalter einer Kopfzahl: gleiche Höhe wie dt und dd (22 + 42 px, am Handy 22 + 34 px; die Ränder fallen zusammen, daher 4 + 14 + 10 + 32 + 4) */
+.skDt { width: 56px; height: 14px; margin: 4px 0; }
+.skDd { width: 72px; height: 32px; margin: 10px 0 4px; }
+
+.anmelden { margin-top: 40px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.anmelden p { margin: 0; font-size: 15px; color: var(--sub); }
+
+/* Angemeldet: Posterwand in vier laufenden Spalten, links in die Fläche ausgeblendet */
+.wand { position: relative; min-width: 0; overflow: hidden; }
+.spalten {
+  position: absolute;
+  inset: 0 32px 0 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  /* links in die Fläche ausblenden, oben und unten weich auslaufen */
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 26%), linear-gradient(180deg, transparent 0, #000 12%, #000 88%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(90deg, transparent 0, #000 26%), linear-gradient(180deg, transparent 0, #000 12%, #000 88%, transparent 100%);
+  mask-composite: intersect;
+}
+/* Mit der Maus darüber bleibt die Wand stehen */
+@media (hover: hover) and (pointer: fine) {
+  .spalten:hover ul { animation-play-state: paused; }
+}
+/* Jede Spalte läuft endlos: Liste doppelt, Abstand als margin, damit -50 % genau eine Runde ist */
+.spalten ul { margin: 0; padding: 0; list-style: none; animation: lauf 48s linear infinite; will-change: translate; }
+.spalten ul[data-ab] { animation-direction: reverse; }
+.spalten li { aspect-ratio: 2 / 3; margin-bottom: 12px; border-radius: 8px; overflow: hidden; background: var(--raise); box-shadow: 0 0 0 1px var(--line); }
+@keyframes lauf { from { translate: 0 0; } to { translate: 0 -50%; } }
+@media (prefers-reduced-motion: reduce) { .spalten ul { animation: none; } }
+.wand img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Ausgeloggt: nur Namen, heller = für alle freigegeben */
+
+/* ---------- Weg eines Wunsches ---------- */
+.kette {
+  margin: 0;
+  padding: 32px;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 24px;
+  border-radius: 16px;
+  background: var(--surface);
+}
+.kette li { position: relative; min-width: 0; }
+.kette li:not(:last-child)::before { content: ""; position: absolute; top: 15px; left: 40px; right: -16px; height: 2px; border-radius: 1px; background: var(--raise-2); }
+.knoten {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--raise);
+  box-shadow: 0 0 0 1px var(--line);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--hi);
+}
+.knoten svg { width: 16px; height: 16px; }
+.knoten[data-plex] { background: #1f1f1f; }
+img.knoten { box-shadow: none; background: none; }
+.kette h3 { margin: 20px 0 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--hi); }
+.kette li > p:last-child { margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: var(--text); }
+.kette a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Schmale Spalte (Onboarding) */
+.wunsch[data-schmal] .kette { padding: 24px; }
+.wunsch[data-schmal] .kette h3 { font-size: 17px; line-height: 24px; }
+
+/* ---------- Regale ---------- */
+.liste { display: grid; gap: 16px; }
+
+.karte {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 8fr);
+  grid-template-areas: "kopf reihe";
+  column-gap: 40px;
+  padding: 28px 28px 0;
+  border-radius: 16px;
+  background: var(--surface);
+  overflow: hidden;
+}
+.karte:not([data-bild]) { grid-template-columns: minmax(0, 1fr); grid-template-areas: "kopf"; }
+.kopf { grid-area: kopf; min-width: 0; padding-bottom: 28px; }
+.zeile { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; }
+.kopf h3 { margin: 0; font-size: 28px; line-height: 34px; font-weight: 700; letter-spacing: -0.02em; color: var(--hi); text-wrap: balance; }
+/* Name führt zur Bibliothek in Plex; der Pfeil zeigt es, ohne laut zu sein */
+.name { display: inline-flex; align-items: center; gap: 6px; color: inherit; text-decoration: none; }
+.name .lucide { width: 20px; height: 20px; color: var(--sub); transition: color 0.15s, translate 0.15s var(--ease); }
+@media (hover: hover) and (pointer: fine) {
+  .name:hover .lucide { color: var(--hi); translate: 2px -2px; }
+}
+.anzahl { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 20px; margin: 12px 0 0; font-size: 15px; color: var(--sub); }
+.anzahl b { font-size: 22px; line-height: 28px; font-weight: 700; color: var(--hi); letter-spacing: -0.01em; }
+.neu { display: inline-block; flex: none; padding: 2px 8px; border-radius: 6px; background: color-mix(in oklab, var(--pos) 14%, transparent); color: color-mix(in oklab, var(--pos) 60%, var(--hi)); font-size: 13px; line-height: 20px; font-weight: 600; }
+.neu small { font-size: 13px; font-weight: 400; opacity: 0.85; }
+.text { margin: 16px 0 0; max-width: 44ch; font-size: 15px; line-height: 1.55; color: var(--text); }
+
+.reihe { grid-area: reihe; align-self: start; margin: 0 0 28px; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
+.reihe li { aspect-ratio: 2 / 3; border-radius: 8px; overflow: hidden; background: var(--raise); box-shadow: 0 0 0 1px var(--line); }
+.reihe[data-quadrat] li, .reihe li[data-quadrat] { aspect-ratio: 1; }
+.reihe li:nth-child(n + 7) { display: none; }
+.reihe li { position: relative; }
+.reihe a { display: block; height: 100%; transition: scale 0.15s ease-out; }
+.reihe a:active { scale: 0.98; }
+.reihe img { width: 100%; height: 100%; object-fit: cover; color: transparent; transition: scale 0.15s var(--ease); }
+@media (hover: hover) and (pointer: fine) {
+  .reihe a:hover img { scale: 1.03; }
+}
+/* Neu in den letzten 7 Tagen: grüner Punkt wie die Zahl „+N in 7 Tagen“ */
+.reihe li[data-neu]::after { content: ""; position: absolute; top: 8px; right: 8px; width: 10px; height: 10px; border-radius: 50%; background: var(--pos); box-shadow: 0 0 0 2px rgb(0 0 0 / 0.55); pointer-events: none; }
+
+
+/* ---------- Breiten ---------- */
+@media (max-width: 1100px) {
+  .karte { grid-template-columns: minmax(0, 1fr); grid-template-areas: "kopf" "reihe"; }
+  .kopf { padding-bottom: 20px; }
+  .text { max-width: 60ch; }
+}
+
+@media (max-width: 860px) {
+  .hero { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .wand { order: -1; }
+  .wand { height: 200px; }
+  .spalten {
+    inset: 0;
+    gap: 10px;
+    -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent);
+    mask-image: linear-gradient(180deg, #000 55%, transparent);
+  }
+  .spalten li { margin-bottom: 10px; }
+  .herotext { padding: 4px 24px 32px; }
+  .herotext h1 { font-size: 40px; }
+  .herotext > p { font-size: 17px; }
+  .zahlen { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 28px; gap: 16px 24px; }
+  .zahlen dd { font-size: 28px; line-height: 32px; }
+  .skDd { margin: 6px 0 0; }
+  .anmelden { margin-top: 28px; }
+}
+
+@media (max-width: 760px) {
+  .kette { grid-template-columns: minmax(0, 1fr); padding: 24px 20px; gap: 0; }
+  .kette li { padding: 0 0 28px 52px; }
+  .kette li:last-child { padding-bottom: 0; }
+  .kette li:not(:last-child)::before { top: 36px; bottom: 4px; left: 15px; right: auto; width: 2px; height: auto; }
+  .knoten { position: absolute; left: 0; top: 0; }
+  .kette h3 { margin-top: 2px; }
+  .karte { padding: 20px 20px 0; }
+  .kopf h3 { font-size: 24px; line-height: 30px; }
+  .reihe { display: flex; overflow-x: auto; scroll-snap-type: x proximity; margin: 0 -20px 24px; padding: 0 20px; scroll-padding-inline: 20px; scrollbar-width: none; }
+  .reihe::-webkit-scrollbar { display: none; }
+  .reihe li { flex: 0 0 104px; scroll-snap-align: start; }
+  .reihe li:nth-child(n + 7) { display: block; }
+}

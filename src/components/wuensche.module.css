@@ -1,0 +1,42 @@
+/* „Zuletzt gewünscht“ (Startseite). Reihe und Kachel aus sammlungen.module.css, hier nur Kopf, Platzhalter und Stand. */
+
+/* Poster über dem Symbol: fehlt das Bild, bleibt Film oder Serie als Platzhalter */
+.poster {
+  display: grid;
+  place-items: center;
+  color: var(--sub);
+}
+.poster svg {
+  width: 22px;
+  height: 22px;
+}
+.poster img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.stand {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--text);
+}
+.stand::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--sub);
+}
+.stand[data-stand="verfuegbar"]::before {
+  background: var(--pos);
+}
+.stand[data-stand="teilweise"]::before,
+.stand[data-stand="arbeit"]::before {
+  background: var(--warn);
+}

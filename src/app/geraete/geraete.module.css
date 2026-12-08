@@ -1,0 +1,122 @@
+/* Geräte-Übersicht: Kacheln nach Gruppen, darunter der Hinweis zur Privatsphäre. Tokens aus globals.css. */
+
+.tipp {
+  margin: 12px 0 0;
+  font-size: 15px;
+  color: var(--sub);
+}
+
+.gruppe {
+  margin-top: 48px;
+}
+.gruppe + .gruppe {
+  margin-top: 56px;
+}
+/* Hier vier statt fünf Spalten: jede Gruppe füllt mehr von der Zeile; zwei kleine Gruppen teilen sich eine */
+@media (min-width: 1181px) {
+  .gruppe :global(.guides) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .paar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 16px;
+    margin-top: 56px;
+  }
+  .paar > .gruppe {
+    margin-top: 0;
+  }
+  .paar .gruppe :global(.guides) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.paar + .gruppe {
+  margin-top: 56px;
+}
+.kopf {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-bottom: 20px;
+}
+.kopf h2 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 600;
+  color: var(--hi);
+}
+.kopf p {
+  margin: 0;
+  font-size: 15px;
+  color: var(--sub);
+}
+
+/* Privatsphäre gilt für alle Geräte: eine ruhige Zeile statt einer Kachel */
+.privat {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 56px;
+  padding: 18px 20px;
+  border-radius: 16px;
+  background: var(--surface);
+  transition: background-color 0.15s, scale 0.15s ease-out;
+}
+.privat b {
+  display: block;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--hi);
+}
+.privat small {
+  display: block;
+  margin-top: 2px;
+  font-size: 14px;
+  color: var(--sub);
+}
+.privatIcon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--raise);
+  color: var(--hi);
+}
+.privatIcon svg {
+  width: 22px;
+  height: 22px;
+}
+.pfeil {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin-left: auto;
+  color: var(--sub);
+}
+.privat:active {
+  scale: 0.98;
+}
+@media (hover: hover) and (pointer: fine) {
+  .privat:hover {
+    background: var(--raise);
+  }
+}
+
+@media (max-width: 700px) {
+  .gruppe {
+    margin-top: 36px;
+  }
+  .gruppe + .gruppe {
+    margin-top: 40px;
+  }
+  .kopf {
+    margin-bottom: 14px;
+  }
+  .kopf h2 {
+    font-size: 20px;
+  }
+}

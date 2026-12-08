@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>Foyer</Name>
+  <Repository>ghcr.io/nichtlegacy/foyer</Repository>
+  <Registry>https://github.com/nichtlegacy/foyer/pkgs/container/foyer</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/nichtlegacy/foyer/issues</Support>
+  <Project>https://github.com/nichtlegacy/foyer</Project>
+  <Overview>Self-hostable onboarding and wiki for everyone you share your Plex server with: device guides, help articles, library and collection overview, request steps and statistics. Sign-in with Plex, read-only access to Plex, Tautulli, Seerr and Uptime Kuma. Needs a reverse proxy with HTTPS (or FOYER_ALLOW_HTTP=true on a trusted LAN). Open Foyer only through the address in FOYER_PUBLIC_URL, not through the container port. Setup: https://github.com/nichtlegacy/foyer/blob/main/docs/install.md</Overview>
+  <Category>MediaServer: Tools:</Category>
+  <WebUI>http://[IP]:[PORT:3000]/</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/nichtlegacy/foyer/main/deploy/unraid/foyer.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/nichtlegacy/foyer/main/public/icon-512.png</Icon>
+  <ExtraParams>--user 99:100 --cap-drop=ALL --security-opt no-new-privileges:true --tmpfs /tmp:size=64m,mode=1777 --tmpfs /app/.next/cache:size=256m,mode=1777</ExtraParams>
+  <PostArgs/>
+  <CPUset/>
+  <DateInstalled/>
+  <DonateText/>
+  <DonateLink/>
+  <Requires/>
+  <Config Name="WebUI port" Target="3000" Default="3310" Mode="tcp" Description="Port of the Foyer web interface on the host. Point your reverse proxy at it. Guests use the address from FOYER_PUBLIC_URL, not this port; the WebUI button works for sign-in only if FOYER_PUBLIC_URL is this host and port (plain HTTP on a trusted LAN)." Type="Port" Display="always" Required="true" Mask="false">3310</Config>
+  <Config Name="Data" Target="/app/data" Default="/mnt/user/appdata/foyer/data" Mode="rw" Description="SQLite database (onboarding progress, chosen devices). Small, include it in your backups." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/foyer/data</Config>
+  <Config Name="Cache" Target="/app/cache" Default="/mnt/user/appdata/foyer/cache" Mode="rw" Description="Image cache for posters. It refills on its own, no backup needed." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/foyer/cache</Config>
+  <Config Name="Config" Target="/app/config" Default="/mnt/user/appdata/foyer/config" Mode="ro" Description="Folder that holds foyer.yaml (template: foyer.example.yaml in the repository). Optional; without the file the defaults apply." Type="Path" Display="always" Required="false" Mask="false">/mnt/user/appdata/foyer/config</Config>
+  <Config Name="Plex URL" Target="PLEX_URL" Default="" Mode="" Description="Required. Address of your Plex server that the container can reach, for example http://192.168.1.10:32400." Type="Variable" Display="always" Required="true" Mask="false"></Config>
+  <Config Name="Plex token" Target="PLEX_TOKEN" Default="" Mode="" Description="Required. Token of the Plex server owner. Stays on the server and is only sent to Plex." Type="Variable" Display="always" Required="true" Mask="true"></Config>
+  <Config Name="Tautulli URL" Target="TAUTULLI_URL" Default="" Mode="" Description="Required. Address of Tautulli, for example http://192.168.1.10:8181." Type="Variable" Display="always" Required="true" Mask="false"></Config>
+  <Config Name="Tautulli API key" Target="TAUTULLI_KEY" Default="" Mode="" Description="Required. Tautulli API key (Settings, Web Interface). Foyer only reads." Type="Variable" Display="always" Required="true" Mask="true"></Config>
+  <Config Name="Session secret" Target="FOYER_SESSION_SECRET" Default="" Mode="" Description="Required. Random secret that signs sessions, at least 32 characters (openssl rand -base64 48). Changing it signs everyone out." Type="Variable" Display="always" Required="true" Mask="true"></Config>
+  <Config Name="Public URL" Target="FOYER_PUBLIC_URL" Default="" Mode="" Description="Required. The address your guests use, as an origin without path, for example https://foyer.example.com. Must be https in production, or set FOYER_ALLOW_HTTP=true for plain HTTP on a trusted LAN." Type="Variable" Display="always" Required="true" Mask="false"></Config>
+  <Config Name="Seerr URL" Target="SEERR_URL" Default="" Mode="" Description="Optional, only together with the Seerr API key. Internal address of Seerr. Enables recent requests and the request steps." Type="Variable" Display="always" Required="false" Mask="false"></Config>
+  <Config Name="Seerr API key" Target="SEERR_KEY" Default="" Mode="" Description="Optional, only together with the Seerr URL. Foyer only reads from Seerr." Type="Variable" Display="always" Required="false" Mask="true"></Config>
+  <Config Name="Uptime Kuma URL" Target="KUMA_URL" Default="" Mode="" Description="Optional, only together with the status page slug. Internal address of Uptime Kuma." Type="Variable" Display="always" Required="false" Mask="false"></Config>
+  <Config Name="Uptime Kuma slug" Target="KUMA_SLUG" Default="" Mode="" Description="Optional, only together with the Uptime Kuma URL. Slug of a public status page. Needs kuma.dienste in foyer.yaml." Type="Variable" Display="always" Required="false" Mask="false"></Config>
+  <Config Name="Plex machine ID" Target="PLEX_MACHINE_ID" Default="" Mode="" Description="Optional. Machine identifier of the Plex server. Foyer reads it from the server itself; set it only if that request is blocked." Type="Variable" Display="always" Required="false" Mask="false"></Config>
+  <Config Name="Trusted proxies" Target="FOYER_TRUSTED_PROXIES" Default="1" Mode="" Description="Optional. Number of reverse proxies between visitors and Foyer (rate limits). 1 behind a reverse proxy that appends X-Forwarded-For, 0 for direct access without a proxy (then a client could fake its address)." Type="Variable" Display="always" Required="false" Mask="false">1</Config>
+  <Config Name="Allow plain HTTP" Target="FOYER_ALLOW_HTTP" Default="false" Mode="" Description="Optional. Set true to accept an http:// FOYER_PUBLIC_URL for a trusted LAN without HTTPS. RISK: the session cookie then loses the Secure flag and travels unencrypted, so anyone who can read your network traffic can take over a session. Never use it on the internet." Type="Variable" Display="always" Required="false" Mask="false">false</Config>
+  <Config Name="Settings page" Target="FOYER_SETTINGS_UI" Default="true" Mode="" Description="Optional. Set false to make the settings page of the server owner read-only (saving and resetting are blocked). Settings already saved in the web interface keep applying." Type="Variable" Display="always" Required="false" Mask="false">true</Config>
+  <Config Name="Time zone" Target="FOYER_TIMEZONE" Default="Europe/Berlin" Mode="" Description="Optional. IANA time zone for times, weekdays and day boundaries in the interface." Type="Variable" Display="always" Required="false" Mask="false">Europe/Berlin</Config>
+  <Config Name="Image cache size (MB)" Target="FOYER_CACHE_MAX_MB" Default="1024" Mode="" Description="Optional. Size limit of the image cache in MB; the oldest files are deleted above it." Type="Variable" Display="always" Required="false" Mask="false">1024</Config>
+</Container>

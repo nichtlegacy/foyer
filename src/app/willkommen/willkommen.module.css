@@ -1,0 +1,1029 @@
+/* Onboarding: ruhige Hülle ohne Hauptnavigation. Tokens und Bausteine kommen aus globals.css. */
+
+/* Die Hauptnavigation, die Fußzeile und die Tab-Leiste des Root-Layouts stehen nicht im Onboarding. */
+:global(body):has(.huelle) > :global(header.top),
+:global(body):has(.huelle) > :global(footer),
+:global(body):has(.huelle) > :global(.tabbar) {
+  display: none;
+}
+:global(body):has(.huelle) > :global(main) {
+  padding: 0;
+}
+
+.huelle {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto 1fr auto;
+}
+
+.nur {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- Kopf ---------- */
+.kopf {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+.kopfIn {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--pad);
+  min-height: 64px;
+}
+.fort {
+  flex: 1;
+  max-width: 420px;
+  margin: 0 auto;
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--sub);
+  text-align: center;
+}
+.leiste {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--raise);
+  overflow: hidden;
+}
+.leiste i {
+  display: block;
+  height: 100%;
+  border-radius: 2px;
+  background: var(--accent);
+}
+.skip {
+  margin-left: auto;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 8px;
+  color: var(--sub);
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.15s, background-color 0.15s;
+}
+.skip:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+@media (hover: hover) {
+  .skip:not(:disabled):hover {
+    color: var(--hi);
+    background: var(--surface);
+  }
+}
+
+/* ---------- Bühne und Fuß ---------- */
+.buehne {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px var(--pad) 48px;
+  min-width: 0;
+}
+.fuss {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.fussIn {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 12px var(--pad);
+}
+/* Rechts: optional „Gerät überspringen“ (leise) vor Weiter */
+.rechts {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.kurz {
+  display: none;
+}
+.fussIn :global(.btn):disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .wechsel {
+    animation: ein 0.2s var(--ease) both;
+  }
+  .leiste i {
+    transition: width 0.3s var(--ease);
+  }
+}
+@keyframes ein {
+  from {
+    opacity: 0;
+    translate: 0 8px;
+  }
+}
+
+/* ---------- Texte ---------- */
+.h1 {
+  margin: 0;
+  font-size: 36px;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--hi);
+  outline: none;
+}
+.lead {
+  margin: 12px 0 0;
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--sub);
+  max-width: 62ch;
+}
+.h2 {
+  margin: 40px 0 12px;
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+  color: var(--hi);
+}
+.klein {
+  margin: 24px 0 0;
+  font-size: 15px;
+  color: var(--sub);
+  max-width: 62ch;
+}
+.absatz {
+  margin: 0 0 20px;
+  max-width: 62ch;
+  line-height: 1.65;
+}
+.mitte {
+  padding-top: 24px;
+}
+/* Abschluss: Profilbild mit Haken unten rechts (wie das Badge „Dein Gerät“) */
+.ich {
+  position: relative;
+  display: block;
+  width: 72px;
+  height: 72px;
+  margin-bottom: 20px;
+}
+.ichBild {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--raise-2);
+  color: var(--hi);
+  font-size: 28px;
+  font-weight: 600;
+}
+.ichBild img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ichHaken {
+  position: absolute;
+  right: -4px;
+  bottom: -4px;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  box-shadow: 0 0 0 3px var(--bg);
+}
+.ichHaken :global(.lucide) {
+  width: 16px;
+  height: 16px;
+  stroke-width: 2.75;
+}
+
+/* ---------- Willkommen: Plan ---------- */
+.plan {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  counter-reset: p;
+}
+.plan li {
+  counter-increment: p;
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr);
+  gap: 0 14px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--surface);
+}
+.plan li::before {
+  content: counter(p);
+  grid-row: span 2;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--raise);
+  color: var(--hi);
+  display: grid;
+  place-items: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+.plan b {
+  color: var(--hi);
+  font-weight: 600;
+}
+.plan small {
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--sub);
+}
+
+/* ---------- Breite Bühne (Geräteauswahl, Anleitungen) ---------- */
+.breit .buehne,
+.breit .fussIn {
+  max-width: 1120px;
+}
+
+/* ---------- Geräteauswahl und Gerätekacheln ---------- */
+.wahl {
+  border: 0;
+  padding: 0;
+  margin: 4px 0 0;
+  min-width: 0;
+}
+.wgruppe {
+  margin-top: 28px;
+}
+/* Breit: Gruppen nebeneinander, jede so breit wie ihre Karten (4 Spalten) */
+@media (min-width: 980px) {
+  .wahl {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0 12px;
+  }
+  .wgruppe {
+    grid-column: span var(--n);
+    min-width: 0;
+  }
+  .wgruppe .karten {
+    grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+  }
+}
+.wgruppe h2 {
+  margin: 0 0 10px;
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--sub);
+}
+.karten {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+/* Fertig: dieselben Kacheln, ohne Haken und ohne Klick */
+.gitter {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+/*
+ * Gerätekachel: Markenfläche oben, Titel und Kurztext je eine Zeile darunter, rechts der Haken.
+ * Fläche 12 + Abstand 8 = 20. Der gewählte Zustand ändert nur Farben (nichts an Maßen), damit nichts springt.
+ */
+.karte {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 24px;
+  align-items: center;
+  gap: 0 8px;
+  padding: 8px;
+  border-radius: 20px;
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px transparent;
+  transition: background-color 0.15s, box-shadow 0.15s, scale 0.15s ease-out;
+}
+label.karte {
+  cursor: pointer;
+}
+label.karte:active {
+  scale: 0.98;
+}
+@media (hover: hover) and (pointer: fine) {
+  label.karte:hover {
+    background: var(--raise);
+  }
+  label.karte:hover .haken {
+    background: var(--raise-2);
+  }
+}
+.karte input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  margin: 0;
+  cursor: pointer;
+}
+.karte:has(input:checked) {
+  background: var(--raise);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.karte:has(input:focus-visible) {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
+}
+.kPlate {
+  grid-column: 1 / -1;
+  height: 72px;
+  padding: 0 12px;
+  gap: 10px;
+  border-radius: 12px;
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.ktext {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+  padding: 10px 0 6px 8px;
+}
+.ktext b {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--hi);
+  white-space: nowrap;
+}
+.ktext small {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--sub);
+  white-space: nowrap;
+}
+.haken {
+  width: 24px;
+  height: 24px;
+  margin-top: 4px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--raise);
+  color: transparent;
+  transition: background-color 0.15s, color 0.15s;
+}
+.haken :global(.lucide) {
+  width: 14px;
+  height: 14px;
+  stroke-width: 2.75;
+}
+.karte:has(input:checked) .haken {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.gitter .karte {
+  grid-template-columns: minmax(0, 1fr);
+}
+.gitter .ktext {
+  padding-right: 8px;
+}
+
+/* ---------- Geführte Anleitung ---------- */
+.wiz {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
+}
+.seite {
+  position: sticky;
+  top: 88px;
+  display: grid;
+  gap: 24px;
+  min-width: 0;
+}
+.gkopf {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.gkopf h1 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: var(--hi);
+  outline: none;
+}
+.gkopf p {
+  margin: 2px 0 0;
+  font-size: 14px;
+  color: var(--sub);
+}
+.gkopf > div {
+  flex: 1;
+  min-width: 0;
+}
+.mini {
+  width: 56px;
+  height: 56px;
+  flex: none;
+  border-radius: 14px;
+  padding: 0 6px;
+  gap: 4px;
+}
+.mini :global(.lucide) {
+  width: 26px;
+  height: 26px;
+}
+.mini :global(.logo) {
+  flex-shrink: 1;
+  min-width: 0;
+  max-width: 100%;
+  width: auto;
+}
+/* Mehrere Zeichen (Rechner, Android TV): die Fläche wird breiter statt die Zeichen zu quetschen */
+.mini.mehr {
+  width: auto;
+  min-width: 56px;
+  padding: 0 14px;
+  gap: 8px;
+}
+.mini.mehr :global(.logo) {
+  flex-shrink: 0;
+  max-width: none;
+}
+.schritte {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+}
+.eintrag {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 44px;
+  padding: 6px 12px 6px 8px;
+  border-radius: 12px;
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--sub);
+  transition: color 0.15s, background-color 0.15s, scale 0.15s ease-out;
+}
+.eintrag:active {
+  scale: 0.98;
+}
+@media (hover: hover) and (pointer: fine) {
+  .eintrag:hover {
+    background: var(--surface);
+    color: var(--hi);
+  }
+}
+.eintrag[aria-current="step"] {
+  background: var(--surface);
+  color: var(--hi);
+  font-weight: 600;
+}
+.nr {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--raise);
+  color: var(--hi);
+  font-size: 13px;
+  font-weight: 600;
+  transition: background-color 0.15s, color 0.15s;
+}
+.nr :global(.lucide) {
+  width: 14px;
+  height: 14px;
+  stroke-width: 2.5;
+}
+.eintrag[data-fertig] .nr {
+  color: var(--sub);
+}
+.eintrag[aria-current="step"] .nr {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+/* Handy: Leiste statt Liste, jedes Stück springt zum Schritt */
+.segmente {
+  display: none;
+  gap: 4px;
+}
+.segmente button {
+  position: relative;
+  flex: 1;
+  height: 28px;
+  padding: 0;
+}
+.segmente button::before {
+  content: "";
+  position: absolute;
+  inset: 12px 0;
+  border-radius: 2px;
+  background: var(--raise);
+  transition: background-color 0.15s;
+}
+.segmente button[data-fertig]::before {
+  background: var(--accent);
+}
+
+.panel {
+  min-width: 0;
+  max-width: 800px;
+  padding-top: 4px;
+}
+.zaehler {
+  margin: 0 0 6px;
+  font-size: 14px;
+  color: var(--sub);
+}
+.panel h2 {
+  margin: 0 0 20px;
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--hi);
+  outline: none;
+}
+.pinhalt {
+  display: grid;
+  gap: 24px;
+}
+.mitBild {
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 40px;
+  align-items: start;
+}
+.medien {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+.medien :global(.shot) {
+  max-width: none;
+}
+.medien :global(.shot.land) {
+  max-width: 760px;
+}
+.text {
+  min-width: 0;
+  font-size: 17px;
+}
+.text p {
+  margin: 0 0 14px;
+  line-height: 1.7;
+  max-width: 62ch;
+}
+.text ol,
+.text ul {
+  margin: 0 0 14px;
+  padding-left: 22px;
+  line-height: 1.8;
+  max-width: 62ch;
+}
+.text strong {
+  font-weight: 600;
+  color: var(--hi);
+}
+.text a {
+  color: var(--hi);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+.hilfe {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 32px 0 0;
+  font-size: 14px;
+  color: var(--sub);
+}
+.hilfe :global(.lucide) {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+.hilfe a {
+  color: var(--hi);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+/* App zur Anleitung: Symbol, Store-Links, Bilder */
+.app {
+  display: grid;
+  gap: 16px;
+  margin: 0 0 24px;
+  padding: 16px;
+  border-radius: 16px;
+  background: var(--surface);
+}
+.appKopf {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.appKopf h3 {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.3;
+  font-weight: 600;
+  color: var(--hi);
+}
+.appKopf p {
+  margin: 2px 0 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--sub);
+}
+.appSymbol {
+  width: 72px;
+  height: 72px;
+  flex: none;
+  border-radius: 16px;
+  outline: 1px solid var(--line);
+  outline-offset: -1px;
+}
+.stores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.stores :global(.btn.soft) {
+  background: var(--raise);
+}
+.stores :global(.lucide) {
+  width: 16px;
+  height: 16px;
+}
+.appBilder {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.appBilder :global(.shot) {
+  background: var(--raise);
+}
+
+.hinweis {
+  margin-top: 24px;
+}
+.hinweis p {
+  margin: 0 0 8px;
+}
+.hinweis a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--hi);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 3px;
+}
+.hinweis a :global(.lucide) {
+  width: 14px;
+  height: 14px;
+}
+
+/* ---------- Guide: Kacheln mit kleinen Abbildungen ---------- */
+.tour {
+  list-style: none;
+  margin: 28px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+/* Karte 16 = Abbildung 8 + Abstand 8 */
+.tour a {
+  display: grid;
+  gap: 8px;
+  height: 100%;
+  padding: 8px;
+  border-radius: 16px;
+  background: var(--surface);
+  transition: background-color 0.15s, scale 0.15s ease-out;
+}
+.tour a:active {
+  scale: 0.98;
+}
+@media (hover: hover) and (pointer: fine) {
+  .tour a:hover {
+    background: var(--raise);
+  }
+}
+.vorschau {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top left;
+  border-radius: 8px;
+  background: var(--bg);
+  outline: 1px solid rgb(255 255 255 / 0.1);
+  outline-offset: -1px;
+}
+.tt {
+  padding: 4px 8px 6px;
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+}
+.tt b {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+  color: var(--hi);
+}
+.tt b :global(.lucide) {
+  width: 16px;
+  height: 16px;
+  color: var(--sub);
+  flex: none;
+}
+.tt small {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--sub);
+  white-space: nowrap;
+}
+/* ---------- Fertig: Dienste und Geräte ---------- */
+.abschnitt {
+  margin-top: 40px;
+}
+.abschnitt .h2 {
+  margin: 0 0 12px;
+}
+.los {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.los a {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 2px;
+  height: 100%;
+  padding: 16px;
+  border-radius: 16px;
+  background: var(--surface);
+  transition: background-color 0.15s, scale 0.15s ease-out;
+}
+.los a:active {
+  scale: 0.98;
+}
+@media (hover: hover) and (pointer: fine) {
+  .los a:hover {
+    background: var(--raise);
+  }
+}
+.losLogo {
+  margin-bottom: 10px;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--raise);
+  display: grid;
+  place-items: center;
+}
+.losLogo img {
+  display: block;
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+.los b {
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 600;
+  color: var(--hi);
+}
+.los small {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--sub);
+  white-space: nowrap;
+}
+.los a > :global(.lucide) {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 16px;
+  height: 16px;
+  color: var(--sub);
+}
+
+/* ---------- Handy ---------- */
+@media (max-width: 820px) {
+  .kopfIn {
+    flex-wrap: wrap;
+    gap: 0 12px;
+    min-height: 0;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+  .wortmarke {
+    display: none;
+  }
+  .fort {
+    order: 3;
+    flex: 1 0 100%;
+    max-width: none;
+    margin-top: 8px;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+  }
+  .buehne {
+    padding-top: 24px;
+    padding-bottom: 32px;
+  }
+  .h1 {
+    font-size: 28px;
+  }
+  .lead {
+    font-size: 17px;
+  }
+  .plan {
+    grid-template-columns: 1fr;
+  }
+  .fussIn {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+  .fussIn :global(.btn.primary) {
+    flex: 1;
+    justify-content: center;
+  }
+  .rechts {
+    flex: 1;
+    gap: 4px;
+  }
+  .geraetSkip {
+    flex: none;
+    padding: 0 8px;
+  }
+  .lang {
+    display: none;
+  }
+  .kurz {
+    display: inline;
+  }
+  /* Lange Beschriftung („Mit 2 Geräten weiter“) bricht auf kleinen Handys um, statt die Seite zu verbreitern */
+  .fussIn :global(.btn) {
+    height: auto;
+    min-height: 44px;
+    min-width: 0;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    white-space: normal;
+    line-height: 1.25;
+  }
+  .wiz {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .seite {
+    position: static;
+    gap: 16px;
+  }
+  .schritte {
+    display: none;
+  }
+  .segmente {
+    display: flex;
+  }
+  .gkopf h1 {
+    font-size: 20px;
+  }
+  .panel h2 {
+    font-size: 24px;
+  }
+  .text {
+    font-size: 16px;
+  }
+  .mitBild {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .medien :global(.shot) {
+    max-width: 280px;
+  }
+  .appBilder {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Schmal: Auswahl als Zeilen (Fläche links, Haken rechts), Kacheln im Guide mit Abbildung links, Dienste als Zeilen */
+@media (max-width: 560px) {
+  .karten {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .karten .karte {
+    grid-template-columns: 96px minmax(0, 1fr) 24px;
+    gap: 0 12px;
+    padding-right: 16px;
+  }
+  .karten .kPlate {
+    grid-column: auto;
+    height: 56px;
+    padding: 0 6px;
+    gap: 6px;
+  }
+  .karten .ktext {
+    padding: 0;
+  }
+  .karten .haken {
+    margin-top: 0;
+  }
+  .gitter {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .gitter .kPlate {
+    height: 56px;
+  }
+  .gitter .ktext {
+    padding: 8px 4px 4px;
+  }
+  .tour {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tour a {
+    grid-template-columns: 120px minmax(0, 1fr);
+    align-items: center;
+    gap: 12px;
+  }
+  .tt {
+    padding: 0 8px 0 0;
+  }
+  .los {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .los a {
+    grid-template-columns: 48px minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    align-items: center;
+    gap: 0 16px;
+  }
+  .losLogo {
+    grid-row: span 2;
+    margin-bottom: 0;
+  }
+  .los b {
+    align-self: end;
+  }
+  .los small {
+    align-self: start;
+  }
+}

@@ -1,0 +1,113 @@
+# Foyer: instance configuration. Copy to foyer.yaml (or the path in FOYER_CONFIG). Everything is optional;
+# if the file is missing, the defaults apply. Credentials and internal addresses are not set here but in the environment (.env.example).
+# Texts are shown as plain text, never as HTML or Markdown. Addresses: http(s) only. Unknown keys are errors (a typo does not
+# silently do nothing). The keys are German on purpose; the values are yours.
+# Most display options (name, accent colour, notes, libraries, collections, "Recently added") can also be changed by the server
+# owner on the settings page of the web interface. A section saved there replaces the same section of this file until it is
+# reset; see docs/configuration.md, "Settings in the web interface".
+
+# Display name of your server (default: Foyer). Plex does not provide one.
+name: My Plex
+
+# Plex Web address for the "Watch in Plex" links. Default https://app.plex.tv; for your own server the full address,
+# for example https://plex.example.com/web/index.html
+plexWebUrl: https://app.plex.tv
+
+# Effective only with SEERR_URL and SEERR_KEY
+seerr:
+  # Optional link for guests (your public Seerr address). Without it the requests stay visible but have no link.
+  url: https://requests.example.com
+  # Target folder in Seerr → title of the Plex library (written exactly as in Plex). Requests with an unknown folder are
+  # not shown, there is no fallback.
+  ordner:
+    /data/movies: Movies
+    /data/series: Series
+  # Requests without a target folder (Seerr then uses its own default): which Plex library they belong to. Without an entry
+  # such a request is not shown.
+  standard:
+    filme: Movies      # movies
+    serien: Series     # series
+
+# Effective only with KUMA_URL and KUMA_SLUG
+kuma:
+  # Optional link for guests. Without it the status data stays visible but has no link to Kuma.
+  statusseite: https://status.example.com
+  # Required when Kuma is active (without services there is no status card); no automatic discovery. id = monitor ID in Kuma.
+  # zeichen (optional, the icon): plex, seerr or tautulli; without it the card shows a neutral icon.
+  dienste:
+    - { id: 1, name: Plex, beschreibung: Films and series, url: https://app.plex.tv, zeichen: plex }
+
+# Libraries come from Plex (title, kind); this section adds to them. Entries are matched by the library's Plex title, written
+# exactly as in Plex. Without an entry the default applies: in the carousel and in "Recently added" (all movie and series
+# libraries), not a default library, no features, not hidden. Entries without a matching Plex library are ignored. The order
+# here is the order on the site; libraries not listed follow in Plex order.
+bibliotheken:
+  - name: Movies
+    kurz: Everything you wish for           # short description
+    text: A longer description of the library.
+    bis: 1080                    # highest resolution: 1080 or 2160
+    standard: true               # every person gets it
+  - name: Movies 4K
+    kurz: Selected films in 4K
+    bis: 2160
+    qualitaet: 2160p, some remux # quality note
+    merkmale: [4k]               # 4k | anime | experimentell: unlock help articles and search terms
+  - name: Alle Schlüssel
+    kurz: Ein Eintrag mit jedem Schlüssel
+    text: Ein längerer erfundener Text.
+    bis: 2160
+    qualitaet: 2160p
+    standard: false
+    karussell: true
+    zuletzt: true
+    merkmale: [4k, anime, experimentell]
+    ausblenden: false
+  - name: Series
+    standard: true
+  - name: Cartoons
+    karussell: false             # not in the carousel
+    zuletzt: false               # not in "Recently added" (independent of the carousel)
+    merkmale: [anime]
+  - name: Clips
+    ausblenden: true             # appears nowhere on the site (only in the admin view)
+
+# "Recently added" on the start page. Selected are all shared, non-hidden movie and series libraries
+# (deselect a library with zuletzt: false).
+zuletzt:
+  # bibliotheken (default): one row per library, titled with its Plex title.
+  # gemischt: one row "Movies" and one "Series" across all selected libraries, strictly by date, the same title only once.
+  modus: bibliotheken
+
+live:
+  # Default true. false: no "Now playing" at all (no card, no titles of running streams, nothing released for running titles)
+  anzeigen: true
+  # Default false (needs anzeigen): "Now playing" shows only titles the person may see themselves
+  alleStreams: false
+
+# Accent colour of the interface as #rrggbb (default: the Plex yellow). Buttons, active states, progress and bars use it;
+# text on it switches between dark and white by itself. Choose a colour that is light enough to read on the dark
+# background, as it is also used for highlighted text. Anything but six hex digits is a start-up error.
+akzent: "#3a86ff"
+
+# Short notes from you, shown to signed-in people in the note building block at fixed places: start (home page),
+# bibliothek (page "Bibliothek"), wuensche (request chain on "Bibliothek" and in onboarding; only with Seerr),
+# hilfe (help page). Plain text only (no HTML, no Markdown, no links), up to 1000 characters; a blank line starts a new paragraph.
+hinweise:
+  start: Ein erfundener Hinweis für die Startseite.
+  bibliothek: Ein erfundener Hinweis für die Bibliothek.
+  hilfe: Ein erfundener Hinweis für die Hilfe.
+  wuensche: |
+    Bitte nur Titel wünschen, die es in guter Qualität gibt.
+
+    Pro Person höchstens fünf offene Wünsche.
+
+# Collections that appear nowhere (page "Sammlungen", onboarding, posters), e.g. technical collections created by Kometa.
+# Exact collection titles, case is ignored; applies to every library and to everyone. Up to 500 entries.
+# A collection listed in both ausblenden and oben stays hidden.
+sammlungen:
+  ausblenden:
+    - 1080p Movies
+    - 4K Movies
+  # Collections that come first on "Sammlungen" and in onboarding, in this order. Same matching, up to 100 entries.
+  oben:
+    - Staff Picks

@@ -1,0 +1,66 @@
+<Kurz>Stell die Qualität in der App auf Maximum und schalte die automatische Anpassung aus. Das behebt die meisten Fälle.</Kurz>
+
+<Ursachen>
+
+<Ursache icon="cpu" titel="Der Server wandelt um">
+
+Deine App steht auf einer niedrigeren Qualität als die Datei hat.
+
+</Ursache>
+
+<Ursache icon="wifi" titel="Die Leitung ist zu langsam">
+
+Die Datei ist größer, als dein Anschluss schafft.
+
+</Ursache>
+
+</Ursachen>
+
+<Schritte>
+
+<Schritt titel="Qualität auf Maximum stellen" id="qualitaet">
+
+Öffne die Einstellungen deiner Plex-App und stelle **Qualität** <Ui>Quality</Ui> auf **Maximum** oder **Original**. Auf manchen Geräten fehlt die Stufe Maximum ab Werk und erscheint erst unter **Alle anzeigen** <Ui>Show All</Ui>. Den genauen Weg zeigt die [Anleitung für dein Gerät](/hilfe/welche-app).
+
+Steht die Qualität niedriger, wandelt der Server den Film um. Das kostet Zeit beim Start und kann ruckeln. Mehr dazu unter [Direct Play und Umwandeln](/hilfe/direct-play).
+
+<Bild src="/anleitungen/iphone-ipad/03-qualitaetsstufen.webp" alt="Plex auf dem iPhone: Liste der Qualitätsstufen mit Alle anzeigen unter der Liste" quelle="mediaclients.wiki" />
+
+</Schritt>
+
+<Schritt titel="Automatische Anpassung ausschalten" id="automatik">
+
+Schalte **Qualität automatisch anpassen** <Ui>Automatically Adjust Quality</Ui> aus. Sonst senkt die App die Qualität von sich aus, sobald die Verbindung kurz schwächelt.
+
+<Einstellungen>
+  <Einstellung name="Qualität" ui="Quality" wert="Maximum" />
+  <Einstellung name="Qualität automatisch anpassen" ui="Automatically Adjust Quality" wert="Aus" />
+</Einstellungen>
+
+<Bild src="/anleitungen/iphone-ipad/04-empfohlen.webp" alt="Plex-Einstellungen Qualität: automatische Anpassung aus, Maximum gewählt" quelle="mediaclients.wiki" />
+
+</Schritt>
+
+<Schritt titel="Leitung prüfen" id="leitung">
+
+Läuft der Film im WLAN zäh, probiere ihn näher am Router oder mit Kabel. Ein anderes Netz zeigt dir schnell, ob es an deinem Anschluss liegt: Startet derselbe Film dort sofort, ist deine Leitung der Engpass. Dann hilft eine niedrigere Qualität in der App, auch wenn das Bild dadurch weicher wird.
+
+</Schritt>
+
+<Schritt titel="Einen anderen Titel testen" id="anderer-titel">
+
+Startet nur ein bestimmter Film schwer, aber andere laufen glatt, liegt es an diesem Titel. Dann lies [Film startet nicht oder sehr langsam](/hilfe/film-startet-nicht). Bei 4K-Dateien lies [4K, HDR und Dolby Vision](/hilfe/4k-hdr).
+
+</Schritt>
+
+<MitDienst dienst="kuma">
+
+<Schritt titel="Läuft alles andere auch nicht?" id="stoerung">
+
+Prüfe den [Status auf der Startseite](/#status). Meldet er eine Störung, liegt es nicht an dir.
+
+</Schritt>
+
+</MitDienst>
+
+</Schritte>

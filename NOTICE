@@ -1,0 +1,389 @@
+Foyer
+Copyright (c) 2026 nichtlegacy. Released under the MIT License (see LICENSE).
+
+Foyer is an unofficial, independent project. It is not affiliated with,
+endorsed by, sponsored by, or connected to any of the companies, projects or
+products named below. Their names, logos and marks belong to their respective
+owners and appear in Foyer only to identify the services and devices Foyer
+works with or describes. The MIT License of this repository does not apply to
+them.
+
+Trademarks and logos
+--------------------
+
+Service logos (public/marken/, public/marken/dienste/)
+
+  Plex                  Plex, Inc.
+  Seerr                 the Seerr project
+  Tautulli              the Tautulli project
+  IMDb                  IMDb.com, Inc., an Amazon company
+  Rotten Tomatoes       Fandango Media, LLC
+  TMDB                  TMDB (The Movie Database)
+
+  Foyer shows TMDB user scores (as delivered by Plex) and uses the TMDB logo
+  only to name their source. Foyer is not endorsed or certified by TMDB.
+
+  The Tautulli, Plex and Seerr icons in public/marken/dienste/ come from
+  dashboard-icons (https://github.com/homarr-labs/dashboard-icons, Apache
+  License 2.0). The license covers the collection, not the marks themselves.
+
+App icons (public/marken/)
+
+  Plex app icon         Plex, Inc.
+  Infuse app icon       Firecore, LLC
+
+Device and platform marks (src/lib/brands.ts)
+
+  Marks are drawn from Simple Icons (https://simpleicons.org, CC0 1.0); the
+  icon data is dedicated to the public domain, the marks are not. The Plezy and
+  Seerr marks are redrawn.
+
+  Amazon Fire TV        Amazon.com, Inc.
+  Android               Google LLC
+  Apple, Apple TV, iOS, macOS
+                        Apple Inc.
+  Google Chrome         Google LLC
+  Infuse                Firecore, LLC
+  Kodi                  XBMC Foundation
+  LG                    LG Corp.
+  PlayStation           Sony Interactive Entertainment Inc.
+  Plezy                 the Plezy project
+  Samsung               Samsung Electronics Co., Ltd.
+  Windows               Microsoft Corporation
+
+Names mentioned in text only
+
+  Uptime Kuma           the Uptime Kuma project (no logo is included)
+
+Other third-party material
+--------------------------
+
+  Figtree (typeface)    Erik Kennedy, SIL Open Font License 1.1. Downloaded
+                        at build time through next/font and served by Foyer
+                        itself.
+  Lucide icons          lucide-react, ISC License.
+  Dependencies          Foyer is built on open-source packages (Next.js,
+                        React, zod, yaml and others) that keep their own
+                        licenses; see package.json and package-lock.json.
+
+Screenshots and images
+----------------------
+
+Screenshots in public/anleitungen/, public/hilfe/ and public/onboarding/ are not
+covered by the MIT License of this repository unless stated as "own" below.
+Where the table says "modified", the file was changed for Foyer: cropped, or
+posters, titles, accounts and avatars blurred or covered
+(scripts/bilder-bereinigen.mjs documents the exact regions).
+
+  mediaclients.wiki screenshots (CC BY-SA)
+    Source:   Media Clients Wiki, https://mediaclients.wiki (the site declares
+              its content licence as CC BY-SA, Wiki.js setting "ccbysa";
+              version as declared by the source site). Many files carry the site's watermark.
+    Licence:  Creative Commons Attribution-ShareAlike (CC BY-SA,
+              https://creativecommons.org/licenses/by-sa/). These files,
+              with the changes listed here, are licensed under CC BY-SA and
+              NOT under the MIT License. Credit is shown under each image
+              ("Bild: mediaclients.wiki").
+    Files:    anleitungen/android/01-menue-alt         modified: cropped, account area covered
+              anleitungen/android/02-maximum-alt
+              anleitungen/android-tv/01-einstellungen  modified: cropped to the sidebar
+              anleitungen/android-tv/02-vorschlaege
+              anleitungen/android-tv/03-empfohlen
+              anleitungen/apple-tv/01-qualitaet
+              anleitungen/iphone-ipad/01-menue         modified: cropped to the header
+              anleitungen/iphone-ipad/02-einstellungen
+              anleitungen/iphone-ipad/03-qualitaetsstufen
+              anleitungen/iphone-ipad/04-empfohlen
+              anleitungen/lg/01-einstellungen          modified: avatar and e-mail line blurred
+              anleitungen/lg/02-video
+              anleitungen/playstation/01-video
+              anleitungen/privatsphaere/aktivitaet
+              anleitungen/rechner/02-einstellungen
+              anleitungen/rechner/03-app-qualitaet
+              anleitungen/rechner/04-browser-qualitaet
+              hilfe/bibliotheken-fehlen/01-mehr
+              hilfe/bibliotheken-fehlen/02-anpinnen    modified: account line covered, posters blurred
+              hilfe/einladung-annehmen/01-einladung
+
+  Plezy screenshots
+    Files:    anleitungen/plezy/01-fernseher, anleitungen/plezy/03-handy
+    Source:   the Plezy project, https://github.com/edde746/plezy
+    Licence:  GPL-3.0 (repository licence of the project; the screenshots are
+              taken from the project's presentation material). These files
+              are licensed under the GPL-3.0 and NOT under the MIT License.
+              Modified: posters, hero image, titles and avatar blurred,
+              layout kept.
+
+  Seerr screenshots
+    Files:    hilfe/seerr-wuenschen/01-anmelden, hilfe/seerr-wuenschen/02-anfrage
+              (modified: poster, background and title blurred, buttons kept),
+              hilfe/wunsch-status/01-anfragen, onboarding/seerr-anfrage
+              (modified: same), onboarding/seerr-anfrage-handy
+    Source:   screenshots of the Seerr user interface, https://github.com/seerr-team/seerr
+    Licence:  Seerr is MIT licensed; the screenshots show its interface only
+              (poster and title content has been blurred).
+
+  Own screenshots (MIT, like the rest of the repository)
+    Files:    onboarding/guide-*.webp
+    Source:   Foyer's own interface, recorded from its built-in test data
+              (FOYER_DATA=fixtures); no real accounts or servers; the titles are the freely
+              licensed works listed under "Test data images".
+              The posters and backgrounds visible in the test data screenshots
+              (docs/screenshots/*.webp as well) are the works listed under
+              "Test data images" below, with their own licences.
+
+Test data images (public/fixtures/)
+-----------------------------------
+
+The built-in test data (FOYER_DATA=fixtures) shows real, freely licensed works
+so that the README and onboarding screenshots look like a real library. Only
+files that Wikimedia Commons marks as public domain or CC BY are used; the
+licence of every file is checked against the Commons API each time
+scripts/fixtures-bilder.mjs runs, and the script stops on anything else.
+Posters are resized to 300x450 (collection and statistics posters 200x300,
+backgrounds 1280x720) and converted to WebP; where the original is not 2:3 it
+is cropped. Collection posters are mosaics of four of these posters. The
+gradients of the hidden libraries and the avatar are generated and show no
+third-party work. Users, devices, servers and ratings in the test data are
+invented. Descriptions of the works were written for Foyer.
+
+The CC BY files stay under their licence (https://creativecommons.org/licenses/by/3.0/,
+/4.0/ and /2.5/; the licence version is given per file) and are NOT licensed
+under the MIT License. Screenshots that show them (docs/screenshots/,
+public/onboarding/guide-*.webp) contain them as part of the picture; credit is
+given here. Public domain files carry no conditions; the creator is named
+where Commons names one. "poster" below is the file used as the poster; for a
+few works it is a lobby card, a promotional photo, a title or cover image or a
+film still, because Commons has no usable poster. "background" is a film still
+or concept art.
+
+  Blender Foundation / Blender Studio (CC BY)
+
+    Sintel (2010)
+      poster      commons:File:Sintel_poster.jpg
+                  CC BY 3.0, (c) copyright Blender Foundation | durian.blender.org; resized
+      background  commons:File:Sintel_1920x1080.png
+                  CC BY 3.0, © copyright Blender Foundation www.sintel.org; resized, cropped
+
+    Big Buck Bunny (2008)
+      poster      commons:File:Big_buck_bunny_poster_big.jpg
+                  CC BY 3.0, (c) copyright Blender Foundation | peach.blender.org; resized
+      background  commons:File:Big.Buck.Bunny.-.Landscape.png
+                  CC BY 3.0, Film: Blender Foundation / www.bigbuckbunny.orgScreenshot: User:Church of emacs; resized, cropped
+
+    Tears of Steel (2012)
+      poster      commons:File:Tos-poster.png
+                  CC BY 3.0, (CC) Blender Foundation | Project Mango; resized
+      background  commons:File:Tears_of_Steel_frame_01_2a.jpg
+                  CC BY 3.0, (CC) Blender Foundation | Project Mango; resized, cropped
+
+    Elephants Dream (2006)
+      poster      commons:File:ElephantsDreamPoster.jpg
+                  CC BY 4.0, Bassam Kurdali, Andy Goralczyk, and the Blender Foundation; resized
+      background  commons:File:Elephants_Dream_-_Emo_and_Proog.png
+                  CC BY 2.5, Ton Roosendaal et al.; resized, cropped
+
+    Cosmos Laundromat (2015)
+      poster      commons:File:CosmosLaundromatPoster.jpg
+                  CC BY 4.0, Andy Goralczyk and the Blender Foundation; resized
+      background  commons:File:Franck_the_caterpillar.jpg
+                  CC BY 4.0, Blender Foundation; resized, cropped
+
+    Coffee Run (2020)
+      poster      commons:File:Coffee_Run-movie_poster.png
+                  CC BY 4.0, Hjalti Hjalmarsson (Blender Cloud); resized
+      background  commons:File:Coffee_Run_-_screenshot-Location_01_Outisde-Run_1-coffee.png
+                  CC BY 4.0, Blender Foundation; resized, cropped
+
+    Sprite Fright (2021)
+      poster      commons:File:Sprite_Fright-movie_poster.jpg
+                  CC BY 4.0, Blender Studio; resized
+      background  commons:File:Sprite_Fright-concept_art-group_02.jpg
+                  CC BY 4.0, Vivien Lulkowski/Blender Foundation; resized, cropped
+
+    Spring (2019)
+      poster      commons:File:Spring2019AlphaPosterBlender.jpg
+                  CC BY 4.0, Blender Foundation; resized
+
+    Caminandes (2013-2016)
+      poster      commons:File:Blender_Foundation_-_Caminandes_-_Episode_3_-_Llamigos_-_Cover_thumbnail.png
+                  CC BY 4.0, Blender Foundation; resized
+
+  Public domain (Wikimedia Commons)
+
+    Metropolis (1927)
+      poster      commons:File:Metropolis_(1926_US_ad_sheet_-_Paramount).jpg
+                  Public domain, Paramount Pictures (illustrated, signed on the sheet); resized
+      background  commons:File:Metropolis_(1927)_-_Hel.jpg
+                  Public domain, Horst von Harbou; resized, cropped
+
+    Nosferatu – Eine Symphonie des Grauens (1922)
+      poster      commons:File:Max_Schreck_as_Count_Orlok_in_Nosferatu_–_Eine_Symphonie_des_Grauens_(1922).jpg
+                  Public domain, F. W. Murnau; resized
+
+    Das Cabinet des Dr. Caligari (1920)
+      poster      commons:File:The_Cabinet_of_Doctor_Caligari_Movie_poster.jpg
+                  Public domain, Lionel S. Reiss; resized
+
+    Der General (1926)
+      poster      commons:File:The_General_(1926)_-_Movie_Poster_2.png
+                  Public domain, United Artists Corporation; resized
+
+    Sherlock Jr. (1924)
+      poster      commons:File:Sherlock_jr_poster.jpg
+                  Public domain, unknown author; resized
+
+    The Kid (1921)
+      poster      commons:File:The_Kid_(1921)_poster.jpg
+                  Public domain, First National; resized
+
+    Goldrausch (1925)
+      poster      commons:File:Gold_rush_poster.jpg
+                  Public domain, Charles Chaplin Productions / United Artists; resized
+
+    Die Nacht der lebenden Toten (1968)
+      poster      commons:File:Night_Of_The_Living_Dead_(1968)_-_Poster.jpg
+                  Public domain, unknown author; resized
+
+    His Girl Friday (1940)
+      poster      commons:File:His_Girl_Friday_(1940_poster).jpg
+                  Public domain, Copyrighted by Columbia Pictures Corp, New York, N. Y. 1939; resized
+
+    Plan 9 from Outer Space (1957)
+      poster      commons:File:Plan_9_from_Outer_Space,_poster,_gtfy.07034.jpg
+                  Public domain, Reynolds Pictures, Inc.; resized
+
+    Charade (1963)
+      poster      commons:File:Charade_(1963_poster).jpg
+                  Public domain, Copyright © 1963 by Universal Pictures Co., Inc.; resized
+
+    Detour (1945)
+      poster      commons:File:Detour_(poster).jpg
+                  Public domain, Producers Releasing Corporation; resized
+
+    Carnival of Souls (1962)
+      poster      commons:File:Carnival_of_Souls_(1962_one-sheet_poster).jpg
+                  Public domain, Illustration by F. Germain. Published by Herts-Lion International Corp.; resized
+
+    D.O.A. (1949)
+      poster      commons:File:D.O.A._(1950_poster).jpg
+                  Public domain, Copyright 1950 – United Artists Corporation.; resized
+
+    Nanook of the North (1922)
+      poster      commons:File:Nanook_of_the_north.jpg
+                  Public domain, Robert J. Flannery / Pathe Pictures; resized
+
+    The River (1938)
+      poster      commons:File:Film_Poster_for_"The_River"_-_NARA_-_95115895.jpg
+                  Public domain, unknown author; resized
+
+    Grass (1925)
+      poster      commons:File:Grass_1925_film_advertisement_from_the_book_-_25_Paramount_Showman's_Pictures_(1925)_(page_44_crop).jpg
+                  Public domain; resized
+
+    Der Mann mit der Kamera (1929)
+      poster      commons:File:Man_with_a_Movie_Camera_by_Dziga_Vertov.jpg
+                  Public domain, Dziga Vertov; resized
+
+    With Byrd at the South Pole (1930)
+      poster      commons:File:With_Byrd_at_the_South_Pole_poster.jpg
+                  Public domain, Paramount; resized
+
+    The Silent Enemy (1930)
+      poster      commons:File:The_Silent_Enemy_(1930)_poster.jpg
+                  Public domain, Paramount Pictures; resized
+
+    Les Vampires (1915)
+      poster      commons:File:Les_Vampires_-_Tamagno.jpg
+                  Public domain, Francisco Tamagno; resized
+
+    Fantômas (1913)
+      poster      commons:File:Fantômas_-_Louis_Feuillade_(1913).jpg
+                  Public domain, Anonymousunknown author; resized
+
+    Judex (1916)
+      poster      commons:File:Cappiello_affiche_Judex_1916.jpg
+                  Public domain, Leonetto Cappiello; resized
+
+    The Perils of Pauline (1914)
+      poster      commons:File:Perilsofpauline.jpg
+                  Public domain, General Film Company; resized
+
+    Flash Gordon (1936)
+      poster      commons:File:Flash_Gordon_(serial).jpg
+                  Public domain, Employee(s) of Universal; resized
+
+    The Phantom Empire (1935)
+      poster      commons:File:Phantom-Empire-Poster-1935.jpg
+                  Public domain, Mascot Pictures; resized
+
+    Radar Men from the Moon (1952)
+      poster      commons:File:Radarmen2.jpg
+                  Public domain, Republic; resized
+
+    Undersea Kingdom (1936)
+      poster      commons:File:Underseakingdomserial.jpg
+                  Public domain, Republic Pictures; resized
+
+    Zorro Rides Again (1937)
+      poster      commons:File:Zorroridesagain.jpg
+                  Public domain, Republic Pictures; resized
+
+    The Lost City (1935)
+      poster      commons:File:The_Lost_City_FilmPoster.jpeg
+                  Public domain, Super Serial Productions; resized
+
+    The Adventures of Kathlyn (1913)
+      poster      commons:File:Adventures_of_Kathlyn_poster.jpg
+                  Public domain, Selig; resized
+
+    The Exploits of Elaine (1914)
+      poster      commons:File:Movie_poster_-_The_Exploits_of_Elaine_-_The_Devil_Worshippers_(1914).jpg
+                  Public domain, Pathé Exchange, publisher.; resized
+
+    Felix the Cat (1919)
+      poster      commons:File:Felix-the-Cat-poster.jpg
+                  Public domain, Pat Sullivan Studios; resized
+
+    Momotarō – Umi no Shinpei (1945)
+      poster      commons:File:Momotaro_1945.jpg
+                  Public domain, Mitsuyo Seo; resized
+
+    Princess Iron Fan (1941)
+      poster      commons:File:Princess_Iron_Fan_Poster.webp
+                  Public domain, United China Film Company; resized
+
+    Gertie the Dinosaur (1914)
+      poster      commons:File:Gertie_the_Dinosaur_poster.jpg
+                  Public domain, unknown (Box Office Attraction Co.); resized
+
+    Apollo – Die Mondmissionen
+      poster      commons:File:Aldrin_Apollo_11_original.jpg
+                  Public domain, Neil Armstrong; resized
+
+    Hubble – Blick ins All
+      poster      commons:File:Hubble_ultra_deep_field.jpg
+                  Public domain, NASA and the European Space Agency.; resized
+
+    Curiosity – Roboter auf dem Mars
+      poster      commons:File:PIA16239_High-Resolution_Self-Portrait_by_Curiosity_Rover_Arm_Camera.jpg
+                  Public domain, NASA/JPL-Caltech/Malin Space Science Systems; resized
+
+    Space Shuttle – Die Raumfähren
+      poster      commons:File:STS120LaunchHiRes-edit1.jpg
+                  Public domain, NASA; edited by jjron (tilt corrected); resized
+
+    Blue Marble – Die Erde von oben
+      poster      commons:File:The_Earth_seen_from_Apollo_17.jpg
+                  Public domain, NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans; resized
+
+    Voyager – Die große Reise
+      poster      commons:File:Pale_Blue_Dot.png
+                  Public domain, Voyager 1; resized
+
+  NASA images (Apollo, Hubble, Curiosity, Voyager, Space Shuttle, Blue Marble) are works of NASA and the
+  U.S. government and in the public domain; the images are named in the lists above.
+  "Apollo", "Hubble", "Curiosity", "Voyager", "Space Shuttle" and "Blue Marble" appear
+  in the test data as documentary series only to give the posters a name.
+  The Blender posters and images were taken from Wikimedia Commons uploads of the
+  projects' own material (Blender Foundation, https://www.blender.org/about/projects/).

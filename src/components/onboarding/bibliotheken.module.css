@@ -1,0 +1,111 @@
+/* Onboarding: Bibliotheken als Kacheln mit Postern. Tokens aus globals.css. */
+
+.raster {
+  list-style: none;
+  margin: 32px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+/* Außen 16 = Poster 8 + Abstand 8 */
+.kachel {
+  min-width: 0;
+  padding: 8px;
+  border-radius: 16px;
+  background: var(--surface);
+}
+
+.poster {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+.poster img,
+.leer {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  border-radius: 8px;
+  object-fit: cover;
+  background: var(--raise);
+  outline: 1px solid oklch(0 0 0 / 0.1);
+  outline-offset: -1px;
+}
+.poster img {
+  outline-color: oklch(1 0 0 / 0.1);
+}
+.poster[data-quadrat] img,
+.poster[data-quadrat] .leer {
+  aspect-ratio: 1;
+}
+/* Ohne Poster: ein Feld über die ganze Breite mit dem Zeichen der Bibliothek */
+.leer {
+  grid-column: 1 / -1;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 8 / 3;
+  color: var(--sub);
+  outline: 0;
+}
+.leer :global(.lucide) {
+  width: 28px;
+  height: 28px;
+}
+
+.info {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 2px 12px;
+  padding: 12px 8px 8px;
+}
+.info h3 {
+  margin: 0;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 600;
+  color: var(--hi);
+}
+.zahl {
+  font-size: 14px;
+  color: var(--sub);
+}
+.zahl b {
+  font-weight: 600;
+  color: var(--hi);
+}
+.info p {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--sub);
+}
+
+.ganz {
+  display: block;
+  border-radius: 8px;
+  color: inherit;
+}
+@media (hover: hover) and (pointer: fine) {
+  .ganz:hover h3 {
+    color: var(--accent-text);
+  }
+}
+
+.link {
+  color: var(--hi);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 820px) {
+  .raster {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: 24px;
+  }
+}

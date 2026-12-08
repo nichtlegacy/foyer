@@ -1,0 +1,77 @@
+export const meta = { lead: "Plex für Android TV, Google TV und Fire TV einrichten" };
+
+<Schritte>
+
+<Schritt titel="Plex-App installieren" id="app">
+
+Auf Android TV und Google TV (zum Beispiel Nvidia Shield, Google Chromecast und Xiaomi Mi Box) lädst du **Plex** aus dem **Google Play Store**. Auf dem Fire TV Stick und Fire TV Cube kommt die App aus dem **Amazon Appstore**.
+
+Beim ersten Start zeigt die App einen Code. Öffne auf dem Handy oder Rechner [plex.tv/link](https://plex.tv/link), melde dich mit dem Plex-Konto an, mit dem du die Einladung angenommen hast, und gib den Code ein.
+
+</Schritt>
+
+<Schritt titel="Einstellungen öffnen" id="einstellungen">
+
+Wähle unten in der linken Seitenleiste **Einstellungen** <Ui>Settings</Ui>. Fehlt der Punkt, öffne oben in der Seitenleiste dein Profilbild und wähle dort **Einstellungen**.
+
+<Bild src="/anleitungen/android-tv/01-einstellungen.webp" alt="Plex auf Android TV: Seitenleiste mit dem Punkt Settings ganz unten" quelle="mediaclients.wiki" />
+
+</Schritt>
+
+<Schritt titel="Qualitätsvorschläge ausschalten" id="vorschlaege">
+
+Im Bereich **Videoqualität** <Ui>Video Quality</Ui> steht **Qualitätsvorschläge** <Ui>Quality Suggestions</Ui>, ab Werk auf **An**. Solange das an ist, blendet die App die Einstellungen für den Fernzugriff aus. Schalte es aus.
+
+<Bild src="/anleitungen/android-tv/02-vorschlaege.webp" alt="Plex-Einstellungen mit Qualitätsvorschläge auf An im Bereich Videoqualität" quelle="mediaclients.wiki" quer />
+
+</Schritt>
+
+<Schritt titel="Empfohlene Einstellungen" id="empfohlen" wichtig>
+
+Damit laufen Filme in Originalqualität und der Server muss nicht umwandeln.
+
+<Einstellungen>
+  <Einstellung name="Automatisch anpassen" ui="Adjust automatically" wert="Aus" />
+  <Einstellung name="Streaming im Heimnetz" ui="Home streaming" wert="Maximum" />
+  <Einstellung name="Qualitätsvorschläge" ui="Quality Suggestions" wert="Aus" />
+  <Einstellung name="Streaming bei Fernzugriff" ui="Remote streaming" wert="Maximum" />
+</Einstellungen>
+
+<Bild src="/anleitungen/android-tv/03-empfohlen.webp" alt="Plex-Einstellungen im Bereich Videoqualität mit den empfohlenen Werten" quelle="mediaclients.wiki" quer />
+
+</Schritt>
+
+<Schritt titel="Ton" id="ton">
+
+Android TV und Fire TV können Mehrkanalton unverändert an den Fernseher oder Receiver weitergeben (Passthrough). Hängt eine Soundbar oder ein Receiver per HDMI am Gerät, öffne **Erweitert** <Ui>Advanced</Ui> und schalte **Passthrough** <Ui>Passthrough</Ui> ein. Der Ton kommt dann unverändert beim Receiver an, etwa Dolby Digital Plus oder DTS.
+
+Hörst du danach nichts oder Rauschen, kann dein Receiver das Format nicht. Schalte Passthrough wieder aus.
+
+</Schritt>
+
+<Schritt titel="Bildwiederholrate und Untertitel" id="bild">
+
+Ruckeln Kameraschwenks bei Filmen, schalte unter **Erweitert** <Ui>Advanced</Ui> **Bildwiederholrate umschalten** <Ui>Refresh Rate Switch</Ui> ein. Die App stellt den Fernseher dann vor dem Start auf die Bildrate des Films um. Dabei wird das Bild kurz schwarz.
+
+Bildbasierte Untertitel (PGS) kann der Server ins Bild einbrennen. Das heißt Umwandeln und kostet Qualität. Die Einstellung **Untertitel einbrennen** <Ui>Burn Subtitles</Ui> im Bereich **Video** bleibt auf **Automatisch** <Ui>Automatic</Ui>.
+
+</Schritt>
+
+<Schritt titel="Bibliotheken anpinnen" id="anpinnen">
+
+1. Wähle in der Seitenleiste **Bearbeiten** <Ui>Edit</Ui>.
+2. Hebe eine Bibliothek hervor und wähle das Menü mit den drei Punkten.
+3. Wähle **Anpinnen** <Ui>Pin</Ui>.
+4. Wiederhole das für jede Bibliothek, die du auf der Startseite haben möchtest.
+
+Alle weiteren Bibliotheken findest du unter **Mehr** <Ui>More</Ui>.
+
+</Schritt>
+
+<Schritt titel="Privatsphäre einstellen" id="privatsphaere">
+
+Plex zeigt ab Werk deinen Freunden auf Plex, was du schaust. Wie du das abstellst, steht unter [Privatsphäre in Plex](/geraete/privatsphaere). Es gilt dann für alle Geräte.
+
+</Schritt>
+
+</Schritte>

@@ -1,0 +1,62 @@
+export const meta = { lead: "Plex für PS4 und PS5 einrichten" };
+
+<Schritte>
+
+<Schritt titel="Plex-App installieren" id="app">
+
+Suche im **PlayStation Store** nach **Plex** und lade die App herunter. Beim ersten Start zeigt die App einen Code. Öffne auf dem Handy oder Rechner [plex.tv/link](https://plex.tv/link), melde dich mit dem Plex-Konto an, mit dem du die Einladung angenommen hast, und gib den Code ein.
+
+Der Server erscheint danach in der Seitenleiste mit seinen Bibliotheken.
+
+</Schritt>
+
+<Schritt titel="Einstellungen öffnen" id="einstellungen">
+
+Wähle oben in der Seitenleiste dein Profilbild. Im Benutzermenü wähle **Einstellungen** <Ui>Settings</Ui> und dann links **Video** <Ui>Video</Ui>.
+
+</Schritt>
+
+<Schritt titel="Empfohlene Einstellungen" id="empfohlen" wichtig>
+
+Damit laufen Filme in Originalqualität und der Server muss möglichst nicht umwandeln.
+
+<Einstellungen>
+  <Einstellung name="Qualität im Heimnetz" ui="Local Quality" wert="Original" />
+  <Einstellung name="Maximale Qualität bei Fernzugriff" ui="Maximum Remote Quality" wert="Unbegrenzt (Unlimited)" />
+  <Einstellung name="Direktes Abspielen erlauben" ui="Allow Direct Play" wert="An" />
+  <Einstellung name="Direct Stream erlauben" ui="Allow Direct Stream" wert="An" />
+</Einstellungen>
+
+<Bild src="/anleitungen/playstation/01-video.webp" alt="Plex-Einstellungen auf der PlayStation im Bereich Video mit Qualität auf Original und Unlimited" quelle="mediaclients.wiki" quer />
+
+Lass **Direct Play erzwingen** <Ui>Force Direct Play</Ui> und **Höchstes H.264-Level** <Ui>Maximum H.264 Level</Ui> auf dem Standardwert.
+
+</Schritt>
+
+<Schritt titel="Dateiformate" id="format">
+
+Die PlayStation-App spielt MKV-Dateien nicht direkt ab. Sind die Spuren in der Datei sonst passend, packt der Server sie um (Direct Stream), ohne dass Qualität verloren geht. Du merkst davon nichts.
+
+</Schritt>
+
+<Schritt titel="Ton" id="ton">
+
+Im Bereich **Audio** <Ui>Audio</Ui> gibt es Schalter für Passthrough: **Dolby Digital** <Ui>Dolby Digital (AC3)</Ui> und **Dolby Digital Plus** <Ui>Dolby Digital Plus (EAC3)</Ui>. Schalte sie ein, wenn dein Fernseher oder Receiver das Format verarbeitet. Hörst du danach nichts oder Rauschen, schalte sie wieder aus.
+
+</Schritt>
+
+<Schritt titel="Untertitel und nächste Folge" id="player">
+
+Bildbasierte Untertitel (PGS) brennt der Server ins Bild ein. Das heißt Umwandeln und kostet Qualität. Textuntertitel (SRT) sind davon nicht betroffen.
+
+**Automatisch abspielen** <Ui>Auto Play</Ui> steuert, ob nach einer Folge die nächste von selbst startet. Mit **Bildschirmschoner** <Ui>Screen Saver</Ui> stellst du ein, wann die App den Bildschirmschoner startet.
+
+</Schritt>
+
+<Schritt titel="Privatsphäre einstellen" id="privatsphaere">
+
+Plex zeigt ab Werk deinen Freunden auf Plex, was du schaust. Wie du das abstellst, steht unter [Privatsphäre in Plex](/geraete/privatsphaere). Es gilt dann für alle Geräte.
+
+</Schritt>
+
+</Schritte>

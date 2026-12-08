@@ -1,0 +1,31 @@
+/* „Zuletzt hinzugefügt“ (Startseite). Reihe und Kachel aus sammlungen.module.css, hier nur die Köpfe der Reihen (je Bibliothek oder je Art). */
+
+.gruppe + .gruppe {
+  margin-top: 24px;
+}
+.kopf {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.kopf h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--hi);
+}
+.kopf h3 svg {
+  color: var(--sub);
+}
+.zeile {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

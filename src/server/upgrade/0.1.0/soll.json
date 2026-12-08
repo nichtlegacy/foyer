@@ -1,0 +1,313 @@
+{
+  "yaml": {
+    "name": "My Plex",
+    "akzent": "#3a86ff",
+    "hinweise": {
+      "start": "Ein erfundener Hinweis für die Startseite.",
+      "bibliothek": "Ein erfundener Hinweis für die Bibliothek.",
+      "wuensche": "Bitte nur Titel wünschen, die es in guter Qualität gibt.\n\nPro Person höchstens fünf offene Wünsche.",
+      "hilfe": "Ein erfundener Hinweis für die Hilfe."
+    },
+    "sammlungen": {
+      "ausblenden": [
+        "1080p Movies",
+        "4K Movies"
+      ],
+      "oben": [
+        "Staff Picks"
+      ]
+    },
+    "plexWebUrl": "https://app.plex.tv",
+    "seerr": {
+      "url": "https://requests.example.com",
+      "ordner": {
+        "/data/movies": "Movies",
+        "/data/series": "Series"
+      },
+      "standard": {
+        "filme": "Movies",
+        "serien": "Series"
+      }
+    },
+    "kuma": {
+      "statusseite": "https://status.example.com",
+      "dienste": [
+        {
+          "id": "1",
+          "name": "Plex",
+          "beschreibung": "Films and series",
+          "url": "https://app.plex.tv",
+          "zeichen": "plex"
+        }
+      ]
+    },
+    "bibliotheken": [
+      {
+        "name": "Movies",
+        "kurz": "Everything you wish for",
+        "text": "A longer description of the library.",
+        "bis": 1080,
+        "standard": true,
+        "merkmale": [],
+        "ausblenden": false
+      },
+      {
+        "name": "Movies 4K",
+        "kurz": "Selected films in 4K",
+        "bis": 2160,
+        "qualitaet": "2160p, some remux",
+        "standard": false,
+        "merkmale": [
+          "4k"
+        ],
+        "ausblenden": false
+      },
+      {
+        "name": "Alle Schlüssel",
+        "kurz": "Ein Eintrag mit jedem Schlüssel",
+        "text": "Ein längerer erfundener Text.",
+        "bis": 2160,
+        "qualitaet": "2160p",
+        "standard": false,
+        "karussell": true,
+        "zuletzt": true,
+        "merkmale": [
+          "4k",
+          "anime",
+          "experimentell"
+        ],
+        "ausblenden": false
+      },
+      {
+        "name": "Series",
+        "standard": true,
+        "merkmale": [],
+        "ausblenden": false
+      },
+      {
+        "name": "Cartoons",
+        "standard": false,
+        "karussell": false,
+        "zuletzt": false,
+        "merkmale": [
+          "anime"
+        ],
+        "ausblenden": false
+      },
+      {
+        "name": "Clips",
+        "standard": false,
+        "merkmale": [],
+        "ausblenden": true
+      }
+    ],
+    "zuletzt": {
+      "modus": "bibliotheken"
+    },
+    "live": {
+      "anzeigen": true,
+      "alleStreams": false
+    }
+  },
+  "wirksam": {
+    "name": "Beispiel-Server",
+    "akzent": "#3a86ff",
+    "hinweise": {
+      "start": "Willkommen! Das ist ein erfundener Hinweis.",
+      "bibliothek": "Ein erfundener Hinweis für die Bibliothek.",
+      "wuensche": "Bitte nur Titel wünschen, die es in guter Qualität gibt.",
+      "hilfe": "Ein erfundener Hinweis für die Hilfe."
+    },
+    "sammlungen": {
+      "ausblenden": [
+        "Technische Sammlung"
+      ],
+      "oben": [
+        "Empfehlungen"
+      ]
+    },
+    "plexWebUrl": "https://app.plex.tv",
+    "seerr": {
+      "url": "https://requests.example.com",
+      "ordner": {
+        "/data/movies": "Movies",
+        "/data/series": "Series"
+      },
+      "standard": {
+        "filme": "Movies",
+        "serien": "Series"
+      }
+    },
+    "kuma": {
+      "statusseite": "https://status.example.com",
+      "dienste": [
+        {
+          "id": "1",
+          "name": "Plex",
+          "beschreibung": "Films and series",
+          "url": "https://app.plex.tv",
+          "zeichen": "plex"
+        }
+      ]
+    },
+    "bibliotheken": [
+      {
+        "name": "Filme",
+        "kurz": "Alles, was ihr euch wünscht",
+        "bis": 1080,
+        "standard": true,
+        "merkmale": [],
+        "ausblenden": false
+      },
+      {
+        "name": "Filme 4K",
+        "kurz": "Ausgewählte Filme in 4K",
+        "bis": 2160,
+        "qualitaet": "2160p",
+        "standard": false,
+        "merkmale": [
+          "4k"
+        ],
+        "ausblenden": false
+      },
+      {
+        "name": "Archiv",
+        "standard": false,
+        "merkmale": [],
+        "ausblenden": true
+      },
+      {
+        "name": "Alle Schlüssel",
+        "kurz": "Ein Eintrag mit jedem Schlüssel",
+        "text": "Ein längerer erfundener Text.",
+        "bis": 1080,
+        "qualitaet": "1080p",
+        "standard": false,
+        "karussell": true,
+        "zuletzt": true,
+        "merkmale": [
+          "4k",
+          "anime",
+          "experimentell"
+        ],
+        "ausblenden": false
+      }
+    ],
+    "zuletzt": {
+      "modus": "gemischt"
+    },
+    "live": {
+      "anzeigen": true,
+      "alleStreams": true
+    }
+  },
+  "gespeichert": {
+    "allgemein": {
+      "name": "Beispiel-Server",
+      "akzent": "#3a86ff"
+    },
+    "zuletzt": {
+      "modus": "gemischt"
+    },
+    "live": {
+      "anzeigen": true,
+      "alleStreams": true
+    },
+    "hinweise": {
+      "start": "Willkommen! Das ist ein erfundener Hinweis.",
+      "bibliothek": "Ein erfundener Hinweis für die Bibliothek.",
+      "wuensche": "Bitte nur Titel wünschen, die es in guter Qualität gibt.",
+      "hilfe": "Ein erfundener Hinweis für die Hilfe."
+    },
+    "bibliotheken": [
+      {
+        "name": "Filme",
+        "kurz": "Alles, was ihr euch wünscht",
+        "bis": 1080,
+        "standard": true,
+        "merkmale": [],
+        "ausblenden": false
+      },
+      {
+        "name": "Filme 4K",
+        "kurz": "Ausgewählte Filme in 4K",
+        "bis": 2160,
+        "qualitaet": "2160p",
+        "standard": false,
+        "merkmale": [
+          "4k"
+        ],
+        "ausblenden": false
+      },
+      {
+        "name": "Archiv",
+        "standard": false,
+        "merkmale": [],
+        "ausblenden": true
+      },
+      {
+        "name": "Alle Schlüssel",
+        "kurz": "Ein Eintrag mit jedem Schlüssel",
+        "text": "Ein längerer erfundener Text.",
+        "bis": 1080,
+        "qualitaet": "1080p",
+        "standard": false,
+        "karussell": true,
+        "zuletzt": true,
+        "merkmale": [
+          "4k",
+          "anime",
+          "experimentell"
+        ],
+        "ausblenden": false
+      }
+    ],
+    "sammlungen": {
+      "ausblenden": [
+        "Technische Sammlung"
+      ],
+      "oben": [
+        "Empfehlungen"
+      ]
+    }
+  },
+  "nutzer": {
+    "1001": {
+      "name": "Gast Eins",
+      "schritt": "geraet:apple-tv:3",
+      "geraete": [
+        "lg",
+        "apple-tv"
+      ],
+      "fertig": false,
+      "uebersprungen": false,
+      "abgemeldetAb": null
+    },
+    "1002": {
+      "name": "Gast Zwei",
+      "schritt": "fertig",
+      "geraete": [
+        "lg"
+      ],
+      "fertig": true,
+      "uebersprungen": false,
+      "abgemeldetAb": null
+    },
+    "1003": {
+      "name": "Gast Drei",
+      "schritt": null,
+      "geraete": [],
+      "fertig": false,
+      "uebersprungen": true,
+      "abgemeldetAb": null
+    },
+    "1004": {
+      "name": "Gast Vier",
+      "schritt": null,
+      "geraete": [],
+      "fertig": false,
+      "uebersprungen": false,
+      "abgemeldetAb": 1700000000
+    }
+  }
+}
