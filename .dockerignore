@@ -26,3 +26,5 @@ config
 *.pem
 *.key
 .instanzfrei.local
+landing
+_site

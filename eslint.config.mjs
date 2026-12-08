@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Ausgabe von scripts/build-pages.sh
+    "_site/**",
   ]),
 ]);
 

@@ -15,7 +15,7 @@ Guests sign in with Plex, see only what you shared with them, set up their devic
 [![Docker](https://img.shields.io/badge/Docker-ghcr.io-2496ED?logo=docker&logoColor=white)](https://github.com/nichtlegacy/foyer/pkgs/container/foyer)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-[Overview](#overview) • [Features](#features) • [Screenshots](#screenshots) • [Quick start](#quick-start) • [How it works](#how-it-works) • [Configuration](#configuration) • [Security](#security) • [Development](#development) • [Docs](docs/README.md)
+[Website](https://foyer.nichtlegacy.com) • [Overview](#overview) • [Features](#features) • [Screenshots](#screenshots) • [Quick start](#quick-start) • [How it works](#how-it-works) • [Configuration](#configuration) • [Security](#security) • [Development](#development) • [Docs](docs/README.md)
 
 <a href="docs/screenshots/start.webp"><img src="docs/screenshots/start.webp" width="760" alt="Foyer start page in dark mode: a large featured title with its details and a Watch in Plex button, and a row of recently added films below"></a>
 
@@ -38,7 +38,7 @@ The project stays deliberately:
 
 ## Features
 
-- **Sign in with Plex**: Plex PIN sign-in. Access follows your Plex shares and is re-checked at least hourly, so a revoked share stops working within an hour. Foyer uses the guest's Plex token once and does not store it.
+- **Sign in with Plex**: Plex PIN sign-in. Access follows your Plex shares and is re-checked at least hourly, so a revoked share stops working at the next successful check (during a plex.tv outage, the last known shares stay valid for up to six hours). Foyer uses the guest's Plex token once and does not store it.
 - **Per-person library view**: guests see only the libraries shared with them. Plex sharing filters of the form `label!=…` are honoured; any filter Foyer cannot evaluate hides all titles of that type instead of leaking them.
 - **Device guides**: step-by-step setup guides, with screenshots where they help, for Samsung, LG, Android TV and Fire TV, Apple TV, iPhone and iPad, Android, PlayStation, computers and browsers, Plezy and Infuse, plus a privacy guide.
 - **Guided onboarding**: nine steps (welcome, devices, one guide per device, privacy, libraries, collections, requests, tour, done). Progress is saved per person, can be skipped and can be repeated.

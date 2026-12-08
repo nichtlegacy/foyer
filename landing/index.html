@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+
+<title>Foyer: onboarding and wiki for the people you share your Plex server with</title>
+<meta name="description" content="Self-hosted onboarding and wiki for your Plex guests. They sign in with Plex, see only what you shared with them, set up their devices step by step and look up their own stats. One container, no accounts to manage.">
+<link rel="canonical" href="https://foyer.nichtlegacy.com/">
+<meta name="author" content="nichtlegacy">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#121212">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="application-name" content="Foyer">
+<meta name="apple-mobile-web-app-title" content="Foyer">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Foyer">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://foyer.nichtlegacy.com/">
+<meta property="og:title" content="Foyer: your Plex server, explained to every guest">
+<meta property="og:description" content="Device guides, help and personal stats for the people you share Plex with. Self-hosted, sign in with Plex, closed by default.">
+<meta property="og:image" content="https://foyer.nichtlegacy.com/og.png">
+<meta property="og:image:secure_url" content="https://foyer.nichtlegacy.com/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="The Foyer start page on a desktop and a phone beside the words “Onboarding and wiki for your Plex guests”.">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Foyer: your Plex server, explained to every guest">
+<meta name="twitter:description" content="Device guides, help and personal stats for the people you share Plex with. Self-hosted, sign in with Plex, closed by default.">
+<meta name="twitter:image" content="https://foyer.nichtlegacy.com/og.png">
+<meta name="twitter:image:alt" content="The Foyer start page on a desktop and a phone beside the words “Onboarding and wiki for your Plex guests”.">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" as="font" href="fonts/figtree-latin.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="screenshots/start.webp" type="image/webp" media="(min-width: 641px)" fetchpriority="high">
+<link rel="preload" as="image" href="screenshots/start-mobil.webp" type="image/webp" media="(max-width: 640px)" fetchpriority="high">
+<link rel="stylesheet" href="app.css">
+<script src="app.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://foyer.nichtlegacy.com/#website",
+      "url": "https://foyer.nichtlegacy.com/",
+      "name": "Foyer",
+      "description": "Self-hosted onboarding and wiki for the people you share your Plex server with.",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://foyer.nichtlegacy.com/#author" },
+      "about": { "@id": "https://foyer.nichtlegacy.com/#app" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://foyer.nichtlegacy.com/#webpage",
+      "url": "https://foyer.nichtlegacy.com/",
+      "name": "Foyer: onboarding and wiki for the people you share your Plex server with",
+      "isPartOf": { "@id": "https://foyer.nichtlegacy.com/#website" },
+      "about": { "@id": "https://foyer.nichtlegacy.com/#app" },
+      "primaryImageOfPage": { "@id": "https://foyer.nichtlegacy.com/#primaryimage" },
+      "dateModified": "__BUILD_DATE__",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://foyer.nichtlegacy.com/#primaryimage",
+      "url": "https://foyer.nichtlegacy.com/og.png",
+      "contentUrl": "https://foyer.nichtlegacy.com/og.png",
+      "width": 1280,
+      "height": 640,
+      "caption": "The Foyer start page on a desktop and a phone beside the words “Onboarding and wiki for your Plex guests”."
+    },
+    {
+      "@type": "Person",
+      "@id": "https://foyer.nichtlegacy.com/#author",
+      "name": "nichtlegacy",
+      "url": "https://github.com/nichtlegacy",
+      "sameAs": ["https://github.com/nichtlegacy"]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://foyer.nichtlegacy.com/#app",
+      "name": "Foyer",
+      "url": "https://foyer.nichtlegacy.com/",
+      "description": "Self-hosted onboarding and wiki for the people you share your Plex server with: guests sign in with Plex, see only what was shared with them, set up their devices step by step and look up their own stats.",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Linux (Docker, amd64 and arm64)",
+      "softwareRequirements": "Docker with Compose, a Plex server with Tautulli, a reverse proxy with HTTPS",
+      "softwareVersion": "__VERSION__",
+      "inLanguage": "de",
+      "image": { "@id": "https://foyer.nichtlegacy.com/#primaryimage" },
+      "screenshot": "https://foyer.nichtlegacy.com/screenshots/start.webp",
+      "featureList": [
+        "Sign in with Plex; access follows your Plex shares, re-checked at least hourly",
+        "Per-person library view: guests see only the libraries shared with them",
+        "Step-by-step device guides and guided onboarding",
+        "Help section with a “What is wrong?” finder and searchable articles",
+        "Libraries, collections and statistics, never other people’s names",
+        "Admin view and a settings page for the server owner",
+        "Automatic database backup before every migration",
+        "Optional Seerr requests and Uptime Kuma status",
+        "Interface and guides in German, prepared for more languages"
+      ],
+      "downloadUrl": "https://github.com/nichtlegacy/foyer/releases",
+      "releaseNotes": "https://github.com/nichtlegacy/foyer/releases",
+      "installUrl": "https://github.com/nichtlegacy/foyer/blob/main/docs/install.md",
+      "codeRepository": "https://github.com/nichtlegacy/foyer",
+      "discussionUrl": "https://github.com/nichtlegacy/foyer/issues",
+      "license": "https://opensource.org/licenses/MIT",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://github.com/nichtlegacy/foyer/releases"
+      },
+      "author": { "@id": "https://foyer.nichtlegacy.com/#author" },
+      "maintainer": { "@id": "https://foyer.nichtlegacy.com/#author" },
+      "mainEntityOfPage": { "@id": "https://foyer.nichtlegacy.com/#webpage" }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" stroke="none" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></symbol>
+  <symbol id="i-monitor-smartphone" viewBox="0 0 24 24"><path d="M10 14v4"/><path d="M18 5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h7"/><path d="M7 18h4"/><rect x="15" y="9" width="7" height="12" rx="2"/></symbol>
+  <symbol id="i-life-buoy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 9.17 4.24-4.24"/><path d="m14.83 14.83 4.24 4.24"/><path d="m9.17 14.83-4.24 4.24"/><circle cx="12" cy="12" r="4"/></symbol>
+  <symbol id="i-library" viewBox="0 0 24 24"><path d="m16 6 4 14"/><path d="M12 6v14"/><path d="M8 8v12"/><path d="M4 4v16"/></symbol>
+  <symbol id="i-lock-keyhole" viewBox="0 0 24 24"><circle cx="12" cy="16" r="1"/><rect x="3" y="10" width="18" height="12" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+  <symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-languages" viewBox="0 0 24 24"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></symbol>
+  <symbol id="i-key-round" viewBox="0 0 24 24"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></symbol>
+  <symbol id="i-refresh-cw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
+  <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.8 10.8 0 0 1-1.444 2.49"/><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242"/><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"/><path d="m2 2 20 20"/></symbol>
+  <symbol id="i-server" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Foyer, back to the top">
+      <img src="favicon.svg" width="28" height="28" alt="">
+      <span>Foyer</span>
+    </a>
+    <a class="chip" href="https://github.com/nichtlegacy/foyer/releases" title="Release notes">v__VERSION__</a>
+    <nav class="links" aria-label="Sections">
+      <a href="#guests">Guests</a>
+      <a href="#security">Security</a>
+      <a href="#owners">Owners</a>
+      <a href="#language">Language</a>
+      <a href="#quick-start">Quick start</a>
+    </nav>
+    <div class="top-end">
+      <a class="iconbtn" href="https://github.com/nichtlegacy/foyer" aria-label="Foyer on GitHub"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg></a>
+      <a class="btn soft" href="https://github.com/nichtlegacy/foyer/tree/main/docs"><span>Docs</span><svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1>Your Plex server, explained to every guest.</h1>
+      <p class="lede">Self-hosted onboarding and wiki for the people you share your Plex server with. Guests sign in with Plex, see only what you shared with them, set up their devices step by step and look up their own stats. No accounts to manage, no data of its own beyond a small SQLite file.</p>
+      <div class="actions">
+        <a class="btn primary lg" href="#quick-start">Get started</a>
+        <a class="btn soft lg" href="https://github.com/nichtlegacy/foyer"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg><span>Source</span></a>
+      </div>
+      <a class="langnote" href="#language">
+        <svg class="i" aria-hidden="true"><use href="#i-languages"/></svg>
+        <span>The interface and all guides are German today, more languages are prepared.</span>
+      </a>
+    </div>
+
+    <div class="preview" id="preview">
+      <div class="tabs" role="tablist" aria-label="Foyer pages">
+        <button type="button" role="tab" id="tab-start" aria-controls="shots" aria-selected="true" data-tab="start">Start</button>
+        <button type="button" role="tab" id="tab-devices" aria-controls="shots" aria-selected="false" tabindex="-1" data-tab="devices">Devices</button>
+        <button type="button" role="tab" id="tab-library" aria-controls="shots" aria-selected="false" tabindex="-1" data-tab="library">Library</button>
+        <button type="button" role="tab" id="tab-help" aria-controls="shots" aria-selected="false" tabindex="-1" data-tab="help">Help</button>
+        <button type="button" role="tab" id="tab-stats" aria-controls="shots" aria-selected="false" tabindex="-1" data-tab="stats">Stats</button>
+        <button type="button" role="tab" id="tab-onboarding" aria-controls="shots" aria-selected="false" tabindex="-1" data-tab="onboarding">Onboarding</button>
+      </div>
+      <div class="frame">
+        <div class="bar">
+          <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="addr" aria-hidden="true">foyer.example</span>
+          <div class="view" role="group" aria-label="Screen size">
+            <button type="button" id="view-desktop" aria-pressed="true" data-view="desktop">Desktop</button>
+            <button type="button" id="view-mobile" aria-pressed="false" data-view="mobile">Mobile</button>
+          </div>
+        </div>
+        <div class="stage" id="shots" role="tabpanel" aria-labelledby="tab-start">
+          <img class="shot is-on" data-tab="start" data-view="desktop" src="screenshots/start.webp" width="1440" height="900" loading="lazy" alt="Foyer start page in dark mode: a large featured title with its details and a Watch in Plex button, and a row of recently added films below">
+          <img class="shot" data-tab="start" data-view="mobile" src="screenshots/start-mobil.webp" width="390" height="844" loading="lazy" alt="Start page on a phone: featured title, Watch in Plex button and a bottom tab bar">
+          <img class="shot" data-tab="devices" data-view="mobile" src="screenshots/geraete-mobil.webp" width="390" height="844" loading="lazy" fetchpriority="low" alt="Devices page on a phone with tiles for Samsung, LG, Android TV and Fire TV, and Apple TV">
+          <img class="shot" data-tab="library" data-view="desktop" src="screenshots/bibliothek.webp" width="1440" height="900" loading="lazy" fetchpriority="low" alt="Library page with counts of libraries, films, series and anime, and the three steps by which a request ends up in Plex">
+          <img class="shot" data-tab="help" data-view="desktop" src="screenshots/hilfe.webp" width="1440" height="900" loading="lazy" fetchpriority="low" alt="Help page with a list of common problems and the checklist for the selected one, a film that stutters or loads slowly">
+          <img class="shot" data-tab="stats" data-view="desktop" src="screenshots/statistik.webp" width="1440" height="900" loading="lazy" fetchpriority="low" alt="Personal statistics for the last 30 days: hours watched, number of plays, a bar chart per day and a heat map of when the person watches">
+          <img class="shot" data-tab="onboarding" data-view="desktop" src="screenshots/onboarding.webp" width="1440" height="900" loading="lazy" fetchpriority="low" alt="First onboarding step: welcome message, the six things that follow, and a Start setup button">
+        </div>
+      </div>
+      <p class="fine">All screenshots show generated test data. Posters and stills are CC BY open movies by the Blender Foundation and public-domain works; <a class="link" href="NOTICE.txt">credits and licenses</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="guests">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Everything a new guest asks, in one place</h2>
+      <p>Which app on which TV, why a film stutters, what is in which library. Foyer answers it in the order a new guest needs it.</p>
+    </div>
+    <div class="grid three">
+      <article class="card">
+        <span class="ib"><svg class="i" aria-hidden="true"><use href="#i-monitor-smartphone"/></svg></span>
+        <h3>Device guides and guided onboarding</h3>
+        <p>Step-by-step setup for Samsung, LG, Android TV and Fire TV, Apple TV, iPhone and iPad, Android, PlayStation, computers and browsers, Plezy and Infuse, plus a privacy guide.</p>
+        <p>Onboarding walks a new guest through up to nine steps, one fewer without Seerr. Progress is saved per person, can be skipped and repeated.</p>
+      </article>
+      <article class="card">
+        <span class="ib"><svg class="i" aria-hidden="true"><use href="#i-life-buoy"/></svg></span>
+        <h3>Help for the common problems</h3>
+        <p>A “What is wrong?” finder and 22 articles in five areas: playback, requests, account, devices and outages. Four of them need Seerr. Searchable with Ctrl K or /.</p>
+        <p>With Uptime Kuma connected, a banner appears in the help section when a monitor reports an outage.</p>
+      </article>
+      <article class="card">
+        <span class="ib"><svg class="i" aria-hidden="true"><use href="#i-library"/></svg></span>
+        <h3>Libraries, collections and stats</h3>
+        <p>Guests see only the libraries shared with them, what each contains and at what quality, recently added titles and the Plex collections as a poster wall.</p>
+        <p>Statistics cover personal numbers and anonymous server stats from Tautulli, for 30 or 365 days. Never other people’s names.</p>
+      </article>
+    </div>
+    <p class="also">Also on the start page: running streams, by default only titles the viewer could see anyway and never who is watching. With Seerr, recently requested titles and a request guide.</p>
+  </div>
+</section>
+
+<section class="sec" id="security">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Closed by default</h2>
+      <p>Signed out, there is nothing to see but the sign-in. Plex decides who gets a session.</p>
+    </div>
+    <div class="grid four">
+      <article class="card">
+        <span class="ib"><svg class="i" aria-hidden="true"><use href="#i-key-round"/></svg></span>
+        <h3>Sign in with Plex</h3>
+        <p>Plex PIN sign-in. Foyer uses the guest’s Plex token once and does not store it.</p>
+      </article>
+      <article class="card">
+        <span class="ib"><svg class="i" aria-hidden="true"><use href="#i-refresh-cw"/></svg></span>
+        <h3>Shares checked hourly</h3>
+        <p>Only accounts in your server’s shares get in. Shares are re-read from plex.tv every hour, and a revoked share stops working at the next successful check. If plex.tv cannot be reached, the last known shares stay valid for up to six hours after that check; after that, nobody counts as signed in.</p>
+      </article>
+      <article class="card">
+        <span class="ib"><svg class="i" aria-hidden="true"><use href="#i-lock-keyhole"/></svg></span>
+        <h3>Content requires a session</h3>
+        <p>Signed out, only the sign-in flow and a few neutral files (health check, icons, robots.txt) are reachable. Every content page, poster and guide file needs a session.</p>
+      </article>
+      <article class="card">
+        <span class="ib"><svg class="i" aria-hidden="true"><use href="#i-eye-off"/></svg></span>
+        <h3>Read-only towards your services</h3>
+        <p>Foyer only reads from Plex, Tautulli, Seerr and Uptime Kuma. Keys stay on the server, posters go through its own image proxy.</p>
+      </article>
+    </div>
+    <p class="more"><a class="link" href="https://github.com/nichtlegacy/foyer/blob/main/SECURITY.md">Security notes and threat model<svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></p>
+  </div>
+</section>
+
+<section class="sec" id="owners">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Small to run, yours to shape</h2>
+      <p>One container, one SQLite file, one image cache, no external database.</p>
+    </div>
+    <dl class="defs">
+      <div>
+        <dt>Admin view</dt>
+        <dd>For the Plex server owner only: users, activity, running streams with player details, the server and its libraries.</dd>
+      </div>
+      <div>
+        <dt>Settings page</dt>
+        <dd>Change name, accent colour, notes, the order and visibility of libraries and which collections are hidden or pinned. No file editing, no restart.</dd>
+      </div>
+      <div>
+        <dt>foyer.yaml as the base</dt>
+        <dd>Name, libraries, notes and hidden technical collections live in one YAML file. Every key is optional. Credentials stay in the environment.</dd>
+      </div>
+      <div>
+        <dt>Updates that keep your data</dt>
+        <dd>The database is copied automatically before every migration, and versions can be skipped.</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec" id="language">
+  <div class="wrap">
+    <div class="note">
+      <span class="ib"><svg class="i" aria-hidden="true"><use href="#i-languages"/></svg></span>
+      <div>
+        <h2>German today, more languages prepared</h2>
+        <p>The interface, the device guides and the help articles are in German. Other languages are prepared: interface texts live in one dictionary and the content in one folder per language, with a <a class="link" href="https://github.com/nichtlegacy/foyer/blob/main/docs/translations.md">guide for adding one</a>. There is no second language yet. The time zone is configured separately.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="quick-start">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Quick start</h2>
+      <p>Docker Compose is the recommended way to run Foyer.</p>
+    </div>
+    <div class="start">
+      <ol class="steps">
+        <li>
+          <h3>Download the files</h3>
+          <div class="code tall">
+            <pre><code>mkdir foyer &amp;&amp; cd foyer
+curl -fsSLO https://raw.githubusercontent.com/nichtlegacy/foyer/main/compose.yaml
+curl -fsSL  https://raw.githubusercontent.com/nichtlegacy/foyer/main/.env.example -o .env
+curl -fsSL  https://raw.githubusercontent.com/nichtlegacy/foyer/main/foyer.example.yaml --create-dirs -o config/foyer.yaml</code></pre>
+            <button type="button" class="copy" aria-label="Copy the download commands"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button>
+          </div>
+        </li>
+        <li>
+          <h3>Fill in <code>.env</code> and edit <code>config/foyer.yaml</code></h3>
+          <p>Set your Plex and Tautulli address and key, the public address and a session secret. In <code>foyer.yaml</code>, at least the server name. Every key is optional.</p>
+        </li>
+        <li>
+          <h3>Start it</h3>
+          <div class="code">
+            <pre><code>docker compose up -d</code></pre>
+            <button type="button" class="copy" aria-label="Copy the start command"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button>
+          </div>
+          <p>Foyer listens on <code>127.0.0.1:3310</code> only. Put a reverse proxy with HTTPS in front of it.</p>
+        </li>
+      </ol>
+
+      <aside class="needs">
+        <div class="card">
+          <span class="ib"><svg class="i" aria-hidden="true"><use href="#i-server"/></svg></span>
+          <h3>What you need</h3>
+          <ul>
+            <li>A Plex server and Tautulli</li>
+            <li>A reverse proxy with HTTPS</li>
+            <li>Docker with Compose</li>
+            <li>Optional: Seerr and Uptime Kuma</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="ib"><svg class="i" aria-hidden="true"><use href="#i-shield-check"/></svg></span>
+          <h3>The image</h3>
+          <p><code>ghcr.io/nichtlegacy/foyer</code> for linux/amd64 and linux/arm64, signed with Sigstore Cosign. <a class="link" href="https://github.com/nichtlegacy/foyer/blob/main/SECURITY.md#verifying-images">How to verify it</a>.</p>
+        </div>
+      </aside>
+    </div>
+    <p class="more"><a class="link" href="https://github.com/nichtlegacy/foyer/blob/main/docs/install.md">Full installation guide<svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="disclaimer">Unofficial hobby project, not affiliated with Plex or any of the other services it talks to.</p>
+    <nav class="foot-links" aria-label="Project">
+      <a href="https://github.com/nichtlegacy/foyer">Source</a>
+      <a href="https://github.com/nichtlegacy/foyer/releases">Releases</a>
+      <a href="https://github.com/nichtlegacy/foyer/tree/main/docs">Docs</a>
+      <a href="https://github.com/nichtlegacy/foyer/blob/main/SECURITY.md">Security</a>
+      <a href="https://github.com/nichtlegacy/foyer/blob/main/LICENSE">MIT license</a>
+      <a href="NOTICE.txt">Credits and licenses</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

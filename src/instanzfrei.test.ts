@@ -20,7 +20,7 @@ const trifft = (f: string) => {
 
 const dateien = execFileSync("git", ["ls-files", "-co", "--exclude-standard"], { encoding: "utf8" })
   .split("\n")
-  .filter((f) => f && !/\.(webp|png|ico|jpg|svg)$|package-lock\.json$/.test(f) && f !== "src/instanzfrei.test.ts");
+  .filter((f) => f && !/\.(webp|png|ico|jpg|svg|woff2)$|package-lock\.json$/.test(f) && f !== "src/instanzfrei.test.ts");
 
 describe("instanzfrei", () => {
   it("keine Instanz-Bezüge in Code, Texten und Doku", () => {

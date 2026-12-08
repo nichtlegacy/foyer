@@ -24,3 +24,7 @@ Working documents for people who change Foyer. The interface itself is German; t
 | [translations.md](translations.md) | Adding an interface language |
 | [../DESIGN.md](../DESIGN.md) | Design rules for the interface |
 | [../AGENTS.md](../AGENTS.md) | Instructions for coding agents and contributors |
+
+## Website
+
+The landing page at <https://foyer.nichtlegacy.com> is a static page in [`landing/`](../landing) (plain HTML, CSS and a little JavaScript, no framework). `scripts/build-pages.sh` assembles it into `_site/`, taking its screenshots from `docs/screenshots/`; `scripts/build-pages.sh --serve` also serves it on port 8000 for a local look. The workflow `.github/workflows/pages.yml` publishes it to GitHub Pages after CI succeeded on `main`.

@@ -46,3 +46,6 @@ CLAUDE.local.md
 /cache/
 /config/
 .instanzfrei.local
+
+# Landingpage-Build
+/_site/
