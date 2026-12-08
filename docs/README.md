@@ -27,4 +27,4 @@ Working documents for people who change Foyer. The interface itself is German; t
 
 ## Website
 
-The landing page at <https://foyer.nichtlegacy.com> is a static page in [`landing/`](../landing) (plain HTML, CSS and a little JavaScript, no framework). `scripts/build-pages.sh` assembles it into `_site/`, taking its screenshots from `docs/screenshots/`; `scripts/build-pages.sh --serve` also serves it on port 8000 for a local look. The workflow `.github/workflows/pages.yml` publishes it to GitHub Pages after CI succeeded on `main`.
+The landing page at <https://foyer.nichtlegacy.com> is a static page in [`landing/`](../landing) (plain HTML, CSS and a little JavaScript, no framework). `scripts/build-pages.sh` assembles it into `_site/`, taking its screenshots from `docs/screenshots/` (every page as desktop and `-mobil`; `node scripts/screenshots.mjs` regenerates them from the dev server with test data, `FOYER_DATA=fixtures npm run dev`); `scripts/build-pages.sh --serve` also serves it on port 8000 for a local look. The workflow `.github/workflows/pages.yml` publishes it to GitHub Pages after CI succeeded on `main`.

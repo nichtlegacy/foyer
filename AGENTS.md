@@ -37,3 +37,11 @@ Self-hostable onboarding and wiki for everyone you share your Plex server with. 
 - Dev server: `npm run dev` (port 3310, binds 0.0.0.0). With real sources, set the variables from `.env.example`; sign-in through Plex works only via an address that plex.tv can redirect to (LAN IP, not `127.0.0.1`).
 - Test data (`FOYER_DATA=fixtures`, always admin, no sources needed) only for tests, the leak test and development without sign-in.
 - Check before every commit: `npm run check` (lint, types, Vitest, build, leak test).
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->

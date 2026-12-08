@@ -10,7 +10,7 @@ const state = { tab: "start", view: matchMedia("(max-width: 640px)").matches ? "
 const has = (tab, view) => shots.some((s) => s.dataset.tab === tab && s.dataset.view === view);
 
 function render() {
-  // Gibt es für den Tab nur eine Ansicht (Devices: nur Mobil), gilt diese.
+  // Fehlt einem Tab eine Ansicht, gilt die vorhandene (heute gibt es jede Seite in beiden).
   const view = has(state.tab, state.view) ? state.view : state.view === "mobile" ? "desktop" : "mobile";
   for (const t of tabs) {
     const on = t.dataset.tab === state.tab;

@@ -17,7 +17,7 @@ Guests sign in with Plex, see only what you shared with them, set up their devic
 
 [Website](https://foyer.nichtlegacy.com) • [Overview](#overview) • [Features](#features) • [Screenshots](#screenshots) • [Quick start](#quick-start) • [How it works](#how-it-works) • [Configuration](#configuration) • [Security](#security) • [Development](#development) • [Docs](docs/README.md)
 
-<a href="docs/screenshots/start.webp"><img src="docs/screenshots/start.webp" width="760" alt="Foyer start page in dark mode: a large featured title with its details and a Watch in Plex button, and a row of recently added films below"></a>
+<a href="docs/screenshots/start.webp"><img src="docs/screenshots/start.webp" width="760" alt="Foyer start page in dark mode: a large featured title with its details and a Watch in Plex button, and the streams running right now below"></a>
 
 </div>
 
